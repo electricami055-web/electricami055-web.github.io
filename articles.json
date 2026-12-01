@@ -4099,5 +4099,80 @@
         "why": "Eight sizes of 2:1 polyolefin tubing to insulate every repaired wire joint properly, instead of leaving bare solder exposed or wrapping it in tape."
       }
     ]
+  },
+  {
+    "id": "E064",
+    "title": "How to Install a GFCI Outlet: A Beginner's Step-by-Step Guide",
+    "subtitle": "A GFCI outlet trips in 1/40 of a second at just 5 milliamps of leakage. Here is how to install one safely \u2014 LINE vs LOAD wiring, testing, and the mistakes to avoid.",
+    "category": "Wiring Basics",
+    "date": "Dec 1, 2026",
+    "readTime": "10 min",
+    "image": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1600&q=80",
+    "introduction": "To install a GFCI outlet, turn off the breaker, verify the circuit is dead with a non-contact voltage tester, connect the incoming power wires to the LINE terminals (black hot wire to the brass screw, white neutral wire to the silver screw, bare ground wire to the green screw), connect any downstream wires to the LOAD terminals, then restore power and press TEST \u2014 the outlet must cut power \u2014 and RESET to restore it. The whole job takes 30 to 45 minutes and costs about $15 to $25 in parts for a single outlet, versus $130 to $300 if you hire an electrician. A GFCI (ground fault circuit interrupter) watches for as little as 5 milliamps of current leaking to ground \u2014 far below the roughly 30 milliamps that can stop a human heart \u2014 and trips in about 1/40 of a second. This guide walks through where the electrical code requires GFCIs, how to pick the right one, the LINE vs LOAD wiring that trips up most beginners, and how to prove the outlet actually protects you before you trust it.",
+    "sections": [
+      {
+        "heading": "What a GFCI Outlet Does \u2014 and Where the Code Requires One",
+        "body": "A standard circuit breaker protects wires from overheating; it does nothing to protect you from shock. A GFCI does the opposite job: it compares the current going out on the hot wire with the current coming back on the neutral wire, and if more than 5 milliamps is missing \u2014 leaking through a person, through water, or through damaged insulation to ground \u2014 it opens the circuit in roughly 1/40 of a second. That speed matters, because a shock lasting even half a second at household voltage can be fatal, and a GFCI is the only common residential device designed to interrupt a shock that quickly.\n\nThe National Electrical Code (NEC 210.8) requires GFCI protection for receptacles in bathrooms, kitchens, garages, outdoors, crawl spaces, unfinished basements, laundry areas, and any receptacle within 6 feet of a sink or water source. The 2023 edition of the code widened the kitchen rule from countertop receptacles only to all kitchen receptacles, and added dishwasher and food-preparation areas. Your local Authority Having Jurisdiction may enforce an older edition, so check which NEC version your city or county has adopted before starting.\n\nIf your home was built before GFCI requirements existed, unprotected outlets in wet locations are one of the highest-value safety upgrades you can make. A single GFCI receptacle can also protect every standard outlet downstream of it on the same circuit, which is why one well-placed device often covers a whole bathroom or kitchen run."
+      },
+      {
+        "heading": "Choosing the Right GFCI: 15A vs 20A, Self-Test, and Tamper-Resistant",
+        "body": "Match the GFCI's amp rating to the circuit breaker, never above it: a 15-amp breaker takes a 15-amp GFCI, and a 20-amp breaker takes a 20-amp GFCI. A 15-amp GFCI (NEMA 5-15R) still allows 20-amp feed-through to downstream outlets, which is why it is the correct choice for most 15-amp branch circuits. Installing a 20-amp GFCI on a 15-amp circuit is a code violation and a fire risk, because the receptacle would invite loads the wiring cannot carry.\n\nBuy a self-testing, tamper-resistant model. Self-test GFCIs run an automatic internal test every 15 to 90 minutes depending on the model, and if the test fails the device locks itself out so it cannot silently stop protecting you. Tamper-resistant shutters are required by code for all 15- and 20-amp receptacles in dwelling units; the internal shutters block foreign objects unless a proper two- or three-prong plug is inserted. For outdoor locations, choose a weather-resistant (WR) model, which is built with corrosion-resistant materials and UV-stabilized plastics.\n\n| Type | Best for | Amps | Approx. price |\n| Self-test tamper-resistant (GFTR1) | Bathrooms, kitchens, most replacements | 15A | $15\u2013$25 each |\n| 20A self-test (GFTR2) | Kitchen small-appliance circuits, laundry, garage | 20A | $20\u2013$30 |\n| Weather-resistant (GFWR1/2) | Outdoor receptacles | 15/20A | $20\u2013$35 |\n| GFCI + USB charger (GUAC1) | Bedrooms and kitchens where phone charging helps | 15A | $30\u2013$45 |\n\nA four-pack of 15-amp self-test GFCIs typically costs $45 to $60, which covers a bathroom and a kitchen counter in one purchase. Check the box for a UL listing mark and an LED indicator: green usually means powered and protected, red or no light means tripped, failed, or unpowered \u2014 always confirm with the TEST button rather than trusting the light alone."
+      },
+      {
+        "heading": "Tools and Materials You Will Need",
+        "body": "Gather everything before you touch the panel, because the middle of this job is the wrong time to discover a missing tool. You need a non-contact voltage tester (NCVT) \u2014 this is mandatory, not optional \u2014 plus a flat-head and a Phillips screwdriver, wire strippers matched to the circuit's gauge (14 AWG for 15-amp circuits, 12 AWG for 20-amp circuits), and needle-nose pliers. A GFCI receptacle tester that plugs in and trips the device is the fastest way to confirm correct wiring at the end.\n\nFor materials, you need the GFCI receptacle itself, a matching wall plate (most GFCIs include one), and wire nuts plus electrical tape if you need to pigtail ground wires. Have a phone or camera ready to photograph the existing wiring before you disconnect anything \u2014 that photo is your fallback if you lose track of which wire went where. Work gloves and safety glasses are cheap insurance against a nicked wire or a screwdriver slip. If the existing box is cramped, old-work boxes with side clamps are far easier to work in than shallow metal boxes, but replacing the box itself is a bigger job and a good reason to call an electrician."
+      },
+      {
+        "heading": "Step-by-Step: Wiring a GFCI Outlet",
+        "body": "Step 1: Turn off the power at the breaker panel. Flip the breaker for the circuit you are working on \u2014 do not rely on a wall switch, which only interrupts one conductor. If you are unsure which breaker controls the outlet, turn off the main breaker to cut power to the whole house. Step 2: Verify the circuit is dead. Hold the NCVT against the outlet slots and against each wire in the box after you open it. Test the tester first on a known-live outlet so you know it works, then confirm zero voltage at the work site. If the tester still shows voltage, you flipped the wrong breaker \u2014 find the right one and test again.\n\nStep 3: Remove the old outlet and photograph the wiring. Unscrew the cover plate, pull the device out of the box, and take a clear photo of every connection before disconnecting anything. Step 4: Identify the LINE wires. If only one cable enters the box, those wires are the LINE feed from the panel. If two cables enter, one is the LINE feed and the other continues to downstream outlets. To tell them apart, separate all wires so nothing touches, restore power briefly, and use the NCVT to find which black wire is live \u2014 that is the LINE hot \u2014 then turn the power off again before proceeding. Label the LINE cable with tape.\n\nStep 5: Connect the LINE wires. Strip about 3/4 inch of insulation from each wire. Connect the black LINE hot wire to the brass screw marked LINE and the white LINE neutral wire to the silver screw marked LINE, tightening each terminal screw firmly. Connect the bare copper ground wire to the green ground screw. Step 6: Connect the LOAD wires, if any. If a second cable feeds downstream outlets you want protected, connect its black wire to the brass screw marked LOAD and its white wire to the silver screw marked LOAD. If there are no downstream wires, leave the LOAD terminals empty and cover them with electrical tape. Use the screw terminals only \u2014 never use backstab push-in connections, which loosen over time and cause arcing.\n\nStep 7: Fold the wires neatly into the box, taking care not to pinch or nick the insulation, then screw the GFCI into the box and attach the wall plate. Step 8: Restore power and test. Press RESET \u2014 the device should click and the LED should show powered \u2014 then press TEST. The outlet must lose power and the RESET button should pop out. Press RESET again to restore power, and plug a lamp into the GFCI and into any downstream outlets to confirm they all respond to the TEST button."
+      },
+      {
+        "heading": "Testing Your New GFCI \u2014 and Troubleshooting When It Won't Reset",
+        "body": "A GFCI that is never tested is a guess, not protection. Press the TEST button once a month: the outlet must cut power immediately and the RESET button must pop out. Press RESET to restore power. A plug-in GFCI tester does the same check from the face of the receptacle and also flags reversed hot and neutral, missing ground, and other wiring errors, so it is worth the few dollars for the final verification. If you wired downstream outlets through the LOAD terminals, test those too \u2014 pressing TEST on the GFCI should kill power at every protected downstream outlet.\n\nIf the new GFCI will not reset, work through the causes in order. First, confirm the breaker is on and the circuit actually has power \u2014 check with the NCVT at the LINE wires. Second, check that LINE and LOAD are not reversed: on modern self-test models, reversed LINE and LOAD prevents the device from resetting at all, which is a deliberate safety lockout. Third, look for a genuine ground fault downstream: disconnect the LOAD wires, cap them safely, and see if the GFCI resets with only the LINE connected. If it resets, the fault is downstream \u2014 a damaged appliance, wet wiring, or a nicked cable \u2014 and you need to find it before reconnecting.\n\nA GFCI that trips the moment you plug in one particular appliance is usually doing its job: the appliance has a ground fault and belongs in the trash or the repair shop, not on a standard outlet. And if a GFCI is more than 10 to 15 years old, or its TEST button no longer cuts power, replace it \u2014 internal contacts wear out, and a device that cannot trip is worse than no device at all because it looks safe while providing no protection."
+      },
+      {
+        "heading": "When to Call a Licensed Electrician Instead",
+        "body": "This is a beginner-friendly job only when the wiring is modern and straightforward. Call a licensed electrician if you find aluminum wiring, knob-and-tube wiring, or a two-wire circuit with no ground \u2014 a GFCI can be installed on an ungrounded circuit and still protect against shock, but it must be labeled \u201cNo Equipment Ground,\u201d and the wiring assessment is not a beginner task. The same applies if the box is overcrowded, wires are brittle or scorched, the breaker panel itself needs work, or you need a new circuit run rather than a receptacle swap.\n\nIf at any point you are unsure which wire is LINE, the breaker panel is unlabeled, or the voltage tester gives a reading you cannot explain, stop and call a professional. A service call costs $130 to $300; an electrical fire or a shock costs far more. Some jurisdictions also require a permit or inspection for receptacle work, and rental properties generally require the landlord's electrician rather than tenant DIY. None of that makes the GFCI itself less valuable \u2014 it just means the right person should install it. When in doubt, the electrician's visit is the correct answer, and a good one will let you watch and explain the LINE and LOAD wiring as they work."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can I install a GFCI outlet myself, or do I need an electrician?",
+        "a": "In most US jurisdictions a homeowner may replace a receptacle in their own home, and a GFCI swap is one of the most common DIY electrical jobs. You must still follow local code and permit rules, turn the power off at the breaker, and verify the circuit is dead before touching any wire. If you find aluminum wiring, no ground wire, or anything you cannot identify with confidence, hire a licensed electrician \u2014 a service call costs $130 to $300, far less than an electrical fire or a shock."
+      },
+      {
+        "q": "What happens if I mix up LINE and LOAD on a GFCI outlet?",
+        "a": "If LINE and LOAD are reversed, a modern self-test GFCI will not reset at all \u2014 that lockout is a deliberate safety feature. On older models the outlet might appear to work while providing no ground-fault protection to itself or to downstream outlets, which is dangerous. The fix is to turn the power off, swap the two cable pairs so the feed from the panel lands on the LINE terminals, and retest with the TEST button."
+      },
+      {
+        "q": "Why won't my new GFCI outlet reset?",
+        "a": "The most common causes are no power reaching the outlet (check the breaker), reversed LINE and LOAD wiring, or a real ground fault downstream on the LOAD side. To isolate it, disconnect the LOAD wires and cap them safely, then try RESET with only the LINE connected \u2014 if it resets, the fault is downstream and must be found before reconnecting. A defective unit straight out of the box is rare but possible, so test a second GFCI before assuming the wiring is at fault."
+      },
+      {
+        "q": "Can one GFCI outlet protect other outlets downstream?",
+        "a": "Yes. When you connect the outgoing cable to the LOAD terminals, every standard receptacle downstream on the same circuit gets the same 5-milliamp ground-fault protection. Those downstream outlets must be labeled \u201cGFCI Protected\u201d and, if ungrounded, \u201cNo Equipment Ground.\u201d Pressing TEST on the GFCI should cut power at all of them, which is how you confirm the protection actually reaches downstream."
+      },
+      {
+        "q": "How often should I test a GFCI outlet, and how long does one last?",
+        "a": "Manufacturers recommend pressing the TEST button once a month, and self-test models also run an automatic internal test every 15 to 90 minutes. A GFCI typically lasts 10 to 15 years, but replace it sooner if the TEST button no longer cuts power, the RESET button will not stay in, or the device trips constantly for no clear reason. Test after any power outage or lightning storm as well, since surges can damage the internal sensing circuitry."
+      }
+    ],
+    "parts": [
+      {
+        "name": "Leviton SmartlockPro Slim GFCI Outlet, 15 Amp, Self-Test, Tamper-Resistant (4-Pack)",
+        "asin": "B07X2BPVBN",
+        "why": "Self-testing every 15 minutes with tamper-resistant shutters and an LED status indicator \u2014 the standard 15A replacement for kitchens and bathrooms, and a 4-pack covers several rooms in one purchase."
+      },
+      {
+        "name": "Klein Tools NCVT2P Non-Contact Voltage Tester",
+        "asin": "B07L5N8ZWS",
+        "why": "Dual-range tester that confirms the circuit is truly dead before you touch a wire, and identifies the live LINE wire when two cables enter the box."
+      },
+      {
+        "name": "Klein Tools RT210 GFCI Receptacle Tester",
+        "asin": "B01AKX8L0M",
+        "why": "Plug-in tester that verifies correct wiring and trips the GFCI from the face of the receptacle \u2014 the fastest final check that the install actually protects you."
+      }
+    ]
   }
 ]
