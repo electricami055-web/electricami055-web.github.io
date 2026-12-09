@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>How to Test a Diode with a Multimeter: A Beginner&#x27;s Step-by-Step Guide | ElectricTechs</title>
+<meta name="description" content="Set your multimeter to diode mode, read the forward voltage, and know in 30 seconds whether a diode is good, open, or shorted — plus Schottky, Zener, and L"/>
+<link rel="canonical" href="https://electrictechsusa.com/articles/how-to-test-a-diode-with-a-multimeter-a-beginner-s-step-by-step-guide/"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="How to Test a Diode with a Multimeter: A Beginner&#x27;s Step-by-Step Guide | ElectricTechs"/>
+<meta property="og:description" content="Set your multimeter to diode mode, read the forward voltage, and know in 30 seconds whether a diode is good, open, or shorted — plus Schottky, Zener, and L"/>
+<meta property="og:url" content="https://electrictechsusa.com/articles/how-to-test-a-diode-with-a-multimeter-a-beginner-s-step-by-step-guide/"/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="How to Test a Diode with a Multimeter: A Beginner&#x27;s Step-by-Step Guide | ElectricTechs"/>
+<meta name="twitter:description" content="Set your multimeter to diode mode, read the forward voltage, and know in 30 seconds whether a diode is good, open, or shorted — plus Schottky, Zener, and L"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#0b0f14;--card:#121924;--txt:#e8edf3;--mut:#9aa7b8;--acc:#fbbf24;--line:#1f2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
+.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
+.cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;font-weight:800;margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin-bottom:20px}
+.hero{width:100%;border-radius:12px;margin:6px 0 26px}
+.lede{font-size:18px;color:#cdd6e2;border-left:3px solid var(--acc);padding-left:16px;margin-bottom:26px}
+h2{font-size:23px;margin:34px 0 12px;font-weight:700}
+p{margin-bottom:16px;color:#d5dce6}
+ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
+.disclaimer{background:#171208;border:1px solid #5a4413;border-radius:10px;padding:14px 18px;font-size:14px;color:#e8cf8f;margin:30px 0}
+.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:34px 0;display:flex;gap:14px;align-items:center}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin:30px 0;flex-wrap:wrap}
+.pn a{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;color:var(--txt);text-decoration:none;font-size:14px;flex:1;min-width:200px}
+.pn a:hover{border-color:var(--acc)}.pn small{display:block;color:var(--mut);font-size:12px}
+.partsbox{background:#0f1a12;border:1px solid #2c5a34;border-radius:12px;padding:20px 22px;margin:30px 0}
+.partsbox h3{margin:0 0 6px;font-size:19px;color:#7de08a}
+.partsbox p.sub{margin:0 0 14px;font-size:14px;color:#9aa7b8}
+.partsbox ul{list-style:none;margin:0;padding:0}
+.partsbox li{margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #1d3524}
+.partsbox li:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+.partsbox a.prod{color:#ffd479;font-weight:700;text-decoration:none;font-size:16px}
+.partsbox a.prod:hover{text-decoration:underline}
+.partsbox .why{display:block;font-size:14px;color:#c6d2de;margin-top:2px}
+.partsbox .affdisc{margin-top:14px;font-size:12px;color:#9aa7b8}
+.cards{display:grid;gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--txt);display:block}
+.card:hover{border-color:var(--acc)}.card img{width:100%;height:180px;object-fit:cover}
+.card .b{padding:16px}.card h3{font-size:18px;margin:6px 0}.card p{font-size:14px;color:var(--mut);margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--mut);font-size:14px}
+footer.site a{color:var(--mut);text-decoration:none;margin-right:16px}footer.site a:hover{color:var(--acc)}
+.faq{margin:34px 0}
+.faq h3{font-size:18px;margin:20px 0 6px;font-weight:700}
+.faq p{margin-bottom:12px}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#1a2433;color:var(--txt)}
+td{color:#d5dce6}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Test a Diode with a Multimeter: A Beginner's Step-by-Step Guide", "description": "Set your multimeter to diode mode, read the forward voltage, and know in 30 seconds whether a diode is good, open, or shorted \u2014 plus Schottky, Zener, and L", "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "publisher": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "mainEntityOfPage": "https://electrictechsusa.com/articles/how-to-test-a-diode-with-a-multimeter-a-beginner-s-step-by-step-guide/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What setting do I use to test a diode with a multimeter?", "acceptedAnswer": {"@type": "Answer", "text": "Use diode test mode, marked with a diode symbol (a triangle pointing at a vertical bar) on the meter's dial. It pushes about 1 milliamp through the diode and displays the forward voltage drop \u2014 0.5 to 0.8 volts for a good silicon diode. If your meter has no diode mode, resistance mode works as a rough fallback: expect low resistance one way and very high resistance the other."}}, {"@type": "Question", "name": "What should a good diode read on a multimeter?", "acceptedAnswer": {"@type": "Answer", "text": "A good silicon diode reads 0.5 to 0.8 volts forward (red probe on the anode, black on the cathode) and OL in reverse with the probes swapped. Schottky diodes read lower, 0.15 to 0.45 volts, and germanium diodes read 0.2 to 0.3 volts. OL in both directions means the diode is open; near-zero volts in both directions means it is shorted \u2014 both are dead and need replacing."}}, {"@type": "Question", "name": "Can you test a diode without removing it from the circuit?", "acceptedAnswer": {"@type": "Answer", "text": "You can try, but you should not trust the result. Resistors, capacitors, and other diodes wired in parallel give the meter's test current an alternative path, which can make a dead diode look good or a good diode look shorted. Use an in-circuit reading only as a rough first check, then lift at least one leg of the diode and re-test before you decide to replace it."}}, {"@type": "Question", "name": "How do you test an LED with a multimeter?", "acceptedAnswer": {"@type": "Answer", "text": "Set the meter to diode mode, touch the red probe to the anode (the longer lead) and the black probe to the cathode (the flat side of the LED body). A good LED reads about 1.8 to 2.0 volts for red, 2.0 to 2.2 volts for green, and 3.0 to 3.3 volts for white or blue, and it often glows faintly during the test. Some meters cannot source enough voltage for white or blue LEDs and show OL on a good part \u2014 test those with a 3-volt coin cell and a 220-ohm resistor instead."}}, {"@type": "Question", "name": "My multimeter shows OL in both directions \u2014 is the diode bad?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, almost certainly: OL in both directions means the diode's junction is open and it conducts nothing either way. Before replacing it, rule out the two common false readings \u2014 test the diode out of circuit with one leg lifted, and check that your probes are making clean contact. If it still reads OL both ways out of circuit, the diode is dead. Replace it with the same type and rating, or a 1N4007 for a general-purpose rectifier."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THL3MKP9E0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-THL3MKP9E0');</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; <a href="https://electrictechsusa.com/articles/">Articles</a> &rsaquo; Electrical Tools</div>
+<div class="cat">Electrical Tools</div>
+<h1>How to Test a Diode with a Multimeter: A Beginner&#x27;s Step-by-Step Guide</h1>
+<div class="meta">Dec 9, 2026 &middot; 9 min read &middot; By ElectricTechs Team</div>
+<img class="hero" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80" alt="How to Test a Diode with a Multimeter: A Beginner&#x27;s Step-by-Step Guide" loading="eager"/>
+<div class="lede">To test a diode with a multimeter, set the meter to diode mode, touch the red probe to the anode (the unmarked end) and the black probe to the cathode (the banded end). A good silicon diode reads 0.5 to 0.8 volts forward and OL (open line) with the probes reversed. OL in both directions means the diode is open and dead; near-zero volts in both directions means it is shorted and dead. The whole test takes about 30 seconds, costs nothing, and is the single most useful component check a beginner can learn — a dead diode is behind a surprising number of &quot;dead&quot; power supplies, chargers, and gadgets.</div>
+<h2>What a diode does — and why it fails</h2>
+<p>A diode is a one-way valve for electricity. It lets current flow from its anode to its cathode and blocks it in the other direction, which is why diodes sit at the heart of nearly every power supply: four of them in a bridge rectifier turn mains AC into the DC your devices run on, and single diodes protect circuits from reverse polarity and voltage spikes. The part itself is simple — two leads, a glass or plastic body, and a painted band marking the cathode — but the job it does is critical, so when it fails, the whole device usually stops working.</p>
+<p>Diodes fail in two ways. An open diode has a broken internal junction and blocks current in both directions, so a power supply with an open rectifier diode puts out nothing at all, or half its expected voltage. A shorted diode conducts in both directions, which usually blows a fuse, overheats a transformer, or drags a power rail to zero. Heat is the usual killer: a 1N4007 rectifier is rated for 1 amp and 1,000 volts, but run it at its limit inside a hot, unventilated enclosure for years and the junction eventually gives up. Lightning surges and reversed battery connections kill them instantly. That is why the diode test is the first check in so much repair work — it is fast, it needs no schematic, and it separates a 20-cent part failure from a genuinely dead board.</p>
+<h2>What you need before you test</h2>
+<p>You need a digital multimeter with a diode test mode, which is nearly every digital meter sold today — look for the diode symbol (a triangle pointing at a vertical bar) on the rotary dial. Diode mode is what makes this test work: the meter pushes a small constant current, typically about 1 milliamp, through the diode and displays the resulting forward voltage drop, so you get a real number to judge instead of a vague resistance reading. If your meter has no diode mode, resistance mode works as a rough fallback, covered later in this guide.</p>
+<p>Safety comes before the probes. The device under test must be completely powered off — unplug it from the wall, remove any batteries, and wait a few minutes. Large capacitors inside power supplies can hold a dangerous charge after unplugging, so discharge them through a resistor and confirm near-zero volts with your meter before you touch the board. Never test a diode in a live circuit: the meter&#x27;s test current is tiny, but the circuit&#x27;s own voltage can damage the meter and give you a false reading. If the equipment runs on mains power and you are not comfortable opening it safely, stop here and take it to a repair shop or a licensed electrician — a diode test is never worth a shock.</p>
+<h2>Step by step: testing a diode in diode mode</h2>
+<p>Start by identifying the diode&#x27;s two ends. The cathode is marked by a painted band around one end of the body; the other end, with no marking, is the anode. On a circuit board, the silkscreen usually shows the same band. If the diode is a surface-mount part, the cathode is marked by a line on the package or a notch — check the datasheet if the marking is unclear, because getting the ends backwards just flips your readings and wastes a test cycle.</p>
+<p>Set the meter to diode mode and plug the leads in normally: black into COM, red into the V-ohm jack. Touch the red probe to the anode and the black probe to the cathode, and hold both steady — a wobbly contact gives a jumping reading. A healthy silicon diode shows a forward voltage drop between 0.5 and 0.8 volts, most often around 0.6 to 0.7 volts at the meter&#x27;s 1-milliamp test current. Now swap the probes: red to the cathode, black to the anode. The diode is now reverse-biased and should block current completely, so the meter displays OL, meaning overload or open line — infinite resistance as far as the meter can tell. Forward voltage in one direction and OL in the other is a passing diode, and you are done.</p>
+<p>If the diode is still soldered into a board, lift one leg before you trust the result. Other components wired in parallel — resistors, capacitors, even another diode — give the test current an alternative path and can make a dead diode look good or a good one look shorted. Desoldering one lead takes a minute with a soldering iron and is the difference between a diagnosis and a guess. For a quick first pass you can test in-circuit, but never condemn or clear a diode on an in-circuit reading alone.</p>
+<h2>How to read the results: good, open, shorted, or leaky</h2>
+<p>The pair of readings — forward and reverse — tells the whole story, and it helps to know the expected numbers for each diode family before you start. Silicon rectifier and switching diodes such as the 1N4007 and 1N4148 read 0.5 to 0.8 volts forward; Schottky diodes read much lower, 0.15 to 0.45 volts, because of their metal-semiconductor junction; germanium diodes, rare today outside vintage radios and guitar pedals, read 0.2 to 0.3 volts. Every healthy diode, whatever its family, reads OL in reverse. Compare your reading to the diode&#x27;s datasheet when you know the part number — a 1N4007 reading 0.45 volts is suspicious, while a Schottky reading 0.45 volts is perfect.</p>
+<table><thead><tr><th>Forward reading</th><th>Reverse reading</th><th>Verdict</th></tr></thead><tbody><tr><td>0.5–0.8 V</td><td>OL</td><td>Good silicon diode</td></tr>
+<tr><td>0.15–0.45 V</td><td>OL</td><td>Good Schottky diode</td></tr>
+<tr><td>0.2–0.3 V</td><td>OL</td><td>Good germanium diode</td></tr>
+<tr><td>OL</td><td>OL</td><td>Open — diode is dead, replace it</td></tr>
+<tr><td>0.00–0.10 V both ways</td><td>0.00–0.10 V both ways</td><td>Shorted — diode is dead, replace it</td></tr>
+<tr><td>A real voltage both ways</td><td>A real voltage both ways</td><td>Leaky — replace it, it will fail under load</td></tr>
+</tbody></table>
+<p>An open diode reads OL in both directions because the junction is broken and nothing conducts either way. A shorted diode reads near zero in both directions because the junction has melted into a plain conductor. A leaky diode is the subtle one: it shows a plausible forward voltage but also a finite voltage in reverse instead of OL, meaning it conducts backwards under the meter&#x27;s small test voltage. Leaky diodes often pass a quick bench check and then fail under real load, so treat any reverse reading that is not OL as a failed part. When in doubt, compare against a known-good diode of the same type — same meter, same probes, same hands — and the difference is usually obvious.</p>
+<h2>No diode mode? Test in resistance mode instead</h2>
+<p>If your meter has no diode mode, resistance mode gives a usable directional check, though it is less precise. Set the meter to the 2k or 20k ohm range, touch red to the anode and black to the cathode, and expect a relatively low reading — typically a few hundred ohms to a few kilohms, depending on the meter&#x27;s test voltage. Reverse the probes and expect a very high reading, usually OL or several hundred kilohms. The exact numbers vary between meters because resistance mode does not control the test current, so judge by the contrast: low one way and very high the other means the diode works; similar readings both ways means it does not. The same open/shorted logic applies — OL both ways is an open diode, near zero both ways is a shorted one.</p>
+<p>One trap catches beginners with analog meters: on the ohms range, the black lead is actually positive, because the battery inside the meter is wired that way. So on an analog meter, connect the black lead to the anode and the red lead to the cathode for the forward check — the opposite of the digital rule. Digital meters keep red positive in every mode, which is another reason they are the better choice for this test. Whichever meter you use, zero it first, make sure the probes are clean and sharp, and re-test if a reading looks borderline — oxidized probe tips and cold solder joints cause more false failures than bad diodes do.</p>
+<h2>Testing special diodes: Schottky, Zener, LED, and bridge rectifiers</h2>
+<p>Schottky diodes test exactly like ordinary diodes, just with a lower forward voltage — 0.15 to 0.45 volts — so do not condemn one for reading 0.25 volts. They are common in switch-mode power supplies and solar charge controllers, where their low drop saves power. Zener diodes are trickier: forward they behave like any silicon diode at about 0.7 volts, but their real job is reverse breakdown at a precise voltage, and diode mode cannot test that — the meter only applies 2 to 3 volts, far below a 5.1-volt or 12-volt Zener&#x27;s breakdown point. A Zener that reads OL in reverse on diode mode is not proven good, only not shorted; testing its breakdown needs a power supply, a series resistor of about 1k, and a voltmeter across the diode, which is a bench test rather than a quick check.</p>
+<p>LEDs are diodes that emit light, and you can test them in diode mode the same way — red to the anode (the longer lead), black to the cathode (the flat side of the body). A good red LED reads about 1.8 to 2.0 volts forward, green about 2.0 to 2.2 volts, and white or blue about 3.0 to 3.3 volts, and many meters will make it glow faintly during the test, which is a satisfying confirmation. One caveat: some meters cannot source enough voltage to forward-bias a white or blue LED, so they show OL even on a good part — if that happens, test the LED with a 3-volt coin cell and a 220-ohm resistor instead. Bridge rectifiers, the four-diode blocks in power supplies, are four diodes in one package: test each of the four junctions between the AC terminals and the positive and negative terminals, and replace the whole block if any one of the four fails.</p>
+<h2>When the reading lies: five mistakes that fake a failure</h2>
+<p>The most common mistake is testing in-circuit and trusting the result — parallel resistors and capacitors reroute the meter&#x27;s 1-milliamp test current, so a good diode can read as shorted and a shorted one can hide behind a parallel path. Lift one leg and re-test before you order a replacement. The second mistake is dirty or worn probes: oxidized tips add resistance and turn a clean 0.65-volt reading into a drifting 1.2 volts, so scrape the tips clean or replace the leads. Third, a cold board lies — a diode that tests fine at room temperature can open up when it heats, so if a device works for a few minutes and then dies, test the suspect diode again while it is still warm from running.</p>
+<p>Fourth, watch the meter&#x27;s battery. A low battery makes diode-mode readings drift low and resistance readings wander, and the low-battery indicator is easy to miss — swap in a fresh 9-volt battery before you trust a borderline result. Finally, remember what the test cannot tell you: it checks the junction at 1 milliamp and a couple of volts, not at the diode&#x27;s rated current and voltage. A diode can pass the meter test and still break down at 400 volts in a real power supply, which is why a diode that tests good but sits in a repeatedly failing circuit should be replaced anyway — at a few cents per part, a new 1N4007 is cheaper than a second round of troubleshooting. Keep a small assortment of 1N4007, 1N4148, and Schottky diodes in your parts box and this whole repair becomes a five-minute job.</p>
+<div class="faq"><h2>Frequently Asked Questions</h2>
+<h3>What setting do I use to test a diode with a multimeter?</h3>
+<p>Use diode test mode, marked with a diode symbol (a triangle pointing at a vertical bar) on the meter&#x27;s dial. It pushes about 1 milliamp through the diode and displays the forward voltage drop — 0.5 to 0.8 volts for a good silicon diode. If your meter has no diode mode, resistance mode works as a rough fallback: expect low resistance one way and very high resistance the other.</p>
+<h3>What should a good diode read on a multimeter?</h3>
+<p>A good silicon diode reads 0.5 to 0.8 volts forward (red probe on the anode, black on the cathode) and OL in reverse with the probes swapped. Schottky diodes read lower, 0.15 to 0.45 volts, and germanium diodes read 0.2 to 0.3 volts. OL in both directions means the diode is open; near-zero volts in both directions means it is shorted — both are dead and need replacing.</p>
+<h3>Can you test a diode without removing it from the circuit?</h3>
+<p>You can try, but you should not trust the result. Resistors, capacitors, and other diodes wired in parallel give the meter&#x27;s test current an alternative path, which can make a dead diode look good or a good diode look shorted. Use an in-circuit reading only as a rough first check, then lift at least one leg of the diode and re-test before you decide to replace it.</p>
+<h3>How do you test an LED with a multimeter?</h3>
+<p>Set the meter to diode mode, touch the red probe to the anode (the longer lead) and the black probe to the cathode (the flat side of the LED body). A good LED reads about 1.8 to 2.0 volts for red, 2.0 to 2.2 volts for green, and 3.0 to 3.3 volts for white or blue, and it often glows faintly during the test. Some meters cannot source enough voltage for white or blue LEDs and show OL on a good part — test those with a 3-volt coin cell and a 220-ohm resistor instead.</p>
+<h3>My multimeter shows OL in both directions — is the diode bad?</h3>
+<p>Yes, almost certainly: OL in both directions means the diode&#x27;s junction is open and it conducts nothing either way. Before replacing it, rule out the two common false readings — test the diode out of circuit with one leg lifted, and check that your probes are making clean contact. If it still reads OL both ways out of circuit, the diode is dead. Replace it with the same type and rating, or a 1N4007 for a general-purpose rectifier.</p>
+</div><div class="partsbox"><h3>&#128722; Parts you'll need for this project</h3>
+<p class="sub">Hand-picked gear that matches this guide — buying through these links supports the site at no extra cost to you.</p>
+<ul><li><a class="prod" href="https://www.amazon.com/dp/B07SHLS639?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">KAIWEETS HT118A Digital Multimeter (6000 Counts TRMS, NCV, Auto-Ranging)</a><span class="why">The meter this guide&#x27;s tests are written around: auto-ranging True RMS with a dedicated diode mode, NCV, and a CAT III 600V safety rating, about $29-$38.</span></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B0DDTM6M6P?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">FNIRSI LCR-P1 Transistor Tester, LCR Meter, Capacitor Tester (ESR, MOSFET/PNP/NPN, USB-C Rechargeable)</a><span class="why">Auto-identifies diodes, transistors, and MOSFETs and measures ESR — the one $32 tool that confirms a diode&#x27;s type and health when the multimeter reading is borderline.</span></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B082F1WKP9?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">YIHUA 926 III 60W Digital Soldering Iron Station Kit (11-in-1 with helping hands, tips, solder)</a><span class="why">You need a soldering iron to lift one leg of a diode for a trustworthy out-of-circuit test — this $39.99 kit includes helping hands, tips, and solder in one box.</span></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B0C1V6Y8ND?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">ALLECIN 20-Value Diode Assortment Kit (1N4001-1N4007, 1N4148, 1N5408, Schottky, 200 pcs)</a><span class="why">Once a test condemns a diode, this kit usually has the replacement already in the box — 20 values covering the 1N4001-1N4007 ladder, fast-recovery, and Schottky types.</span></li>
+</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div><div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div><div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div><div class="pn"><a href="https://electrictechsusa.com/articles/how-to-test-a-capacitor-with-a-multimeter-a-beginner-s-step-by-step-gu/"><small>&larr; Previous</small>How to Test a Capacitor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide</a></div>
+</div>
+<footer class="site"><div class="wrap">
+<a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/articles/">All Articles</a>
+<p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
+</div></footer>
+<script src="https://pl29415251.profitablecpmratenetwork.com/bc/c9/c1/bcc9c1f2044fb1a300b55a62c069a50e.js"></script>
+</body>
+</html>
