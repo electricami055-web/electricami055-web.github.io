@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>How to Test a Resistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide | ElectricTechs</title>
+<meta name="description" content="Set your multimeter to ohms mode, read the color code, and know in 30 seconds whether a resistor is good, open, or drifted — plus in-circuit testing tips."/>
+<link rel="canonical" href="https://electrictechsusa.com/articles/how-to-test-a-resistor-with-a-multimeter-a-beginner-s-step-by-step-gui/"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="How to Test a Resistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide | ElectricTechs"/>
+<meta property="og:description" content="Set your multimeter to ohms mode, read the color code, and know in 30 seconds whether a resistor is good, open, or drifted — plus in-circuit testing tips."/>
+<meta property="og:url" content="https://electrictechsusa.com/articles/how-to-test-a-resistor-with-a-multimeter-a-beginner-s-step-by-step-gui/"/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?w=1600&q=80"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="How to Test a Resistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide | ElectricTechs"/>
+<meta name="twitter:description" content="Set your multimeter to ohms mode, read the color code, and know in 30 seconds whether a resistor is good, open, or drifted — plus in-circuit testing tips."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#0b0f14;--card:#121924;--txt:#e8edf3;--mut:#9aa7b8;--acc:#fbbf24;--line:#1f2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
+.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
+.cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;font-weight:800;margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin-bottom:20px}
+.hero{width:100%;border-radius:12px;margin:6px 0 26px}
+.lede{font-size:18px;color:#cdd6e2;border-left:3px solid var(--acc);padding-left:16px;margin-bottom:26px}
+h2{font-size:23px;margin:34px 0 12px;font-weight:700}
+p{margin-bottom:16px;color:#d5dce6}
+ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
+.disclaimer{background:#171208;border:1px solid #5a4413;border-radius:10px;padding:14px 18px;font-size:14px;color:#e8cf8f;margin:30px 0}
+.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:34px 0;display:flex;gap:14px;align-items:center}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin:30px 0;flex-wrap:wrap}
+.pn a{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;color:var(--txt);text-decoration:none;font-size:14px;flex:1;min-width:200px}
+.pn a:hover{border-color:var(--acc)}.pn small{display:block;color:var(--mut);font-size:12px}
+.partsbox{background:#0f1a12;border:1px solid #2c5a34;border-radius:12px;padding:20px 22px;margin:30px 0}
+.partsbox h3{margin:0 0 6px;font-size:19px;color:#7de08a}
+.partsbox p.sub{margin:0 0 14px;font-size:14px;color:#9aa7b8}
+.partsbox ul{list-style:none;margin:0;padding:0}
+.partsbox li{margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #1d3524}
+.partsbox li:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+.partsbox a.prod{color:#ffd479;font-weight:700;text-decoration:none;font-size:16px}
+.partsbox a.prod:hover{text-decoration:underline}
+.partsbox .why{display:block;font-size:14px;color:#c6d2de;margin-top:2px}
+.partsbox .affdisc{margin-top:14px;font-size:12px;color:#9aa7b8}
+.cards{display:grid;gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--txt);display:block}
+.card:hover{border-color:var(--acc)}.card img{width:100%;height:180px;object-fit:cover}
+.card .b{padding:16px}.card h3{font-size:18px;margin:6px 0}.card p{font-size:14px;color:var(--mut);margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--mut);font-size:14px}
+footer.site a{color:var(--mut);text-decoration:none;margin-right:16px}footer.site a:hover{color:var(--acc)}
+.faq{margin:34px 0}
+.faq h3{font-size:18px;margin:20px 0 6px;font-weight:700}
+.faq p{margin-bottom:12px}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#1a2433;color:var(--txt)}
+td{color:#d5dce6}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Test a Resistor with a Multimeter: A Beginner's Step-by-Step Guide", "description": "Set your multimeter to ohms mode, read the color code, and know in 30 seconds whether a resistor is good, open, or drifted \u2014 plus in-circuit testing tips.", "image": "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?w=1600&q=80", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "publisher": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "mainEntityOfPage": "https://electrictechsusa.com/articles/how-to-test-a-resistor-with-a-multimeter-a-beginner-s-step-by-step-gui/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you test a resistor with a multimeter?", "acceptedAnswer": {"@type": "Answer", "text": "Set your multimeter to the resistance (\u03a9) mode, make sure the circuit is powered off, and touch one probe to each leg of the resistor \u2014 ideally with the resistor removed from the circuit. Read the display and compare it with the value in the resistor's color bands: a good resistor reads within its tolerance, so a 1 k\u03a9 resistor with a gold \u00b15% band should read between 950 \u03a9 and 1,050 \u03a9. A reading of OL on every range means the resistor is open and dead."}}, {"@type": "Question", "name": "What should a 1 k\u03a9 resistor read on a multimeter?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the tolerance band. A 1 k\u03a9 resistor with a gold band (\u00b15%) should read between 950 \u03a9 and 1,050 \u03a9, while a 1 k\u03a9 resistor with a brown band (\u00b11%) should read between 990 \u03a9 and 1,010 \u03a9. Readings inside that window mean the resistor is good; a reading of OL means it is open, and a value far outside the window means it is burnt or drifted and should be replaced."}}, {"@type": "Question", "name": "Can you test a resistor without removing it from the circuit?", "acceptedAnswer": {"@type": "Answer", "text": "You can, but the reading is only a rough screen, not a verdict. Other components on the board sit in parallel with the resistor and pull the reading low \u2014 a 10 k\u03a9 resistor measured across a 1 k\u03a9 path reads about 909 \u03a9. For a trustworthy result, desolder and lift one leg of the resistor, which breaks every parallel path, then measure it out of circuit."}}, {"@type": "Question", "name": "What does OL mean when testing a resistor?", "acceptedAnswer": {"@type": "Answer", "text": "OL means overload: the resistance is higher than the range the meter is set to, or the resistor is open (broken inside). On a manual-ranging meter, first step up to a higher range \u2014 OL on the 200 \u03a9 range for a 10 k\u03a9 resistor is normal. If the meter still shows OL on its highest range, the resistor is open and must be replaced."}}, {"@type": "Question", "name": "How do I read resistor color codes?", "acceptedAnswer": {"@type": "Answer", "text": "On a standard 4-band resistor, the first two bands are digits, the third band is the multiplier, and the fourth band is the tolerance. Brown-black-red-gold reads as 1, 0, \u00d7100, \u00b15%, which is 1,000 \u03a9 (1 k\u03a9) with \u00b15% tolerance. Five-band resistors add a third digit for tighter \u00b11% metal-film parts, and gold always means \u00b15% while silver means \u00b110%."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THL3MKP9E0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-THL3MKP9E0');</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; <a href="https://electrictechsusa.com/articles/">Articles</a> &rsaquo; Electrical Tools</div>
+<div class="cat">Electrical Tools</div>
+<h1>How to Test a Resistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide</h1>
+<div class="meta">Dec 10, 2026 &middot; 9 min read &middot; By ElectricTechs Team</div>
+<img class="hero" src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?w=1600&q=80" alt="How to Test a Resistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide" loading="eager"/>
+<div class="lede">Set your multimeter to the resistance (Ω) mode, touch one probe to each leg of the resistor, and compare the reading with the value in its color bands: a good resistor reads within its tolerance, so a 1 kΩ resistor with a gold ±5% band should read between 950 Ω and 1,050 Ω. Always test with the power off and the resistor out of the circuit, never hold both legs with your fingers, and treat OL on every range as an open — dead — resistor. The whole test takes about 30 seconds once you can read the color code, and this guide walks through every step, including the in-circuit traps that fool most beginners.</div>
+<h2>What the test actually tells you: good, open, drifted, or burnt</h2>
+<p>A resistor&#x27;s job is to limit current, and testing one means measuring its actual resistance and comparing it with the value it is supposed to have. There are only four outcomes, and each one tells you exactly what to do next. A good resistor reads within its tolerance band. An open resistor reads OL on every range, which means the resistive element has broken inside. A drifted resistor reads outside its tolerance, usually higher than marked. And a burnt resistor is visibly scorched or cracked and usually reads open or far above its marked value.</p>
+<p>Resistors fail for boring, physical reasons. The most common is heat: every resistor has a power rating, usually 1/4 W for the small axial parts on a breadboard, and pushing more power through it than that cooks the resistive film. The maths is simple — power equals voltage squared divided by resistance — so 12 V across a 100 Ω resistor is 1.44 W, nearly six times a 1/4 W part&#x27;s rating, and it will scorch within seconds. Surges, reversed power supplies, and a shorted component elsewhere in the circuit cause the same damage. Age matters too: old carbon-composition resistors drift high over decades, while modern metal-film parts hold their ±1% tolerance far longer.</p>
+<p>That is why testing matters even for a part that costs pennies. A wrong-value resistor in a circuit makes LEDs dim, sensor readings wrong, and timing circuits unpredictable — and in repair work, resistors are one of the first things to check, because they often sacrifice themselves to protect more expensive parts. A 30-second test with a multimeter turns guessing into a measurement, and once you know the four outcomes you can sort a whole bag of salvaged resistors in minutes.</p>
+<h2>Read the color code first: know what to expect</h2>
+<p>Before you touch the meter, read the resistor&#x27;s color bands so you know what reading to expect — testing without a target value is just collecting numbers. On a standard 4-band resistor, the first two bands are digits, the third band is the multiplier, and the fourth band is the tolerance. Brown-black-red-gold reads as 1, 0, ×100, ±5%, which is 1,000 Ω (1 kΩ) with a tolerance of ±5%. Five-band resistors add a third digit and are usually ±1% metal-film parts.</p>
+<table><thead><tr><th>Color</th><th>Digit</th><th>Multiplier</th><th>Tolerance</th></tr></thead><tbody><tr><td>Black</td><td>0</td><td>×1</td><td>—</td></tr>
+<tr><td>Brown</td><td>1</td><td>×10</td><td>±1%</td></tr>
+<tr><td>Red</td><td>2</td><td>×100</td><td>±2%</td></tr>
+<tr><td>Orange</td><td>3</td><td>×1,000</td><td>—</td></tr>
+<tr><td>Yellow</td><td>4</td><td>×10,000</td><td>—</td></tr>
+<tr><td>Green</td><td>5</td><td>×100,000</td><td>±0.5%</td></tr>
+<tr><td>Blue</td><td>6</td><td>×1,000,000</td><td>±0.25%</td></tr>
+<tr><td>Violet</td><td>7</td><td>×10,000,000</td><td>±0.1%</td></tr>
+<tr><td>Gray</td><td>8</td><td>×100,000,000</td><td>±0.05%</td></tr>
+<tr><td>White</td><td>9</td><td>×1,000,000,000</td><td>—</td></tr>
+<tr><td>Gold</td><td>—</td><td>×0.1</td><td>±5%</td></tr>
+<tr><td>Silver</td><td>—</td><td>×0.01</td><td>±10%</td></tr>
+</tbody></table>
+<p>Now turn the marked value into a pass range. Multiply the nominal value by one minus the tolerance for the low end and one plus the tolerance for the high end: a 220 Ω resistor at ±5% passes between 209 Ω and 231 Ω, a 10 kΩ resistor at ±1% passes between 9,900 Ω and 10,100 Ω, and a 1 MΩ resistor at ±5% passes between 950 kΩ and 1.05 MΩ. If there is no fourth band at all, the tolerance is ±20%, which is why unbanded resistors from old equipment can read surprisingly far from their marked value and still be fine. Write the pass range down before you measure — it takes five seconds and stops you from second-guessing a good part.</p>
+<h2>Safety first: two rules that protect you and your meter</h2>
+<p>Never measure resistance on a live circuit. This is the one rule that protects both you and the meter, and it is non-negotiable. A multimeter in ohms mode injects its own small test current and measures the voltage drop it creates; voltage already present in the circuit fights that measurement, gives nonsense readings, and can blow the meter&#x27;s internal fuse or damage the meter outright. On mains-connected equipment the same mistake can give you a shock. Switch the circuit off, unplug it, and confirm it is dead with the meter in voltage mode before you switch to ohms.</p>
+<p>Discharge capacitors before testing anything near them. Large electrolytic capacitors in power supplies, TVs, and inverters can hold a dangerous charge long after the power is off, and a charged capacitor across your probes will swamp the resistance reading and can damage the meter. Discharge them through a resistor — a 1 kΩ, 1 W resistor held across the terminals for a few seconds is the safe way — never by shorting them with a screwdriver, which can weld, spark, and damage the capacitor.</p>
+<p>Bench electronics at 5 V or 12 V is low-risk work, but the habits transfer: treat any board connected to mains power as live until a tester rated for that circuit proves it is dead, keep one hand in your pocket when probing anything above 50 V, and if you are ever unsure about mains-electricity work, stop and call a licensed electrician. A resistor test is never worth a shock.</p>
+<h2>The 30-second test, step by step</h2>
+<p>Set the meter up first. Plug the black lead into the COM jack and the red lead into the VΩ jack — never the 10 A current jack, which is a different circuit inside the meter and will give you a meaningless reading in ohms mode. Turn the dial to Ω. On an auto-ranging meter that is all the setup there is; on a manual-ranging meter, pick the range just above the value you expect, so for a 1 kΩ resistor choose the 2 kΩ or 20 kΩ range. If you pick a range below the resistor&#x27;s value, the meter shows OL even though the resistor is fine.</p>
+<p>Check the leads before you measure the part. Touch the two probes together: most meters show 0.1 Ω to 0.5 Ω, which is the resistance of the leads themselves. On small resistors that offset matters — a 1 Ω resistor can read 1.5 Ω before correction — so subtract the shorted-probe reading, or press the REL (relative) button with the probes shorted to zero it out. This single step is the difference between condemning a good low-value resistor and passing it.</p>
+<p>Now measure the resistor. Touch one probe firmly to each leg and wait one to two seconds for the reading to settle; high-value resistors can take a few seconds longer while the meter charges stray capacitance. Do not hold both legs with your fingers: your body has resistance, and holding the legs puts your body in parallel with the resistor, which pulls the reading low — badly so on values above 100 kΩ. Use the probes, alligator clips, or a breadboard to hold the part instead.</p>
+<p>Finally, compare the reading with the pass range you worked out from the color code. A 220 Ω ±5% resistor should read 209–231 Ω, a 1 kΩ ±5% resistor should read 950–1,050 Ω, a 10 kΩ ±1% resistor should read 9,900–10,100 Ω, and a 1 MΩ ±5% resistor should read 950 kΩ–1.05 MΩ. Inside the range, the resistor is good — put it in the keep pile and move on. Outside it, read the next section before you throw anything away.</p>
+<h2>Reading the results: what each display means</h2>
+<p>Most readings fall into one of six patterns, and each one has a clear verdict. Work through them in order, and check the easy explanations before you condemn a part.</p>
+<table><thead><tr><th>Reading</th><th>What it means</th><th>Verdict</th></tr></thead><tbody><tr><td>Within tolerance (e.g. 950–1,050 Ω for 1 kΩ ±5%)</td><td>Resistor is good</td><td>Keep it</td></tr>
+<tr><td>OL on every range</td><td>Open circuit inside the resistor</td><td>Replace it</td></tr>
+<tr><td>0.0 Ω or near zero</td><td>Shorted, or you are measuring the leads</td><td>Re-check with the probes apart</td></tr>
+<tr><td>Far above the marked value</td><td>Burnt or drifted high</td><td>Replace it</td></tr>
+<tr><td>Far below the marked value</td><td>Damaged, wrong part, or measured in-circuit</td><td>Re-test out of circuit</td></tr>
+<tr><td>Reading keeps climbing</td><td>Meter charging a capacitor in parallel</td><td>Re-test out of circuit</td></tr>
+</tbody></table>
+<p>OL deserves a second look before you throw the resistor away. On a manual-ranging meter, OL can simply mean the selected range is too low — a 10 kΩ resistor on the 200 Ω range shows OL, and stepping up to the 20 kΩ range gives the real reading. Only when the meter shows OL on its highest range is the resistor genuinely open. A reading near zero is the opposite trap: if the probes are touching each other, or the resistor is shorted by a solder bridge, you will see the lead resistance of 0.1–0.5 Ω, not the resistor.</p>
+<p>The finger effect is the subtlest error and the one that catches experienced builders. Dry skin measures roughly 100 kΩ to 1 MΩ from hand to hand, so holding both legs of a 1 MΩ resistor puts that resistance in parallel with it and the reading can drop by half. Sweaty hands are far worse. For any resistor above 100 kΩ, keep your fingers off the legs entirely and let clips or a breadboard hold the part — the reading will be steadier and honest.</p>
+<h2>Testing resistors still soldered into a circuit</h2>
+<p>In-circuit readings almost always read low, and the reason is parallel paths. Every other component connected across the resistor gives the meter&#x27;s test current an alternative route, and resistors in parallel always measure lower than the smallest one in the group. A 10 kΩ resistor measured across a 1 kΩ path reads about 909 Ω, which looks like a badly drifted part but is really just the circuit doing its job. An in-circuit reading is a rough screen: if it reads close to the marked value, the resistor is probably fine, but if it reads low, you have learned nothing about the resistor itself.</p>
+<p>The reliable method is to break the parallel paths by desoldering and lifting one leg of the resistor. One lifted leg disconnects the resistor from everything else on the board, and the measurement becomes a true out-of-circuit test. It takes a minute with a soldering iron, and it is the standard technique in repair work for exactly this reason. If you are testing a batch of resistors from a parts drawer, of course, they are already out of circuit and none of this applies.</p>
+<p>There is one useful asymmetry worth knowing when you cannot remove the part: nothing connected in parallel can ever make a resistance reading go higher, only lower. So if an in-circuit measurement reads higher than the marked value, the resistor is definitely bad — no parallel path can explain that away. If it reads lower, the part might be fine and the circuit is fooling you, so lift a leg and measure again before you replace anything.</p>
+<h2>Tricky cases: tiny, huge, SMD, and burnt resistors</h2>
+<p>Very low values need the most care. On a resistor under 10 Ω, the 0.1–0.5 Ω of lead resistance is a large fraction of the measurement, so always zero the leads first with the REL button or subtract the shorted-probe reading. A 1 Ω resistor that reads 1.4 Ω with 0.4 Ω of lead resistance is really 1.0 Ω and perfectly good. Four-wire (Kelvin) measurement is the lab-grade fix, but for hobby work the REL trick gets you within a few percent, which is all a pass/fail test needs.</p>
+<p>Very high values need patience instead. A 1 MΩ or 10 MΩ resistor takes several seconds for the reading to settle, because the meter&#x27;s tiny test current has to charge every bit of stray capacitance in the leads and the part itself. Keep your fingers off the legs, keep the part and the probes dry and clean — damp flux residue across the body can leak enough current to drag a 10 MΩ reading down noticeably — and wait for the digits to stop moving before you judge the part.</p>
+<p>Surface-mount resistors use a printed code instead of color bands: the first two digits are the value and the third digit is the number of zeros, so 103 means 10,000 Ω (10 kΩ), 472 means 4,700 Ω, and 0R5 means 0.5 Ω. Test them with fine probes or tweezers, or drop them into a component tester, and look for the visual tells of failure: a burnt SMD resistor turns dark brown or black, cracks, or lifts off its pads. Potentiometers get a different quick check — measure across the two outer lugs for the full marked value, then from the wiper to one end while you turn the knob; a smooth, steady change means a good track, while jumps or dropouts mean a worn track. And fusible resistors, common in power supplies, fail open like a fuse: OL means replace it with the same type, value, and power rating, never with a plain resistor, because the fusible part is a safety device.</p>
+<div class="faq"><h2>Frequently Asked Questions</h2>
+<h3>How do you test a resistor with a multimeter?</h3>
+<p>Set your multimeter to the resistance (Ω) mode, make sure the circuit is powered off, and touch one probe to each leg of the resistor — ideally with the resistor removed from the circuit. Read the display and compare it with the value in the resistor&#x27;s color bands: a good resistor reads within its tolerance, so a 1 kΩ resistor with a gold ±5% band should read between 950 Ω and 1,050 Ω. A reading of OL on every range means the resistor is open and dead.</p>
+<h3>What should a 1 kΩ resistor read on a multimeter?</h3>
+<p>It depends on the tolerance band. A 1 kΩ resistor with a gold band (±5%) should read between 950 Ω and 1,050 Ω, while a 1 kΩ resistor with a brown band (±1%) should read between 990 Ω and 1,010 Ω. Readings inside that window mean the resistor is good; a reading of OL means it is open, and a value far outside the window means it is burnt or drifted and should be replaced.</p>
+<h3>Can you test a resistor without removing it from the circuit?</h3>
+<p>You can, but the reading is only a rough screen, not a verdict. Other components on the board sit in parallel with the resistor and pull the reading low — a 10 kΩ resistor measured across a 1 kΩ path reads about 909 Ω. For a trustworthy result, desolder and lift one leg of the resistor, which breaks every parallel path, then measure it out of circuit.</p>
+<h3>What does OL mean when testing a resistor?</h3>
+<p>OL means overload: the resistance is higher than the range the meter is set to, or the resistor is open (broken inside). On a manual-ranging meter, first step up to a higher range — OL on the 200 Ω range for a 10 kΩ resistor is normal. If the meter still shows OL on its highest range, the resistor is open and must be replaced.</p>
+<h3>How do I read resistor color codes?</h3>
+<p>On a standard 4-band resistor, the first two bands are digits, the third band is the multiplier, and the fourth band is the tolerance. Brown-black-red-gold reads as 1, 0, ×100, ±5%, which is 1,000 Ω (1 kΩ) with ±5% tolerance. Five-band resistors add a third digit for tighter ±1% metal-film parts, and gold always means ±5% while silver means ±10%.</p>
+</div><div class="partsbox"><h3>&#128722; Parts you'll need for this project</h3>
+<p class="sub">Hand-picked gear that matches this guide — buying through these links supports the site at no extra cost to you.</p>
+<ul><li><a class="prod" href="https://www.amazon.com/dp/B07SHLS639?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">KAIWEETS HT118A Digital Multimeter (6000 Counts TRMS, NCV, Auto-Ranging)</a><span class="why">Auto-ranging meter with a 60 MΩ resistance range and a fast continuity beeper, about $29–$36 — the meter this guide&#x27;s tests are written around.</span></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B0DDTM6M6P?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">FNIRSI LCR-P1 Transistor Tester, LCR Meter, Capacitor Tester (ESR, MOSFET/PNP/NPN, USB-C Rechargeable)</a><span class="why">Drop a resistor in the socket and it reads the value for you, from 0.01 Ω to 50 MΩ — ideal for sorting unmarked or salvaged parts, about $25–$30.</span></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B072BL2VX1?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">ELEGOO 17 Values 1% Resistor Kit Assortment, 0 Ohm-1M Ohm (Pack of 525)</a><span class="why">525 resistors in 17 values from 0 Ω to 1 MΩ at ±1% tolerance, so your practice readings should land close to the marked value, about $11.</span></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B01D8KOZF4?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">ELEGOO UNO Project Super Starter Kit with Tutorial (UNO R3)</a><span class="why">Breadboard, LEDs, and resistors included, so the resistors you test go straight into working circuits, about $43.</span></li>
+</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div><div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div><div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div><div class="pn"><a href="https://electrictechsusa.com/articles/how-to-test-a-diode-with-a-multimeter-a-beginner-s-step-by-step-guide/"><small>&larr; Previous</small>How to Test a Diode with a Multimeter: A Beginner&#x27;s Step-by-Step Guide</a></div>
+</div>
+<footer class="site"><div class="wrap">
+<a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/articles/">All Articles</a>
+<p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
+</div></footer>
+<script src="https://pl29415251.profitablecpmratenetwork.com/bc/c9/c1/bcc9c1f2044fb1a300b55a62c069a50e.js"></script>
+</body>
+</html>
