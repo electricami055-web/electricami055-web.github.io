@@ -177,6 +177,24 @@ def parts_box(a):
 <ul>{items}</ul>
 <p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div>"""
 
+def books_box(a):
+    """Affiliate 'recommended reading' box. Reads a['books'] = [{name, asin, why}]."""
+    books = a.get("books") or []
+    books = [b for b in books if b.get("asin")]
+    if not books:
+        return ""
+    items = ""
+    for b in books:
+        url = f"https://www.amazon.com/dp/{b['asin']}?tag={SITE_AFFILIATE_TAG}"
+        items += f'<li><a class="prod" href="{url}" target="_blank" rel="nofollow sponsored noopener">{esc(b["name"])}</a>'
+        if b.get("why"):
+            items += f'<span class="why">{esc(b["why"])}</span>'
+        items += "</li>\n"
+    return f"""<div class="partsbox"><h3>&#128218; Recommended reading</h3>
+<p class="sub">Books that go deeper on the topics in this guide — buying through these links supports the site at no extra cost to you.</p>
+<ul>{items}</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div>"""
+
 def faq_block(a):
     """GEO: FAQ section rendered from a['faqs'] = [{q, a}]."""
     faqs = a.get("faqs") or []
@@ -206,6 +224,7 @@ def article_page(a, prev_a, next_a):
         body += paras(s["body"]) + "\n"
     body += faq_block(a)
     body += parts_box(a)
+    body += books_box(a)
     body += """<div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div>"""
     body += """<div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div>"""
     body += '<div class="pn">'
