@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>How to Test a Transistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide | ElectricTechs</title>
+<meta name="description" content="Learn to test a transistor with a multimeter in diode mode: find the base, tell NPN from PNP, check the gain, and spot shorted or open transistors in minut"/>
+<link rel="canonical" href="https://electrictechsusa.com/articles/how-to-test-a-transistor-with-a-multimeter-a-beginner-s-step-by-step-g/"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="How to Test a Transistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide | ElectricTechs"/>
+<meta property="og:description" content="Learn to test a transistor with a multimeter in diode mode: find the base, tell NPN from PNP, check the gain, and spot shorted or open transistors in minut"/>
+<meta property="og:url" content="https://electrictechsusa.com/articles/how-to-test-a-transistor-with-a-multimeter-a-beginner-s-step-by-step-g/"/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="How to Test a Transistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide | ElectricTechs"/>
+<meta name="twitter:description" content="Learn to test a transistor with a multimeter in diode mode: find the base, tell NPN from PNP, check the gain, and spot shorted or open transistors in minut"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#0b0f14;--card:#121924;--txt:#e8edf3;--mut:#9aa7b8;--acc:#fbbf24;--line:#1f2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
+.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
+.cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;font-weight:800;margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin-bottom:20px}
+.hero{width:100%;border-radius:12px;margin:6px 0 26px}
+.lede{font-size:18px;color:#cdd6e2;border-left:3px solid var(--acc);padding-left:16px;margin-bottom:26px}
+h2{font-size:23px;margin:34px 0 12px;font-weight:700}
+p{margin-bottom:16px;color:#d5dce6}
+ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
+.disclaimer{background:#171208;border:1px solid #5a4413;border-radius:10px;padding:14px 18px;font-size:14px;color:#e8cf8f;margin:30px 0}
+.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:34px 0;display:flex;gap:14px;align-items:center}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin:30px 0;flex-wrap:wrap}
+.pn a{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;color:var(--txt);text-decoration:none;font-size:14px;flex:1;min-width:200px}
+.pn a:hover{border-color:var(--acc)}.pn small{display:block;color:var(--mut);font-size:12px}
+.partsbox{background:#0f1a12;border:1px solid #2c5a34;border-radius:12px;padding:20px 22px;margin:30px 0}
+.partsbox h3{margin:0 0 6px;font-size:19px;color:#7de08a}
+.partsbox p.sub{margin:0 0 14px;font-size:14px;color:#9aa7b8}
+.partsbox ul{list-style:none;margin:0;padding:0}
+.partsbox li{margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #1d3524}
+.partsbox li:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+.partsbox a.prod{color:#ffd479;font-weight:700;text-decoration:none;font-size:16px}
+.partsbox a.prod:hover{text-decoration:underline}
+.partsbox .why{display:block;font-size:14px;color:#c6d2de;margin-top:2px}
+.partsbox .affdisc{margin-top:14px;font-size:12px;color:#9aa7b8}
+.cards{display:grid;gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--txt);display:block}
+.card:hover{border-color:var(--acc)}.card img{width:100%;height:180px;object-fit:cover}
+.card .b{padding:16px}.card h3{font-size:18px;margin:6px 0}.card p{font-size:14px;color:var(--mut);margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--mut);font-size:14px}
+footer.site a{color:var(--mut);text-decoration:none;margin-right:16px}footer.site a:hover{color:var(--acc)}
+.faq{margin:34px 0}
+.faq h3{font-size:18px;margin:20px 0 6px;font-weight:700}
+.faq p{margin-bottom:12px}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#1a2433;color:var(--txt)}
+td{color:#d5dce6}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Test a Transistor with a Multimeter: A Beginner's Step-by-Step Guide", "description": "Learn to test a transistor with a multimeter in diode mode: find the base, tell NPN from PNP, check the gain, and spot shorted or open transistors in minut", "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "publisher": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "mainEntityOfPage": "https://electrictechsusa.com/articles/how-to-test-a-transistor-with-a-multimeter-a-beginner-s-step-by-step-g/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you test a transistor with a multimeter?", "acceptedAnswer": {"@type": "Answer", "text": "Set the meter to diode mode, remove the transistor from the circuit, and touch the probes to each pair of pins. A good silicon transistor shows about 0.5\u20130.8 V (typically 0.6\u20130.7 V) in one direction and OL in the reverse direction on both the base-emitter and base-collector junctions. If any junction reads near 0.000 V both ways, the transistor is shorted; if every junction reads OL both ways, it is open. Both mean the part is dead and must be replaced."}}, {"@type": "Question", "name": "What is a good reading for a transistor on a multimeter?", "acceptedAnswer": {"@type": "Answer", "text": "In diode mode, a good silicon transistor reads roughly 0.5\u20130.8 V forward across each junction and OL in reverse. In the meter's hFE socket, a good small-signal transistor like a 2N2222 or 2N3904 typically shows a gain (hFE) between 100 and 300, though the exact range depends on the part \u2014 always check the datasheet. A reading of 0.000 V both ways, OL both ways on every junction, or an hFE near zero all point to a dead transistor."}}, {"@type": "Question", "name": "Can you test a transistor without removing it from the circuit?", "acceptedAnswer": {"@type": "Answer", "text": "You can get a rough screen, but not a trustworthy verdict. Other components on the board sit in parallel with the transistor's junctions and drag the readings down, so a good transistor can look shorted and a shorted one can look normal. For a result you can rely on, desolder the transistor or lift its legs and test it out of circuit \u2014 it takes two minutes and removes every false reading."}}, {"@type": "Question", "name": "How do I know if a transistor is NPN or PNP with a multimeter?", "acceptedAnswer": {"@type": "Answer", "text": "Put the meter in diode mode and find the base first: it is the one pin that shows a diode drop to both other pins. If the red probe on the base gives about 0.6\u20130.7 V to the other two pins, it is an NPN transistor; if the black probe on the base gives the 0.6\u20130.7 V readings, it is a PNP. The base is the common pin either way, and the polarity of the working readings tells you the type."}}, {"@type": "Question", "name": "Can a multimeter test a MOSFET the same way?", "acceptedAnswer": {"@type": "Answer", "text": "Not with the diode test alone. A MOSFET's gate is insulated, so there is no PN junction to measure the way a bipolar transistor has \u2014 the diode test only shows the MOSFET's internal body diode between source and drain. The quick check is to charge the gate with the meter's diode mode (red on gate, black on source), then measure drain-to-source: it should read low while the gate holds charge, then go back to OL after you short the gate to the source. For routine work, a dedicated component tester that identifies MOSFETs automatically is faster and more reliable."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THL3MKP9E0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-THL3MKP9E0');</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; <a href="https://electrictechsusa.com/articles/">Articles</a> &rsaquo; Electrical Tools</div>
+<div class="cat">Electrical Tools</div>
+<h1>How to Test a Transistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide</h1>
+<div class="meta">Dec 11, 2026 &middot; 9 min read &middot; By ElectricTechs Team</div>
+<img class="hero" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80" alt="How to Test a Transistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide" loading="eager"/>
+<div class="lede">Set your multimeter to diode mode, find the base pin — the one that shows a 0.6–0.7 V drop to both other pins — and check both junctions: a good silicon transistor reads about 0.6–0.7 V forward and OL in reverse, while 0.000 V both ways means shorted and OL both ways means open. Always test with the power off and the transistor out of circuit, and the whole check takes about two minutes. This guide walks through every step, including how to tell NPN from PNP, how to find the collector and emitter, and how to confirm the gain with the hFE socket.</div>
+<h2>What a Transistor Does — and How It Fails</h2>
+<p>A transistor is a three-legged semiconductor switch and amplifier: a small current into the base pin controls a much larger current between the collector and emitter. The two common families are NPN and PNP, and both come in the little black TO-92 package you see in almost every beginner kit. Common small-signal parts include the 2N2222 (800 mA, 40 V), the 2N3904 (200 mA, 40 V), and the BC547 (100 mA, 45 V) — all rated for the low-voltage circuits hobbyists build, and all tested the same way.</p>
+<p>Transistors usually fail in one of two ways. A shorted transistor has its collector and emitter fused together, so the circuit it controls stays on permanently — a motor that will not stop, or an LED that will not turn off. An open transistor has a broken junction inside, so nothing flows at all and the circuit stays dead. Heat is the usual killer: a transistor run past its current rating, or soldered for too long at 350 °C or more, can die silently with no visible damage. That is why a meter test matters — a dead transistor often looks exactly like a good one.</p>
+<h2>What You Need and How to Set Up the Meter</h2>
+<p>You need a digital multimeter with two features: diode mode (the symbol looks like a diode, an arrow against a bar) and, ideally, an hFE socket for gain testing. Almost every meter above $25 has both, including the KAIWEETS HT118A this guide is written around. Set the dial to diode mode before you start — resistance mode will not give you the junction voltages this test depends on, and continuity mode only tells you whether something conducts, not how it conducts.</p>
+<p>Test the transistor out of circuit. Desolder it or lift its legs from the breadboard first, because other components on a board sit in parallel with the junctions and drag every reading down — a good transistor can look shorted and a shorted one can look fine. Make sure the circuit is powered off and any large capacitors nearby are discharged before you touch it. This is low-voltage work and there is no mains danger in the transistor itself, but the board it came from may have charged capacitors or a live supply, so treat the power-off rule as non-negotiable. Keep your fingers off the metal probe tips and off the transistor legs while measuring: your body resistance, roughly 100 kΩ to 1 MΩ hand to hand, sits in parallel with the junction and skews the reading.</p>
+<h2>Step 1: Find the Base Pin with the Diode Test</h2>
+<p>A bipolar transistor is really two PN junctions sharing one pin, the base. In diode mode the meter pushes a small test current through the junction and displays the forward voltage drop, so each junction behaves like a diode: about 0.6–0.7 V one way, OL (overload, meaning no conduction) the other way. The base is the one pin that shows a diode drop to both of the other two pins, and finding it is the whole trick.</p>
+<p>Pick any pin, hold one probe on it, and touch the other probe to each of the other two pins, noting the readings. Then reverse the probes and repeat. You are looking for the pin that gives a 0.6–0.7 V reading to both other pins with the same probe polarity. With a 2N2222, for example, red on the base and black on the emitter reads about 0.65 V, and red on the base and black on the collector reads about 0.70 V. The two readings are close but rarely identical — the base-collector junction usually reads a few hundredths of a volt higher than the base-emitter junction. If no pin gives a diode drop to both others, the transistor is almost certainly dead: move on to the shorted-or-open checks in step 4.</p>
+<h2>Step 2: Tell NPN from PNP</h2>
+<p>Once you have the base, its probe polarity tells you the transistor type. If the red (positive) probe on the base gives the 0.6–0.7 V readings to the other two pins, current flows out of the base into the emitter and collector — that is an NPN transistor. If the black (negative) probe on the base gives those readings, current flows into the base — that is a PNP transistor. The rule is simple to remember: red on base means NPN, black on base means PNP.</p>
+<table><thead><tr><th>Test</th><th>NPN transistor</th><th>PNP transistor</th></tr></thead><tbody><tr><td>Red probe on base, black on emitter</td><td>0.6–0.7 V</td><td>OL</td></tr>
+<tr><td>Red probe on base, black on collector</td><td>0.6–0.7 V</td><td>OL</td></tr>
+<tr><td>Black probe on base, red on emitter</td><td>OL</td><td>0.6–0.7 V</td></tr>
+<tr><td>Black probe on base, red on collector</td><td>OL</td><td>0.6–0.7 V</td></tr>
+<tr><td>Either probe, collector to emitter</td><td>OL both ways</td><td>OL both ways</td></tr>
+</tbody></table>
+<p>That last row matters: between collector and emitter there is no direct junction, so a good transistor reads OL in both directions there. If collector-to-emitter reads near 0.000 V or beeps in continuity mode, the transistor is shorted and dead. Note the one exception: germanium transistors, rare today outside vintage radios, show a forward drop of only 0.2–0.3 V. If your readings cluster around 0.25 V instead of 0.65 V, you probably have a germanium part — the test logic is identical, only the numbers are lower.</p>
+<h2>Step 3: Identify the Collector and Emitter, and Check the Gain</h2>
+<p>With the base known, the two remaining pins are the collector and the emitter, and they are not interchangeable — swapping them drops the gain to a fraction of normal and the circuit misbehaves. The diode test gives a first hint: on most small-signal transistors the base-emitter junction reads a few hundredths of a volt lower than the base-collector junction, so the pin with the lower reading is usually the emitter. The difference is small, often 0.02–0.05 V, so treat it as a hint rather than proof.</p>
+<p>Proof comes from the hFE socket on your meter. Plug the transistor into the socket with the base in the B hole and the other two pins in the C and E holes, set the meter to hFE mode, and read the gain. A good 2N2222 or 2N3904 typically shows between 100 and 300; a BC547 usually lands between 110 and 450 depending on its gain group. If the reading is in that range, the pins are correct. Now swap the collector and emitter pins and measure again — the gain will collapse to something like 5–20, because a transistor run backwards barely amplifies. The pin arrangement that gives the high reading is the correct one. If hFE reads 0 or 1 in both arrangements, the transistor is dead.</p>
+<h2>Step 4: Spot a Dead Transistor — Shorted, Open, or Leaky</h2>
+<p>A good transistor has a clear signature: about 0.6–0.7 V forward and OL reverse on both junctions, OL both ways between collector and emitter, and a healthy hFE in the socket. Anything else is a failure, and the pattern tells you which kind. A shorted transistor reads near 0.000 V, or beeps in continuity mode, between two pins in both directions — most commonly collector to emitter, which is why the load stays stuck on. An open transistor reads OL in both directions on at least one junction, even though the other junction may still look normal.</p>
+<table><thead><tr><th>Reading (diode mode)</th><th>What it means</th><th>Verdict</th></tr></thead><tbody><tr><td>0.6–0.7 V forward, OL reverse, both junctions</td><td>Healthy silicon junctions</td><td>Good</td></tr>
+<tr><td>0.000 V or continuity beep, both directions</td><td>Junction shorted</td><td>Dead — replace</td></tr>
+<tr><td>OL in both directions on a junction</td><td>Junction open</td><td>Dead — replace</td></tr>
+<tr><td>OL both ways, collector to emitter</td><td>No leakage path</td><td>Good</td></tr>
+<tr><td>Low reading (under 0.1 V) collector to emitter</td><td>Collector-emitter leakage or short</td><td>Dead — replace</td></tr>
+</tbody></table>
+<p>A leaky transistor is the sneaky third failure: it passes the junction tests but shows a low resistance between collector and emitter, so the circuit partially turns on when it should be off. If a transistor tests good on the meter but the circuit still misbehaves, swap in a known-good part from your assortment kit — a two-minute substitution test beats another hour of probing. And remember that MOSFETs do not follow these rules at all: their gate is insulated, so the diode test only reveals the body diode. Test MOSFETs with the gate-charge method or a component tester instead.</p>
+<h2>Common Mistakes That Give False Readings</h2>
+<p>The most common mistake is testing in circuit. Parallel components on the board pull every reading down, so beginners regularly throw away good transistors — or worse, pass a shorted one. Always test out of circuit. The second mistake is holding the transistor legs or both probe tips with your fingers, which puts your body resistance across the junction and makes every reading look leaky.</p>
+<p>The third mistake is using the wrong meter mode: resistance mode shows a number, but it is not a junction voltage and cannot be compared with the 0.6–0.7 V standard, so a bad transistor can look fine. The fourth is trusting the hFE socket with the wrong pinout — an hFE of 0 usually means the pins are in the wrong holes, not that the transistor is dead, so check the base position before condemning the part. Finally, do not forget ESD: handle CMOS-adjacent parts and MOSFETs by the body, not the legs, and ground yourself before handling them. A transistor that passes every test in this guide and still fails in circuit is almost always either leaky under load or the wrong part for the job — check the datasheet current rating against what the circuit actually draws.</p>
+<div class="faq"><h2>Frequently Asked Questions</h2>
+<h3>How do you test a transistor with a multimeter?</h3>
+<p>Set the meter to diode mode, remove the transistor from the circuit, and touch the probes to each pair of pins. A good silicon transistor shows about 0.5–0.8 V (typically 0.6–0.7 V) in one direction and OL in the reverse direction on both the base-emitter and base-collector junctions. If any junction reads near 0.000 V both ways, the transistor is shorted; if every junction reads OL both ways, it is open. Both mean the part is dead and must be replaced.</p>
+<h3>What is a good reading for a transistor on a multimeter?</h3>
+<p>In diode mode, a good silicon transistor reads roughly 0.5–0.8 V forward across each junction and OL in reverse. In the meter&#x27;s hFE socket, a good small-signal transistor like a 2N2222 or 2N3904 typically shows a gain (hFE) between 100 and 300, though the exact range depends on the part — always check the datasheet. A reading of 0.000 V both ways, OL both ways on every junction, or an hFE near zero all point to a dead transistor.</p>
+<h3>Can you test a transistor without removing it from the circuit?</h3>
+<p>You can get a rough screen, but not a trustworthy verdict. Other components on the board sit in parallel with the transistor&#x27;s junctions and drag the readings down, so a good transistor can look shorted and a shorted one can look normal. For a result you can rely on, desolder the transistor or lift its legs and test it out of circuit — it takes two minutes and removes every false reading.</p>
+<h3>How do I know if a transistor is NPN or PNP with a multimeter?</h3>
+<p>Put the meter in diode mode and find the base first: it is the one pin that shows a diode drop to both other pins. If the red probe on the base gives about 0.6–0.7 V to the other two pins, it is an NPN transistor; if the black probe on the base gives the 0.6–0.7 V readings, it is a PNP. The base is the common pin either way, and the polarity of the working readings tells you the type.</p>
+<h3>Can a multimeter test a MOSFET the same way?</h3>
+<p>Not with the diode test alone. A MOSFET&#x27;s gate is insulated, so there is no PN junction to measure the way a bipolar transistor has — the diode test only shows the MOSFET&#x27;s internal body diode between source and drain. The quick check is to charge the gate with the meter&#x27;s diode mode (red on gate, black on source), then measure drain-to-source: it should read low while the gate holds charge, then go back to OL after you short the gate to the source. For routine work, a dedicated component tester that identifies MOSFETs automatically is faster and more reliable.</p>
+</div><div class="partsbox"><h3>&#128722; Parts you'll need for this project</h3>
+<p class="sub">Hand-picked gear that matches this guide — buying through these links supports the site at no extra cost to you.</p>
+<ul><li><a class="prod" href="https://www.amazon.com/dp/B07SHLS639?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">KAIWEETS HT118A Digital Multimeter (6000 Counts TRMS, NCV, Auto-Ranging)</a><span class="why">Diode mode with clear 0.6–0.7 V junction readings plus a built-in hFE socket for gain checks, about $29–$36 — the meter this guide&#x27;s tests are written around.</span></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B0DDTM6M6P?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">FNIRSI LCR-P1 Transistor Tester, LCR Meter, Capacitor Tester (ESR, MOSFET/PNP/NPN, USB-C Rechargeable)</a><span class="why">Drop any transistor in the socket and it identifies the type, pinout, and hFE automatically — the fastest way to confirm a part your multimeter flagged as suspicious, about $25–$30.</span></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B07T61SY9Y?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">BOJACK 10 Values 250 Pcs Transistor Assortment Kit (2N2222, 2N3904, BC547, A1015, S8050 and More)</a><span class="why">250 transistors in 10 common NPN and PNP types, 25 of each, so you can practice every test in this guide and always have a known-good part to compare against, about $9–$12.</span></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B01D8KOZF4?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">ELEGOO UNO Project Super Starter Kit with Tutorial (UNO R3)</a><span class="why">Breadboard, LEDs, and resistors included, so a transistor that passes the meter tests can go straight into a working switching circuit to prove it under load, about $43.</span></li>
+</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div><div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div><div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div><div class="pn"><a href="https://electrictechsusa.com/articles/how-to-test-a-resistor-with-a-multimeter-a-beginner-s-step-by-step-gui/"><small>&larr; Previous</small>How to Test a Resistor with a Multimeter: A Beginner&#x27;s Step-by-Step Guide</a></div>
+</div>
+<footer class="site"><div class="wrap">
+<a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/articles/">All Articles</a>
+<p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
+</div></footer>
+<script src="https://pl29415251.profitablecpmratenetwork.com/bc/c9/c1/bcc9c1f2044fb1a300b55a62c069a50e.js"></script>
+</body>
+</html>
