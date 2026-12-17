@@ -52,6 +52,11 @@ ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
 .partsbox a.prod{color:#ffd479;font-weight:700;text-decoration:none;font-size:16px}
 .partsbox a.prod:hover{text-decoration:underline}
 .partsbox .why{display:block;font-size:14px;color:#c6d2de;margin-top:2px}
+.partsbox a.cta{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:#0b0f14;background:var(--acc);padding:6px 14px;border-radius:8px;text-decoration:none}
+.partsbox a.cta:hover{text-decoration:underline}
+.partsbox.compact{padding:16px 20px;margin:24px 0}
+.partsbox.compact li{margin-bottom:8px;padding-bottom:8px}
+.partsbox.compact a.cta{margin:0 0 0 10px;padding:3px 10px;font-size:13px}
 .partsbox .affdisc{margin-top:14px;font-size:12px;color:#9aa7b8}
 .cards{display:grid;gap:16px;margin:20px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--txt);display:block}
@@ -83,7 +88,11 @@ td{color:#d5dce6}
 <div class="meta">Apr 15, 2026 &middot; 8 min read &middot; By ElectricTechs Team</div>
 <img class="hero" src="https://images.unsplash.com/photo-1558002038-1055907df827?w=1600&q=80" alt="Smart Home Wiring: Plan Before You Pull" loading="eager"/>
 <div class="lede">Smart home gear is easy to buy and frustrating to wire as an afterthought. The difference between a clean, reliable smart home and a pile of half-working gadgets is planning done before a single cable is pulled. Here is how to think about wiring for a home that stays smart for the next twenty years.</div>
-<h2>Why planning beats pulling cable twice</h2>
+<div class="partsbox compact"><h3>&#128722; Gear for this project</h3>
+<ul><li><a class="prod" href="https://www.amazon.com/dp/B0CJJH2C2C?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Freenove ESP32 Dev CAM Board Super Starter Kit (173 items)</a><a class="cta" href="https://www.amazon.com/dp/B0CJJH2C2C?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B0BRPP58LS?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">AstroAI Digital Clamp Meter TRMS 6000 Counts (CM600)</a><a class="cta" href="https://www.amazon.com/dp/B0BRPP58LS?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div><h2>Why planning beats pulling cable twice</h2>
 <p>Every smart device needs two things: power and a path for data. Wi-Fi handles data for many gadgets, but Wi-Fi is shared airspace that gets congested, and some devices like cameras and access points genuinely need wired connections to perform. Power is the harder constraint: a smart switch needs a neutral wire, a camera needs either an outlet nearby or PoE, and a tablet dashboard needs a USB feed inside the wall.</p>
 <p>Walk every room on paper before buying anything. Mark where switches, cameras, access points, speakers, and sensors will live, then ask what each location needs: just power, power plus network, or power plus network plus a neutral at the switch. This single planning session prevents the classic regret of finishing drywall and realizing the camera location has no outlet.</p>
 <p>Plan for the devices you will add in five years, not just the ones you own today. Cable is cheap during construction and ruinously expensive after it. An extra run of Cat6 to each room costs almost nothing now and future-proofs everything.</p>
@@ -113,8 +122,8 @@ td{color:#d5dce6}
 <p>Tackle switch boxes one room at a time, checking for neutrals before ordering hardware. And keep a running document of what you installed where; retrofits evolve over years, and the map matters even more when the wiring grew organically instead of from a plan.</p>
 <div class="partsbox"><h3>&#128722; Parts you'll need for this project</h3>
 <p class="sub">Hand-picked gear that matches this guide — buying through these links supports the site at no extra cost to you.</p>
-<ul><li><a class="prod" href="https://www.amazon.com/dp/B0CJJH2C2C?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Freenove ESP32 Dev CAM Board Super Starter Kit (173 items)</a><span class="why">ESP32 + camera unlocks WiFi and IoT projects — the natural upgrade path from Arduino UNO.</span></li>
-<li><a class="prod" href="https://www.amazon.com/dp/B0BRPP58LS?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">AstroAI Digital Clamp Meter TRMS 6000 Counts (CM600)</a><span class="why">Clamp around any wire for an instant current reading — the fastest way to diagnose overloads and faults.</span></li>
+<ul><li><a class="prod" href="https://www.amazon.com/dp/B0CJJH2C2C?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Freenove ESP32 Dev CAM Board Super Starter Kit (173 items)</a><span class="why">ESP32 + camera unlocks WiFi and IoT projects — the natural upgrade path from Arduino UNO.</span><a class="cta" href="https://www.amazon.com/dp/B0CJJH2C2C?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B0BRPP58LS?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">AstroAI Digital Clamp Meter TRMS 6000 Counts (CM600)</a><span class="why">Clamp around any wire for an instant current reading — the fastest way to diagnose overloads and faults.</span><a class="cta" href="https://www.amazon.com/dp/B0BRPP58LS?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
 </ul>
 <p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div><div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div><div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div><div class="pn"><a href="https://electrictechsusa.com/articles/must-have-electrical-tools-for-diyer/"><small>&larr; Previous</small>Must-Have Electrical Tools for Every DIYer</a><a href="https://electrictechsusa.com/articles/diy-led-strip-lighting-under-cabinets/" style="text-align:right"><small>Next &rarr;</small>DIY LED Strip Lighting Under Cabinets</a></div>
 </div>
