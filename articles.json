@@ -1071,6 +1071,11 @@
         "why": "The device this guide installs: 108kA capacity, 20kA nominal discharge current, mounts beside any brand of panel on a dedicated 50A two-pole breaker. Was $123.25 on Amazon on Dec 7, 2026 — check the live price."
       },
       {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The premium 140kA alternative if you want more headroom than the Eaton this guide installs. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
+      },
+      {
         "asin": "B0BRPP58LS",
         "name": "AstroAI Digital Clamp Meter TRMS 6000 Counts (CM600)",
         "why": "Verify the panel is dead before you touch anything"
@@ -1488,6 +1493,11 @@
     "introduction": "Your TV, your computer, your refrigerator — every one of them is one bad surge away from an early retirement. A whole-house surge protector sits in or next to your breaker panel and clamps those surges before they travel through your home's wiring, protecting the hardwired appliances no plug-in strip can ever reach. But not all panel-level protectors are equal: this guide explains which specs actually matter and recommends the current models worth your money. One warning up front: our old top pick, the Siemens FS140, was discontinued in June 2024, so this guide now leads with its replacement, the Siemens BoltShield FSPD140.",
     "parts": [
       {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "Top pick: The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
+      },
+      {
         "asin": "B013WINMK6",
         "name": "Siemens FS140 Whole House Surge Protection Device (140kA, Type 2) — discontinued, remaining stock",
         "why": "Discontinued June 2024 and replaced by the BoltShield FSPD140 (see the guide). If you find remaining FS140 stock: 140,000-amp capacity per phase, NEMA 4X enclosure, and diagnostics with an audible alarm. Prefer the current FSPD140 when buying new."
@@ -1818,6 +1828,11 @@
     "introduction": "A whole-house surge protector (SPD) typically lasts 5 to 10 years, and you should replace it as soon as its status light goes out, its alarm sounds, or it reaches about 10 years old — whichever comes first. A single severe surge, such as a nearby lightning strike, can also wear one out in a day, even if it looks fine from the outside. Because most SPDs fail silently — your power keeps flowing while the protection is gone — the only reliable approach is to check the indicator lights twice a year and treat the device as a consumable, not a fit-and-forget installation.",
     "parts": [
       {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The premium like-for-like replacement tier. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
+      },
+      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (108kA, Type 2)",
         "why": "A universal-fit Type 2 unit that connects to any manufacturer's load center, with LED status indication. 108kA per phase is solid headroom for most homes, and it is a straightforward like-for-like replacement when the old unit was also a Type 2 device."
@@ -1893,6 +1908,11 @@
     "image": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1600&q=80",
     "introduction": "For most homes, a Type 2 surge protector is the right choice: it mounts in or beside your main breaker panel, connects through a dedicated breaker, and satisfies the surge-protection requirement for dwelling units. Choose a Type 1 device instead — or as an added first layer — when your electrician can install protection on the line side of the main disconnect, such as at the meter base, which is the best position for stopping large external surges before they reach your panel. The two types are not a good-better-best ranking; they describe where the device connects, and that location decides which one your home can actually use.",
     "parts": [
+      {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The Type 2 flagship option. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
+      },
       {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (108kA, Type 2)",
@@ -2045,6 +2065,11 @@
     "introduction": "Yes — for most homeowners, a whole-house surge protector is worth it. A professionally installed unit costs roughly $300 to $800 all-in, while a single serious surge can destroy a $2,000–$5,000 HVAC system, a $500–$1,500 refrigerator, and every smart device in the house in the same instant. Industry estimates say 60 to 80 percent of surges actually start inside the home, when large appliances like air conditioners and well pumps cycle on and off — so this is not only about lightning. And since the 2020 National Electrical Code began requiring surge protection on new dwelling-unit services, the code itself has effectively answered the question. The honest exceptions are renters, who cannot modify the panel, and homes with almost nothing electronic worth protecting. This guide runs the real numbers so you can decide which side of the line your home falls on.",
     "parts": [
       {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The premium tier for high-exposure homes. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
+      },
+      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (108kA, Type 2)",
         "why": "A strong mid-price choice at 108kA with LED status indicators and a NEMA 4 enclosure for indoor or outdoor mounting — the best value for most average-exposure homes."
@@ -2120,6 +2145,11 @@
     "image": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1600&q=80",
     "introduction": "For most US homes, an 80,000 to 140,000 amp (80–140 kA) per-phase Type 2 surge protector is the right size: 80 kA covers a typical suburban home, 100–108 kA suits homes with more electronics or moderate lightning exposure, and 140 kA is the pick for storm-prone regions and large homes with expensive gear. The kA rating is the maximum surge current the device can divert in a single event, not the amount of protection it gives every day, and anything below about 50 kA is undersized for whole-house duty in 2026. This guide explains what the rating really means, how to match it to your home, and the three other numbers on the spec sheet that matter just as much.",
     "parts": [
+      {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The 140 kA tier this guide sizes up to. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
+      },
       {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (Type 2, 108kA)",
@@ -2401,6 +2431,11 @@
     "introduction": "No — not against a direct lightning strike on your house. A whole-house surge protector will stop the surges lightning causes indirectly, when a strike hits a power line or the ground nearby and sends a voltage spike down the wires into your home, but the Electrical Safety Foundation International states it plainly: no surge protection device can handle a direct lightning strike. That distinction matters, because most lightning damage to homes comes from those indirect surges, and a properly sized Type 2 SPD at your panel — rated for 80,000 to 140,000 amps of surge current — is the best defense against them. This guide explains what a whole-house unit can and cannot do, the numbers behind the ratings, and the layered setup that gives your home real protection when a storm rolls in.",
     "parts": [
       {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The highest-capacity whole-house layer for lightning-prone areas. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
+      },
+      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection",
         "why": "108,000-amp surge capacity per phase, UL 1449 Type 2, fits any brand of load center, LED status indicators, and a lifetime warranty with up to $75,000 in connected-equipment coverage."
@@ -2612,6 +2647,11 @@
         "asin": "B008VM6MXI",
         "name": "Intermatic AG3000 HVAC Surge Protective Device (120/240V, 50kA, Type 1/2)",
         "why": "The dedicated HVAC SPD installers use most: 50 kA surge rating, UL 1449 listed, watertight NEMA 4X enclosure, and a $7,500 connected-equipment warranty."
+      },
+      {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "Whole-house layer above the dedicated HVAC device. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
       },
       {
         "asin": "B01AQAKRSS",
@@ -2906,6 +2946,11 @@
     "introduction": "No. Do not plug your refrigerator into a standard plug-in surge protector or power strip - plug it directly into a dedicated, grounded wall outlet. A refrigerator's compressor draws a brief startup surge of 10 to 15 amps every time it kicks on, and most plug-in surge protectors are not built for that repeated inrush: they can cut power to the fridge without warning, and a fridge that loses power for hours spoils hundreds of dollars of food. The protection that actually works for a refrigerator is installed at your electrical panel, not at the wall outlet - a whole-house surge protector guards the fridge and every other appliance in the home, and most refrigerator manufacturers say the same thing in their manuals: direct wall connection only.",
     "parts": [
       {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The whole-house flagship protecting the fridge circuit at the panel. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
+      },
+      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (108kA, Type 2)",
         "why": "The proven alternative whole-house SPD: 108 kA, Type 2, UL 1449 listed, and compatible with any brand of load center if your panel layout suits the Eaton form factor better."
@@ -2985,6 +3030,11 @@
         "asin": "B000J2EN4S",
         "name": "Belkin BE112230-08 12-Outlet Surge Protector Power Strip (3,940 Joules)",
         "why": "3,940 joules, 12 outlets with 8 pivoting sockets for bulky power bricks, coax and phone protection, and a $300,000 connected-equipment warranty - ideal for a full home theater stack."
+      },
+      {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The whole-house first layer above the point-of-use strips. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
       }
     ],
     "readTime": "8 min",
@@ -3580,6 +3630,11 @@
         "why": "The dedicated furnace/HVAC pick: UL-listed Type 2 SPD with TPMOV technology, three protection modes (L-G, L-L, L-N), a Type 4X watertight enclosure, green LED status light, and a $7,500 connected-equipment warranty — mounts right at the furnace disconnect."
       },
       {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "Whole-house layer above the dedicated furnace device. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
+      },
+      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Whole-House Surge Protector, Type 2, 108 kA",
         "why": "The value benchmark: a 108kA Type 2 SPD that mounts on any manufacturer's load center, usually under $120 — the device most electrician quotes for whole-house protection are priced against. (Price noted Dec 2026 — check the live price.)"
@@ -3879,6 +3934,11 @@
         "asin": "B01FWAZEIU",
         "name": "APC BE600M1 UPS Battery Backup, 600VA / 330W, 7 Outlets",
         "why": "Keeps a PS5 or Xbox running for several minutes after a blackout so you can save and shut down cleanly, with surge protection built in — the right add-on where outages are common."
+      },
+      {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The whole-house first layer above the point-of-use strips. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
       }
     ],
     "readTime": "9 min",
@@ -4325,6 +4385,11 @@
         "asin": "B0035PQGKU",
         "name": "Tripp Lite TLP1208TELTV 12-Outlet Surge Protector (2160 Joules)",
         "why": "The alternative strip for the camera station: 12 outlets, 2,160 joules, coax and RJ11 data-line protection, an 8 ft cord and $150,000 of connected-equipment insurance — good when the recorder, switch and monitor all need outlets."
+      },
+      {
+        "asin": "B0BN6N3CZN",
+        "name": "Siemens BoltShield FSPD140 Whole House Surge Protection Device (140kA, Type 2)",
+        "why": "The whole-house first layer guarding the panel feeding the camera system. The current Siemens flagship and FS140 replacement: 140kA per phase, Type 2, with status diagnostics. Was $245.86 on Amazon in Dec 2026 — check the live price."
       }
     ],
     "readTime": "9 min",
