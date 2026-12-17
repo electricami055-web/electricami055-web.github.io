@@ -70,6 +70,11 @@ ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
 .partsbox a.prod{color:#ffd479;font-weight:700;text-decoration:none;font-size:16px}
 .partsbox a.prod:hover{text-decoration:underline}
 .partsbox .why{display:block;font-size:14px;color:#c6d2de;margin-top:2px}
+.partsbox a.cta{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:#0b0f14;background:var(--acc);padding:6px 14px;border-radius:8px;text-decoration:none}
+.partsbox a.cta:hover{text-decoration:underline}
+.partsbox.compact{padding:16px 20px;margin:24px 0}
+.partsbox.compact li{margin-bottom:8px;padding-bottom:8px}
+.partsbox.compact a.cta{margin:0 0 0 10px;padding:3px 10px;font-size:13px}
 .partsbox .affdisc{margin-top:14px;font-size:12px;color:#9aa7b8}
 .cards{display:grid;gap:16px;margin:20px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--txt);display:block}
@@ -159,8 +164,11 @@ def page_shell(title, desc, url, body_html, schema=None, og_image=None):
 
 SITE_AFFILIATE_TAG = "nomanahmad0e-20"  # website uses the main/default Associates tag
 
-def parts_box(a):
-    """Affiliate 'parts you'll need' box. Reads a['parts'] = [{name, asin, why}]."""
+def parts_box(a, compact=False):
+    """Affiliate 'parts you'll need' box. Reads a['parts'] = [{name, asin, why}].
+    compact=True renders the short after-intro version (name + CTA only);
+    the full version (with 'why' text) renders before the FAQ. Audit 2026-12-16:
+    the box previously sat at ~88% of page length, after the FAQ."""
     parts = a.get("parts") or []
     parts = [p for p in parts if p.get("asin")]
     if not parts:
@@ -169,9 +177,14 @@ def parts_box(a):
     for p in parts:
         url = f"https://www.amazon.com/dp/{p['asin']}?tag={SITE_AFFILIATE_TAG}"
         items += f'<li><a class="prod" href="{url}" target="_blank" rel="nofollow sponsored noopener">{esc(p["name"])}</a>'
-        if p.get("why"):
+        if not compact and p.get("why"):
             items += f'<span class="why">{esc(p["why"])}</span>'
+        items += f'<a class="cta" href="{url}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a>'
         items += "</li>\n"
+    if compact:
+        return f"""<div class="partsbox compact"><h3>&#128722; Gear for this project</h3>
+<ul>{items}</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div>"""
     return f"""<div class="partsbox"><h3>&#128722; Parts you'll need for this project</h3>
 <p class="sub">Hand-picked gear that matches this guide — buying through these links supports the site at no extra cost to you.</p>
 <ul>{items}</ul>
@@ -189,6 +202,7 @@ def books_box(a):
         items += f'<li><a class="prod" href="{url}" target="_blank" rel="nofollow sponsored noopener">{esc(b["name"])}</a>'
         if b.get("why"):
             items += f'<span class="why">{esc(b["why"])}</span>'
+        items += f'<a class="cta" href="{url}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a>'
         items += "</li>\n"
     return f"""<div class="partsbox"><h3>&#128218; Recommended reading</h3>
 <p class="sub">Books that go deeper on the topics in this guide — buying through these links supports the site at no extra cost to you.</p>
@@ -218,12 +232,13 @@ def article_page(a, prev_a, next_a):
 <img class="hero" src="{img}" alt="{esc(a['title'])}" loading="eager"/>
 <div class="lede">{esc(a['introduction'])}</div>
 """
+    body += parts_box(a, compact=True)
     for s in a["sections"]:
         if s["heading"]:
             body += f"<h2>{esc(s['heading'])}</h2>\n"
         body += paras(s["body"]) + "\n"
-    body += faq_block(a)
     body += parts_box(a)
+    body += faq_block(a)
     body += books_box(a)
     body += """<div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div>"""
     body += """<div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div>"""
