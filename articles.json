@@ -1065,11 +1065,6 @@
     "introduction": "A single lightning strike or a hiccup on the power grid can send a surge of electricity through your home and destroy thousands of pounds' worth of electronics in a fraction of a second. A whole-house surge protector guards your entire electrical panel against these spikes \u2014 and installing one is a realistic weekend project for a careful DIYer. Here is how it works, how to choose the right unit, and how to install it without putting yourself at risk.",
     "parts": [
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "The actual unit this guide installs \u2014 Type 2 SPD, 140,000A capacity, 10-year warranty"
-      },
-      {
         "asin": "B0BRPP58LS",
         "name": "AstroAI Digital Clamp Meter TRMS 6000 Counts (CM600)",
         "why": "Verify the panel is dead before you touch anything"
@@ -1403,11 +1398,6 @@
         "asin": "B000J2EN4S",
         "name": "Belkin BE112230-08 12-Outlet Surge Protector (3,940 Joules)",
         "why": "The point-of-use shield this guide is built around: 3,940 joules, UL 1449 listed, coax and phone-line protection, and a $300,000 connected-equipment warranty \u2014 sits under the desk and absorbs the spikes that get past your panel."
-      },
-      {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "Type 2 SPD that installs in your breaker panel and clamps surges where power enters the home \u2014 pairs with the Belkin for the layered defense described above. Panel work: follow our whole-house guide or call an electrician."
       }
     ],
     "readTime": "9 min",
@@ -1648,11 +1638,6 @@
         "asin": "B00CONA1OQ",
         "name": "Square D HEPD80 Whole House Surge Protective Device (Type 1, 80kA)",
         "why": "The budget reference point: an 80kA Type 1 SPD, NEMA 4X indoor/outdoor, often around $70 \u2014 handy for checking whether your electrician's device markup looks steep."
-      },
-      {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "The premium pick from our buying guide: 140kA in a compact breaker-style package \u2014 worth pricing if your quote includes a higher-tier device."
       }
     ],
     "readTime": "8 min",
@@ -1804,11 +1789,6 @@
     "introduction": "A whole-house surge protector (SPD) typically lasts 5 to 10 years, and you should replace it as soon as its status light goes out, its alarm sounds, or it reaches about 10 years old \u2014 whichever comes first. A single severe surge, such as a nearby lightning strike, can also wear one out in a day, even if it looks fine from the outside. Because most SPDs fail silently \u2014 your power keeps flowing while the protection is gone \u2014 the only reliable approach is to check the indicator lights twice a year and treat the device as a consumable, not a fit-and-forget installation.",
     "parts": [
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "The clearest end-of-life warning of any common SPD: green LEDs, an audible alarm, a flashing red service light, and ground-reference monitoring that also flags a compromised neutral-to-ground bond. 140kA per phase and a 10-year product warranty make it the default replacement in storm-prone areas."
-      },
-      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (108kA, Type 2)",
         "why": "A universal-fit Type 2 unit that connects to any manufacturer's load center, with LED status indication. 108kA per phase is solid headroom for most homes, and it is a straightforward like-for-like replacement when the old unit was also a Type 2 device."
@@ -1878,11 +1858,6 @@
     "image": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1600&q=80",
     "introduction": "For most homes, a Type 2 surge protector is the right choice: it mounts in or beside your main breaker panel, connects through a dedicated breaker, and satisfies the surge-protection requirement for dwelling units. Choose a Type 1 device instead \u2014 or as an added first layer \u2014 when your electrician can install protection on the line side of the main disconnect, such as at the meter base, which is the best position for stopping large external surges before they reach your panel. The two types are not a good-better-best ranking; they describe where the device connects, and that location decides which one your home can actually use.",
     "parts": [
-      {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA, Type 2)",
-        "why": "The default Type 2 pick for most homes: 140kA per phase, UL 1449 listed, fits any brand of load centre, and its audible alarm plus flashing red service light mean a spent protector can never fail silently. 10-year product warranty."
-      },
       {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (108kA, Type 2)",
@@ -2029,11 +2004,6 @@
     "introduction": "Yes \u2014 for most homeowners, a whole-house surge protector is worth it. A professionally installed unit costs roughly $300 to $800 all-in, while a single serious surge can destroy a $2,000\u2013$5,000 HVAC system, a $500\u2013$1,500 refrigerator, and every smart device in the house in the same instant. Industry estimates say 60 to 80 percent of surges actually start inside the home, when large appliances like air conditioners and well pumps cycle on and off \u2014 so this is not only about lightning. And since the 2020 National Electrical Code began requiring surge protection on new dwelling-unit services, the code itself has effectively answered the question. The honest exceptions are renters, who cannot modify the panel, and homes with almost nothing electronic worth protecting. This guide runs the real numbers so you can decide which side of the line your home falls on.",
     "parts": [
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA, Type 2)",
-        "why": "The highest-capacity option here at 140kA per phase, with a 10-year product and connected-equipment warranty, audible alarm plus LED status lights, and a NEMA 4X enclosure that fits any brand of load center."
-      },
-      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (108kA, Type 2)",
         "why": "A strong mid-price choice at 108kA with LED status indicators and a NEMA 4 enclosure for indoor or outdoor mounting \u2014 the best value for most average-exposure homes."
@@ -2103,11 +2073,6 @@
     "image": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1600&q=80",
     "introduction": "For most US homes, an 80,000 to 140,000 amp (80\u2013140 kA) per-phase Type 2 surge protector is the right size: 80 kA covers a typical suburban home, 100\u2013108 kA suits homes with more electronics or moderate lightning exposure, and 140 kA is the pick for storm-prone regions and large homes with expensive gear. The kA rating is the maximum surge current the device can divert in a single event, not the amount of protection it gives every day, and anything below about 50 kA is undersized for whole-house duty in 2026. This guide explains what the rating really means, how to match it to your home, and the three other numbers on the spec sheet that matter just as much.",
     "parts": [
-      {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "The top tier in this sizing guide: 140,000 amps per phase, 600 V VPR, and a 10-year product and connected-equipment warranty \u2014 the pick for storm-prone regions and large homes."
-      },
       {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (Type 2, 108kA)",
@@ -2373,11 +2338,6 @@
     "introduction": "No \u2014 not against a direct lightning strike on your house. A whole-house surge protector will stop the surges lightning causes indirectly, when a strike hits a power line or the ground nearby and sends a voltage spike down the wires into your home, but the Electrical Safety Foundation International states it plainly: no surge protection device can handle a direct lightning strike. That distinction matters, because most lightning damage to homes comes from those indirect surges, and a properly sized Type 2 SPD at your panel \u2014 rated for 80,000 to 140,000 amps of surge current \u2014 is the best defense against them. This guide explains what a whole-house unit can and cannot do, the numbers behind the ratings, and the layered setup that gives your home real protection when a storm rolls in.",
     "parts": [
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device",
-        "why": "140,000-amp surge capacity per phase, UL 1449 Type 2, NEMA 4X enclosure for indoor or outdoor mounting, and a 10-year product and connected-equipment warranty \u2014 the highest-capacity residential SPD for lightning-prone areas."
-      },
-      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection",
         "why": "108,000-amp surge capacity per phase, UL 1449 Type 2, fits any brand of load center, LED status indicators, and a lifetime warranty with up to $75,000 in connected-equipment coverage."
@@ -2585,11 +2545,6 @@
         "why": "The dedicated HVAC SPD installers use most: 50 kA surge rating, UL 1449 listed, watertight NEMA 4X enclosure, and a $7,500 connected-equipment warranty."
       },
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA, Type 2)",
-        "why": "The whole-house layer: 140,000 amps per phase, 10-year product and connected-equipment warranty, fits any brand of load center."
-      },
-      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (108kA, Type 2)",
         "why": "Whole-house alternative at 108 kA with a limited lifetime warranty and a compact NEMA 4 enclosure that mounts beside almost any panel."
@@ -2740,11 +2695,6 @@
         "why": "The DC-side protector this guide recommends: Type 2, 100\u20131,000 V range with 40 kA maximum discharge current and replaceable modules, sized for the residential PV strings covered here."
       },
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device, 140 kA",
-        "why": "The AC-side layer: a 140 kA whole-house SPD at the main panel that protects the inverter's grid connection and every other circuit in the home \u2014 the site's verified pick from E028 and E030."
-      },
-      {
         "asin": "B0BRPP58LS",
         "name": "AstroAI Digital Clamp Meter TRMS 6000 Counts (CM600)",
         "why": "Check string voltage and verify grounding before touching anything in the combiner box \u2014 a clamp meter is the safe way to confirm what is live and what is not."
@@ -2881,11 +2831,6 @@
     "introduction": "No. Do not plug your refrigerator into a standard plug-in surge protector or power strip - plug it directly into a dedicated, grounded wall outlet. A refrigerator's compressor draws a brief startup surge of 10 to 15 amps every time it kicks on, and most plug-in surge protectors are not built for that repeated inrush: they can cut power to the fridge without warning, and a fridge that loses power for hours spoils hundreds of dollars of food. The protection that actually works for a refrigerator is installed at your electrical panel, not at the wall outlet - a whole-house surge protector guards the fridge and every other appliance in the home, and most refrigerator manufacturers say the same thing in their manuals: direct wall connection only.",
     "parts": [
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA, Type 2)",
-        "why": "The protection this guide recommends: 140,000 amps per phase at the panel, UL 1449 listed, with a 10-year product and connected-equipment warranty - it guards the fridge without ever sitting between it and the wall."
-      },
-      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (108kA, Type 2)",
         "why": "The proven alternative whole-house SPD: 108 kA, Type 2, UL 1449 listed, and compatible with any brand of load center if your panel layout suits the Eaton form factor better."
@@ -2964,11 +2909,6 @@
         "asin": "B000J2EN4S",
         "name": "Belkin BE112230-08 12-Outlet Surge Protector Power Strip (3,940 Joules)",
         "why": "3,940 joules, 12 outlets with 8 pivoting sockets for bulky power bricks, coax and phone protection, and a $300,000 connected-equipment warranty - ideal for a full home theater stack."
-      },
-      {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "First layer of defense at the electrical panel - 140,000-amp rating knocks large external surges down before they reach any outlet in the house. Install by a licensed electrician."
       }
     ],
     "readTime": "8 min",
@@ -3181,11 +3121,6 @@
     "introduction": "Yes, your dishwasher needs surge protection - but probably not the way you think. A modern dishwasher is no longer a simple motor and timer: its electronic control board manages wash cycles, water temperature, the heating element, and leak sensors, and that board costs $300 to $800 to replace when a voltage spike kills it. The catch is that most built-in dishwashers are hardwired, so a plug-in power strip cannot protect them at all - the only real protection is a whole-house surge protector at the breaker panel, which costs $100 to $300 installed and shields every appliance in your home at once.",
     "parts": [
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protector, Type 2, 140 kA",
-        "why": "The best single layer of protection for a hardwired dishwasher: a Type 2 SPD that mounts at the panel, fits any brand of load center, and shields the dishwasher plus every other appliance in the home with 140,000 amps of surge capacity."
-      },
-      {
         "asin": "B0012YFXSW",
         "name": "APC P11VNT3 11-Outlet Surge Protector, 3,020 Joules",
         "why": "For portable or countertop dishwashers that plug into a standard outlet: 3,020 joules, a 15-amp rating, and a lifetime warranty with $100,000 connected-equipment coverage."
@@ -3255,11 +3190,6 @@
     "image": "https://images.unsplash.com/photo-1690731849383-514935755156?w=1600&q=80",
     "introduction": "Yes, your microwave needs surge protection - but not with just any power strip. A modern microwave is a small computer wrapped around a magnetron: its electronic control board runs the cooking programs, the display, and the sensor that judges when food is done, and that board costs $150 to $400 to replace when a voltage spike kills it. The good news is that most countertop microwaves plug into a standard outlet, so a UL 1449-listed protector rated for 15 amps and at least 1,000 joules does the job for $25 to $60 - and a whole-house surge protector at the breaker panel covers over-the-range models that no plug-in strip can reach.",
     "parts": [
-      {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protector, Type 2, 140 kA",
-        "why": "The best single layer of protection for any microwave, including hardwired over-the-range models: a Type 2 SPD that mounts at the panel, fits any brand of load center, and shields the microwave plus every other appliance in the home with 140,000 amps of surge capacity."
-      },
       {
         "asin": "B0012YFXSW",
         "name": "APC P11VNT3 11-Outlet Surge Protector, 3,020 Joules",
@@ -3423,11 +3353,6 @@
     "introduction": "Yes, your dryer needs surge protection - but not the kind you plug into the wall. An electric dryer runs on a 240-volt, 30-amp circuit, and no standard plug-in surge strip fits that outlet or that voltage, so the only protection that actually covers a dryer is a whole-house Type 2 surge protective device (SPD) installed at your breaker panel. A typical unit costs $70 to $150, plus $150 to $300 of electrician labor, and it protects every circuit in the house, not just the dryer. That matters because a single surge can destroy a dryer's electronic control board - a $200 to $400 repair on a $600 to $1,200 appliance - and modern dryers are far more electronic than the machines they replaced.",
     "parts": [
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protector, Type 2, 140 kA",
-        "why": "The premium whole-house pick from our buying guide: 140kA capacity, LED plus audible status alerts, NEMA 4X enclosure, and it fits any brand of panel - the unit that actually protects a 240V dryer circuit."
-      },
-      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Whole-House Surge Protector, Type 2, 108 kA",
         "why": "The value benchmark for this guide: a 108kA Type 2 SPD that mounts on any manufacturer's load center, usually under $120 - the device most electrician quotes are priced against."
@@ -3578,11 +3503,6 @@
         "why": "The dedicated furnace/HVAC pick: UL-listed Type 2 SPD with TPMOV technology, three protection modes (L-G, L-L, L-N), a Type 4X watertight enclosure, green LED status light, and a $7,500 connected-equipment warranty \u2014 mounts right at the furnace disconnect."
       },
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protector, Type 2, 140 kA",
-        "why": "The premium whole-house pick from our buying guide: 140kA capacity, LED plus audible status alerts, NEMA 4X enclosure, and it fits any brand of panel \u2014 the first layer that protects the furnace circuit along with everything else in the home."
-      },
-      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Whole-House Surge Protector, Type 2, 108 kA",
         "why": "The value benchmark: a 108kA Type 2 SPD that mounts on any manufacturer's load center, usually under $120 \u2014 the device most electrician quotes for whole-house protection are priced against."
@@ -3647,11 +3567,6 @@
     "image": "https://images.pexels.com/photos/28479466/pexels-photo-28479466.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "introduction": "Yes \u2014 if your water heater has electronic controls, it needs surge protection, and because most water heaters are hardwired, that protection has to come from a whole-house surge protector at your electrical panel, not a plug-in power strip. A single surge from lightning, utility switching, or power coming back after an outage can fry a tankless control board ($300\u2013$900 to replace) or an electric tank's thermostats and elements, while a whole-house SPD costs roughly $250\u2013$500 installed and protects every appliance in your home. This guide explains which heaters are most at risk, how surges reach them, and the two layers of protection worth installing.",
     "parts": [
-      {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "The premium pick for this job: 140kA of surge capacity, UL 1449 listed, NEMA 4X enclosure for indoor or outdoor mounting, and a three-stage notification system (audible alarm plus status LEDs) so you always know the heater is still protected."
-      },
       {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (Type 2, 108kA)",
@@ -3728,11 +3643,6 @@
         "why": "The plug-in layer: 3,020 joules of UL 1449-listed protection with a clear status LED and a 15-amp capacity that handles a 1/3 HP pump's startup inrush. Give the pump its own unit \u2014 plug in the pump and its backup charger only, and keep freezers and tools on a separate circuit."
       },
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "The premium pick for this job: 140kA of surge capacity, UL 1449 listed, NEMA 4X enclosure for indoor or outdoor mounting, and a three-stage notification system (audible alarm plus status LEDs) so you always know the pump circuit is still protected."
-      },
-      {
         "asin": "B01AQAKRSS",
         "name": "Eaton CHSPT2ULTRA Ultimate Surge Protection Device (Type 2, 108kA)",
         "why": "The value benchmark: a 108kA Type 2 SPD that fits any brand of load center and connects through a dedicated two-pole breaker \u2014 the unit most electrician quotes for whole-house protection are priced against."
@@ -3801,11 +3711,6 @@
         "asin": "B0012YFXSW",
         "name": "APC P11VNT3 11-Outlet Surge Protector, 3,020 Joules",
         "why": "The plug-in layer: 3,020 joules of UL 1449-listed protection with a clear status LED and a 15-amp capacity that easily handles an opener's startup inrush. Plug the opener into one outlet and leave the rest for the garage's other small electronics \u2014 or use a compact single-outlet unit if the ceiling outlet is tight."
-      },
-      {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "The premium whole-house pick: 140kA of surge capacity, UL 1449 listed, NEMA 4X enclosure for indoor or outdoor mounting, and a three-stage notification system (audible alarm plus status LEDs) so you always know the panel protection is still alive."
       },
       {
         "asin": "B01AQAKRSS",
@@ -4248,11 +4153,6 @@
     "introduction": "Yes \u2014 if your home runs on a well, a surge protector for the well pump is one of the highest-value electrical upgrades you can buy. A submersible well pump costs $800 to $2,000 for the pump alone and $1,500 to $4,000 installed, yet it is hardwired at 240 volts, impossible to unplug, and fed by a long underground cable that acts like an antenna for lightning-induced voltage. Layered protection \u2014 a whole-house SPD at your main panel plus a dedicated 240V SPD at the pump's control box \u2014 typically costs $300 to $700 installed, which is less than a third of one pump replacement. This guide explains why well pumps are unusually exposed, what a surge actually destroys, and exactly which devices to install.",
     "parts": [
       {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "The panel layer for the well-pump circuit: 140kA of Type 2 protection with a NEMA 4X enclosure and a 3-stage alarm/LED notification system, typically $70\u2013$120 \u2014 the highest-capacity residential unit in this guide."
-      },
-      {
         "asin": "B008VM6MXI",
         "name": "Intermatic AG3000 120/240V Surge Protective Device (Type 1/2, 50kA)",
         "why": "The dedicated pump-side unit: a compact 120/240V SPD with TPMOV technology and a watertight Type 4X enclosure, made to wire in at a disconnect or control box \u2014 exactly where a well pump needs its second layer."
@@ -4322,11 +4222,6 @@
     "image": "https://images.pexels.com/photos/7508684/pexels-photo-7508684.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "introduction": "Yes \u2014 if your security cameras matter to you, they need surge protection, and a single power strip is not enough. Cameras sit outside on the wall, their cables run tens of metres through the building, and most systems funnel every camera through one recorder (an NVR or DVR), so one surge can kill the cameras and the footage at the same time. The fix is layered: a whole-house surge protector at the panel to blunt the big events, a quality point-of-use strip with data-line protection where the recorder plugs in, and protection on the Ethernet or coax lines themselves. Done that way, a typical home camera system is protected for roughly $100\u2013$200 in hardware, and the recorder \u2014 the one box whose failure loses every camera at once \u2014 gets the strongest defence.",
     "parts": [
-      {
-        "asin": "B013WINMK6",
-        "name": "Siemens FS140 Whole House Surge Protection Device (140kA)",
-        "why": "The panel layer for the whole system: 140kA of Type 2 protection with a NEMA 4X enclosure and a 3-stage alarm/LED notification system, typically $70\u2013$120 \u2014 it blunts big mains surges before they reach the camera circuits."
-      },
       {
         "asin": "B0012YFXSW",
         "name": "APC SurgeArrest P11VNT3 11-Outlet Surge Protector (3020 Joules)",
