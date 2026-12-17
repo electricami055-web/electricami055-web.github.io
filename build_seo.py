@@ -234,7 +234,7 @@ def article_page(a, prev_a, next_a):
     article_schema = {
         "@type": "Article",
         "headline": a["title"], "description": desc, "image": img,
-        "datePublished": d_iso, "dateModified": d_iso,
+        "datePublished": d_iso, "dateModified": parse_date(a.get("dateModified") or a["date"]),
         "author": {"@type": "Organization", "name": "ElectricTechs", "url": BASE},
         "publisher": {"@type": "Organization", "name": "ElectricTechs", "url": BASE},
         "mainEntityOfPage": url,
