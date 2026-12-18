@@ -5535,5 +5535,80 @@
     "why": "The heavy-joint step-up: a 110W heater for fast recovery on thick wire, connectors and ground planes, 200 to 480 degrees C (392 to 896 degrees F), four memory channels, sleep mode and calibration. Built for 110 to 127V US outlets. Check the live price on Amazon."
    }
   ]
+ },
+ {
+  "id": "E081",
+  "title": "Soldering Iron Tips Explained: Chisel vs Conical vs Bevel",
+  "subtitle": "For most electronics work, a 2.4 mm chisel tip beats the fine conical tip in the box. Here is how chisel, conical, bevel and knife tips compare, and which sizes to buy.",
+  "category": "Electrical Tools",
+  "date": "Dec 18, 2026",
+  "readTime": "8 min",
+  "image": "https://images.unsplash.com/photo-1581090465980-58ea88b43443?w=1600&q=80",
+  "introduction": "For most electronics work, fit a 2.4 mm chisel tip and leave the fine conical tip that came in the box in the drawer. A chisel's flat face puts far more hot metal against the pad and the lead at once, so a typical through-hole joint flows in 2 to 3 seconds at 320 to 350 \u00b0C (608 to 662 \u00b0F) instead of sitting there cooking while a needle point struggles to transfer heat. Tip shape is not a matter of taste: it controls how much heat reaches the joint, how much solder the tip can carry, and whether you can bridge two pins on purpose when drag soldering surface-mount parts. This guide explains the four shapes you will actually meet \u2014 chisel, conical, bevel and knife \u2014 the sizes worth owning, how to check that a replacement tip fits your iron, and the signs that a tip is worn out rather than just dirty.",
+  "sections": [
+   {
+    "heading": "Why tip shape matters more than tip size",
+    "body": "Heat moves from the iron into the joint through the contact patch where tip, pad and component lead touch, with a thin film of molten solder acting as the bridge. A bigger, flatter contact patch moves heat faster, which is why a 2.4 mm chisel can melt a joint in 2 to 3 seconds while a 0.5 mm conical point on the same 60 W station can take 6 seconds or more on the identical joint. That extra time is not harmless: prolonged heating lifts pads, cooks flux until it stops working, and can damage heat-sensitive parts such as LEDs and electrolytic capacitors.\n\nThis is the counter-intuitive part for beginners. A fine point feels more precise, so new solderers reach for the smallest tip they own, then compensate for the slow heat transfer by turning the station up to 400 \u00b0C or beyond. The joint still heats slowly, but the tip oxidises much faster at that temperature and the flux burns off before the solder wets the pad. The correct fix is almost always a wider tip at a moderate temperature \u2014 around 320 \u00b0C for leaded 63/37 solder, which melts at 183 \u00b0C, and 340 to 360 \u00b0C for lead-free SAC305, which melts near 217 \u00b0C.\n\nA useful rule of thumb: choose the widest tip that fits the joint without touching neighbouring pads. For standard 2.54 mm (0.1 inch) pitch through-hole work, that is usually a 2.4 mm chisel. For 0805 and 0603 surface-mount parts, a 1.2 to 1.6 mm chisel or a small bevel is plenty. Reserve genuinely fine tips for inspection and touch-up work, not for making the joint in the first place."
+   },
+   {
+    "heading": "The four tip shapes, compared",
+    "body": "Manufacturers name tips with letter codes \u2014 D for chisel (sometimes called screwdriver), B for conical, C for bevel (also called hoof), and K for knife \u2014 usually with a number for the width in millimetres, so a 900M-T-2.4D is a 2.4 mm chisel. The table below summarises what each shape is genuinely good at.\n\n| Tip shape | Common sizes | Best for | Weakness |\n|---|---|---|---|\n| Chisel (D) | 1.2, 1.6, 2.4, 3.2 mm | Through-hole joints, wires, general work | Too wide for the finest SMD pads |\n| Conical (B) | 0.2 to 1.0 mm point | Touch-ups, inspection, very tight spots | Poor heat transfer, slow joints |\n| Bevel / hoof (C) | 2C, 3C, 4C (about 2 to 4 mm) | Drag soldering SMD pins, carrying solder | Needs practice to control solder volume |\n| Knife (K) | About 5 mm blade | Drag soldering, bridges, desoldering, cutting | Easy to bridge or damage adjacent parts |\n\nThe chisel is the default because its flat face does two jobs at once: it heats the pad and the lead together, and its edge can be rotated to present a narrow profile when space is tight. A 2.4 mm chisel turned sideways behaves like a much smaller tip, which is why experienced solderers rarely swap tips mid-board. The bevel, or hoof, has a flat angled face with a small hollow that holds a reservoir of molten solder; that reservoir is exactly what drag soldering a row of QFP or SOIC pins needs, because the tip feeds solder as it slides along the pins. The knife does the same job with a longer edge and is also handy for removing solder bridges and for desoldering multi-pin parts one side at a time.\n\nThe conical point is the most misunderstood shape. It is genuinely useful for rework in a crowded corner, for touching up a single pin without disturbing its neighbours, and for soldering fine wires onto small pads where a chisel would swamp the joint. But as a general-purpose tip it is the slowest option you own, and the fine point oxidises and wears quickly because all the work happens on a tiny area of plating."
+   },
+   {
+    "heading": "Which sizes should a beginner actually buy?",
+    "body": "You do not need a drawer of twenty tips. A practical starter set is three chisels \u2014 1.2 mm, 2.4 mm and 3.2 or 5.2 mm \u2014 plus one bevel around 3C if you plan any surface-mount work. The 2.4 mm will do roughly 80 percent of your joints: resistors, capacitors, pin headers, switches and hook-up wire up to about 20 AWG. The 1.2 mm covers 0603 and 0805 parts and tighter through-hole work. The wide 3.2 or 5.2 mm chisel is for the joints that swallow heat \u2014 thick wire of 14 to 16 AWG, connector shells, ground planes and the tabs on voltage regulators \u2014 where a small tip simply cannot keep up no matter how high you set the temperature.\n\nAssortment packs of ten 900M-series tips typically cost less than a single genuine manufacturer tip and include chisel, conical, bevel and knife profiles, which makes them a cheap way to discover which shapes you reach for. Treat them as consumables: the iron plating on budget tips is thinner, so they oxidise and pit sooner than a genuine Hakko T18 or Weller ET tip. Once you know your two or three favourite profiles, replacing those in a name-brand version usually pays for itself in longer life and faster, cleaner joints.\n\nWhatever you buy, match the tip series to your iron before you order. The 900M pattern (about 6 mm outside diameter with a roughly 4 mm bore) fits Hakko 936-style stations and most Yihua, Aoyue, Atten and X-Tronic models, but it does not fit the Hakko 908 or 900S irons. Hakko's current FX-888D family uses T18 tips, Weller stations commonly use ET tips, and cartridge-style irons such as the Pinecil and TS100 use their own integrated tips where the heater is part of the tip. A tip that wobbles in the barrel or sits loosely on the heater will never transfer heat properly, however good its shape is."
+   },
+   {
+    "heading": "Matching the tip to the job: worked examples",
+    "body": "Consider three common jobs. Soldering a row of pin headers onto a prototyping board: a 2.4 mm chisel at 330 \u00b0C, touched to pad and pin together for about 2 seconds per joint, gives shiny, concave fillets all the way down the row. The same row with a 0.5 mm conical tip takes twice as long per pin and tempts you to raise the temperature, which is how header plastic gets melted. The tip, not the wattage, was the bottleneck.\n\nDrag soldering a 32-pin QFP chip is the opposite problem: you want to solder eight pins in one pass, so a bevel (3C) or knife tip loaded with a small bead of solder, drawn slowly along the pin row with plenty of flux, is the right tool. A chisel can do it, but it carries less solder and is more likely to leave bridges that need cleaning up with wick. For a single 0603 resistor, by contrast, a 1.2 mm chisel touched to each end in turn is faster and cleaner than a needle point, because the flat face heats the pad and the component termination together.\n\nHeavy work makes the case most clearly. Soldering 14 AWG silicone wire to an XT60 connector needs a 3.2 or 5.2 mm chisel and a station that can recover quickly; the copper mass of the wire pulls heat away faster than a small tip can replace it, and the result with the wrong tip is a dull, grainy cold joint that can fail under load. If a joint will not flow within about 4 seconds, stop, let it cool, and fit a wider tip rather than holding the iron on longer."
+   },
+   {
+    "heading": "Looking after tips so they last",
+    "body": "A soldering tip is a copper core with iron plating, and the plating is what solder wets. Everything that damages that plating shortens the tip's life: running above about 380 \u00b0C for long periods, scraping the tip with a file or sandpaper, using it to pry or lever components, and leaving it sitting hot and dry in the stand. A tip left idling at 350 \u00b0C with no solder on it oxidises in minutes, which is why the working face turns dull grey and solder starts balling up instead of spreading.\n\nThe habits that prevent this are simple. Keep the working face tinned with a blob of fresh solder whenever the iron is hot, and add a fresh coating before you switch off so the tip cools under a protective layer. Clean the tip in brass wool rather than a wet sponge where you can: brass wool removes oxide without the thermal shock of cold water, which can crack plating over time. If a tip is blackened and will not take solder, a tip tinner compound (a paste of solder powder and aggressive flux) can restore it \u2014 but never file a tip back to bright copper, because bare copper dissolves into molten solder and the tip will erode within hours.\n\nTurn the station down or off when you step away. Many digital stations have a sleep mode that drops to around 200 \u00b0C after a few idle minutes, and using it can double tip life. Expect a quality tip in regular hobby use to last many months; if you are replacing tips every few weeks, the cause is almost always excessive temperature or a dry, untinned tip rather than a faulty product."
+   },
+   {
+    "heading": "When to replace a tip (and when to just clean it)",
+    "body": "Replace a tip when the plating is visibly pitted, cratered or eaten away so the profile has changed shape, when solder refuses to wet the face even after brass-wool cleaning and tip tinner, or when the tip has thinned so much that it no longer makes firm contact with the heater. A worn tip shows up in your work before you notice it visually: joints take longer, you keep nudging the temperature up, and fillets look dull even with fresh solder and flux.\n\nDo not replace a tip merely because it looks dark. Surface oxidation is normal and reversible with cleaning and re-tinning, and a well-kept tip can look quite discoloured on the shank while the working face is still perfect. Judge the last 3 to 4 mm \u2014 the part that actually touches the joint. If that section is smooth, takes a shiny coating of solder evenly, and heats a joint in 2 to 3 seconds, it has plenty of life left.\n\nFinally, a safety note that applies to every tip change: tips and barrels stay hot enough to burn for several minutes after switch-off, and a tip at 350 \u00b0C will melt cable insulation, bench mats and skin on contact. Change tips with the iron cool or using the heat-resistant pad or pliers supplied with your station, keep the iron in its stand between joints, and work with ventilation or a fume extractor, since flux smoke is an irritant. If you are ever soldering mains wiring rather than electronics, that is a different job entirely \u2014 switch the breaker off, verify the circuit is dead, and call a licensed electrician if you are in any doubt."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the best soldering iron tip for beginners?",
+    "a": "A 2.4 mm chisel tip is the best default for beginners. Its flat face heats the pad and component lead together, so typical through-hole joints flow in 2 to 3 seconds at 320 to 350 \u00b0C, and it can be rotated sideways for tighter spots. Add a 1.2 mm chisel for small surface-mount parts and a wider 3.2 mm chisel for thick wire and connectors."
+   },
+   {
+    "q": "Chisel vs conical tip: which should I use?",
+    "a": "Use a chisel for almost everything and a conical point only for touch-ups in crowded areas. The chisel's flat face transfers far more heat, making joints faster and cleaner at a lower temperature. A fine conical tip heats slowly, which tempts you to raise the temperature, oxidising the tip and burning off flux before the joint wets."
+   },
+   {
+    "q": "What does 900M-T-2.4D mean on a soldering tip?",
+    "a": "It is a part code: 900M is the tip series that fits Hakko 936-style stations and most Yihua, Aoyue and Atten irons, T is the standard length, 2.4 is the width in millimetres, and D denotes a chisel (screwdriver) profile. B means conical, C means bevel or hoof, and K means knife. Always match the series to your iron, because a loose-fitting tip transfers heat badly."
+   },
+   {
+    "q": "Why will solder not stick to my soldering iron tip?",
+    "a": "The working face has oxidised, usually from sitting hot and dry or running above about 380 \u00b0C. Clean it in brass wool, then melt fresh solder onto it until the face takes an even, shiny coating; a tip tinner compound helps with stubborn cases. Never file or sand the tip, as that removes the iron plating and destroys it. Keep the tip tinned with solder whenever it is hot to prevent it happening again."
+   },
+   {
+    "q": "How long does a soldering iron tip last?",
+    "a": "A quality tip in regular hobby use typically lasts many months, and a well-kept one can last a year or more. Life depends mostly on temperature and habits: running at 320 to 350 \u00b0C, keeping the face tinned, cleaning in brass wool and using sleep mode all extend it. Replace the tip when the plating is pitted or solder will no longer wet the face after cleaning."
+   }
+  ],
+  "parts": [
+   {
+    "name": "Saipe 10-Piece 900M-T Soldering Iron Tip Set (for Hakko, Yihua, Atten and similar stations)",
+    "asin": "B094NTFYXG",
+    "why": "The cheap way to try every profile in this guide \u2014 chisel, conical, bevel and knife shapes in the common 900M fitting for Hakko 936-style, Yihua and Atten stations. Find the shapes you reach for, then upgrade those to name-brand tips. Check the live price on Amazon."
+   },
+   {
+    "name": "NEWACALOX 16-Piece 900M Soldering Iron Tips Set (lead-free)",
+    "asin": "B07QV6SR6S",
+    "why": "A larger 900M assortment rated to 480 \u00b0C, covering needle, conical, chisel, bevel and knife profiles for Hakko 936/937/907, Yihua, Aoyue and X-Tronic stations (not the Hakko 908 or 900S). Useful as a full spares box so a worn tip never stops a job. Check the live price on Amazon."
+   },
+   {
+    "name": "YIHUA 926 III 60W Digital Soldering Station Kit (12-in-1)",
+    "asin": "B082F1WKP9",
+    "why": "The 60W temperature-controlled station this guide assumes: digital control from 90 to 480 \u00b0C (194 to 896 \u00b0F), sleep mode to protect tips, and 6 extra 900M tips in the kit so you can swap profiles from day one. Check the live price on Amazon."
+   }
+  ]
  }
 ]
