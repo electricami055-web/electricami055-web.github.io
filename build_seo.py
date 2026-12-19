@@ -15,6 +15,10 @@ GA_SNIPPET = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={
               f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};'
               f"gtag('js',new Date());gtag('config','{GA_MEASUREMENT_ID}');</script>") if GA_MEASUREMENT_ID else ""
 
+ADSENSE_PUBLISHER_ID = "ca-pub-8264382540836311"  # AdSense account created 2026-12-19, payment country Pakistan
+ADSENSE_SNIPPET = (f'<meta name="google-adsense-account" content="{ADSENSE_PUBLISHER_ID}">\n'
+                   f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_PUBLISHER_ID}" crossorigin="anonymous"></script>')
+
 def slug_for(a):
     """Slug for an article: fixed map for legacy IDs, generated otherwise."""
     if a["id"] in SLUGS:
@@ -145,6 +149,7 @@ def page_shell(title, desc, url, body_html, schema=None, og_image=None):
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
 <style>{CSS}</style>{sch}
 {GA_SNIPPET}
+{ADSENSE_SNIPPET}
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -335,6 +340,7 @@ def main():
     robots = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ai_bots)
     robots += "User-agent: *\nAllow: /\n\nSitemap: https://electrictechsusa.com/sitemap.xml\n"
     open(os.path.join(ROOT, "robots.txt"), "w").write(robots)
+    open(os.path.join(ROOT, "ads.txt"), "w").write("google.com, pub-8264382540836311, DIRECT, f08c47fec0942fa0\n")
     # 5b. llms.txt — GEO: a plain-language map of the site for AI models
     llms = ["# ElectricTechs", "",
             "> Practical DIY electrical and electronics guides — house wiring, electrical tools, safety, smart home and beginner projects — written by hands-on electricians and explained simply, with real specs, product comparisons and step-by-step instructions.",
