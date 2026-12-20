@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Solder Paste vs Solder Wire: Which Should You Use? | ElectricTechs</title>
+<meta name="description" content="Use solder wire for through-hole parts, repairs and wires. Use solder paste for surface-mount boards you will reflow with hot air, a hot plate or an oven."/>
+<link rel="canonical" href="https://electrictechsusa.com/articles/solder-paste-vs-solder-wire-which-should-you-use/"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="Solder Paste vs Solder Wire: Which Should You Use? | ElectricTechs"/>
+<meta property="og:description" content="Use solder wire for through-hole parts, repairs and wires. Use solder paste for surface-mount boards you will reflow with hot air, a hot plate or an oven."/>
+<meta property="og:url" content="https://electrictechsusa.com/articles/solder-paste-vs-solder-wire-which-should-you-use/"/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?w=1600&q=80"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Solder Paste vs Solder Wire: Which Should You Use? | ElectricTechs"/>
+<meta name="twitter:description" content="Use solder wire for through-hole parts, repairs and wires. Use solder paste for surface-mount boards you will reflow with hot air, a hot plate or an oven."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#0b0f14;--card:#121924;--txt:#e8edf3;--mut:#9aa7b8;--acc:#fbbf24;--line:#1f2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
+.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
+.cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;font-weight:800;margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin-bottom:20px}
+.hero{width:100%;border-radius:12px;margin:6px 0 26px}
+.lede{font-size:18px;color:#cdd6e2;border-left:3px solid var(--acc);padding-left:16px;margin-bottom:26px}
+h2{font-size:23px;margin:34px 0 12px;font-weight:700}
+p{margin-bottom:16px;color:#d5dce6}
+ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
+.disclaimer{background:#171208;border:1px solid #5a4413;border-radius:10px;padding:14px 18px;font-size:14px;color:#e8cf8f;margin:30px 0}
+.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:34px 0;display:flex;gap:14px;align-items:center}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin:30px 0;flex-wrap:wrap}
+.pn a{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;color:var(--txt);text-decoration:none;font-size:14px;flex:1;min-width:200px}
+.pn a:hover{border-color:var(--acc)}.pn small{display:block;color:var(--mut);font-size:12px}
+.partsbox{background:#0f1a12;border:1px solid #2c5a34;border-radius:12px;padding:20px 22px;margin:30px 0}
+.partsbox h3{margin:0 0 6px;font-size:19px;color:#7de08a}
+.partsbox p.sub{margin:0 0 14px;font-size:14px;color:#9aa7b8}
+.partsbox ul{list-style:none;margin:0;padding:0}
+.partsbox li{margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #1d3524}
+.partsbox li:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+.partsbox a.prod{color:#ffd479;font-weight:700;text-decoration:none;font-size:16px}
+.partsbox a.prod:hover{text-decoration:underline}
+.partsbox .why{display:block;font-size:14px;color:#c6d2de;margin-top:2px}
+.partsbox a.cta{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:#0b0f14;background:var(--acc);padding:6px 14px;border-radius:8px;text-decoration:none}
+.partsbox a.cta:hover{text-decoration:underline}
+.partsbox.compact{padding:16px 20px;margin:24px 0}
+.partsbox.compact li{margin-bottom:8px;padding-bottom:8px}
+.partsbox.compact a.cta{margin:0 0 0 10px;padding:3px 10px;font-size:13px}
+.partsbox .affdisc{margin-top:14px;font-size:12px;color:#9aa7b8}
+.cards{display:grid;gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--txt);display:block}
+.card:hover{border-color:var(--acc)}.card img{width:100%;height:180px;object-fit:cover}
+.card .b{padding:16px}.card h3{font-size:18px;margin:6px 0}.card p{font-size:14px;color:var(--mut);margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--mut);font-size:14px}
+footer.site a{color:var(--mut);text-decoration:none;margin-right:16px}footer.site a:hover{color:var(--acc)}
+.faq{margin:34px 0}
+.faq h3{font-size:18px;margin:20px 0 6px;font-weight:700}
+.faq p{margin-bottom:12px}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#1a2433;color:var(--txt)}
+td{color:#d5dce6}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Solder Paste vs Solder Wire: Which Should You Use?", "description": "Use solder wire for through-hole parts, repairs and wires. Use solder paste for surface-mount boards you will reflow with hot air, a hot plate or an oven.", "image": "https://images.unsplash.com/photo-1597852074816-d933c7d2b988?w=1600&q=80", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "publisher": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "mainEntityOfPage": "https://electrictechsusa.com/articles/solder-paste-vs-solder-wire-which-should-you-use/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use solder paste with a regular soldering iron?", "acceptedAnswer": {"@type": "Answer", "text": "Only for small touch-ups, and it usually disappoints. Paste is designed to be applied cold and reflowed all at once; an iron tip dries the flux out, oxidises the powder and tends to leave solder balls and bridges. For iron work, flux-core solder wire gives far better control. If you must place a surface-mount part with an iron, tin the pads with wire first instead."}}, {"@type": "Question", "name": "Is solder paste the same as flux paste?", "acceptedAnswer": {"@type": "Answer", "text": "No, and confusing them is a common buying mistake. Solder paste contains alloy powder, about 88 percent metal by weight, so it becomes the joint itself when heated. Flux paste contains no metal at all; it only cleans surfaces and helps wire solder flow. Check the label for an alloy such as 63/37 or SAC305 before buying."}}, {"@type": "Question", "name": "How long does solder paste last once opened?", "acceptedAnswer": {"@type": "Answer", "text": "Kept refrigerated at 2 to 10 \u00b0C and sealed, most pastes are rated for roughly 6 to 12 months, and manufacturers print an expiry date on the syringe. Let it warm to room temperature before opening to avoid condensation, and discard paste that has dried, separated or stopped wetting pads, because it will produce weak, balled joints."}}, {"@type": "Question", "name": "What size solder paste syringe should a beginner buy?", "acceptedAnswer": {"@type": "Answer", "text": "The smallest you can find, typically a 10 cc syringe or a 35 g dispenser. A single board uses a fraction of a gram of paste, so even a small syringe covers many projects, and a large 250 g jar will expire long before a hobby bench empties it. Type 3 powder suits most beginner surface-mount work."}}, {"@type": "Question", "name": "Do I need both solder paste and solder wire?", "acceptedAnswer": {"@type": "Answer", "text": "Eventually, most benches do, but wire comes first. Wire handles through-hole parts, cables and repairs with just an iron, while paste is worth buying when you start surface-mount boards and own hot air or a hot plate to reflow it. Buying paste before you have the heat source usually means it expires unused."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THL3MKP9E0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-THL3MKP9E0');</script>
+<meta name="google-adsense-account" content="ca-pub-8264382540836311">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8264382540836311" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; <a href="https://electrictechsusa.com/articles/">Articles</a> &rsaquo; Electrical Tools</div>
+<div class="cat">Electrical Tools</div>
+<h1>Solder Paste vs Solder Wire: Which Should You Use?</h1>
+<div class="meta">Dec 20, 2026 &middot; 8 min read &middot; By ElectricTechs Team</div>
+<img class="hero" src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?w=1600&q=80" alt="Solder Paste vs Solder Wire: Which Should You Use?" loading="eager"/>
+<div class="lede">Use solder wire for through-hole components, wire joints and one-off repairs, and use solder paste for surface-mount boards where you can heat every pad at once with hot air, a hot plate or a reflow oven. That single rule settles most benches: wire is fed by hand, joint by joint, with a soldering iron, while paste is printed or dotted onto pads first and then melted in one heating pass. A 0.8 mm spool of 63/37 wire and a small 35 g syringe of paste cover almost every beginner project, but they are not interchangeable, and buying the wrong one is a common reason a first surface-mount board comes out bridged, balled up or half-melted. Here is how the two forms differ, what each one costs to own, and how to pick for the board in front of you.</div>
+<div class="partsbox compact"><h3>&#128722; Gear for this project</h3>
+<ul><li><a class="prod" href="https://www.amazon.com/dp/B00M1RC0YY?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">MG Chemicals 4860P-35G 63/37 No-Clean Solder Paste, 35 g Syringe</a><a class="cta" href="https://www.amazon.com/dp/B00M1RC0YY?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B00DE2QVIG?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Kester 44 Rosin Core Solder Wire 63/37, 0.031 in (0.8mm), 1 lb Spool</a><a class="cta" href="https://www.amazon.com/dp/B00DE2QVIG?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B07SCPZJYS?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">YIHUA 8786D-I 2-in-1 Hot Air Rework and Soldering Station</a><a class="cta" href="https://www.amazon.com/dp/B07SCPZJYS?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div><h2>What Each One Actually Is</h2>
+<p>Solder wire is a solid strand of alloy with flux hidden in its core. A typical electronics spool is 63/37 tin-lead or lead-free SAC305, 0.5 mm to 1.0 mm in diameter, with roughly 1 to 3 percent flux by weight running down the middle. You touch the wire to a hot joint, the alloy melts at 183 °C for 63/37 (217 to 220 °C for SAC305), and the core flux cleans the surfaces at exactly the moment the metal flows. Because the flux is sealed inside solid metal, a spool stored in a drawer stays usable for years.</p>
+<p>Solder paste is the same alloy ground into powder and suspended in a much larger share of flux. A standard paste is about 88 percent metal by weight, with the rest being the flux vehicle that makes it spread like toothpaste. The powder size is graded by type: Type 3 particles are 25 to 45 micrometres across, Type 4 is 20 to 38 micrometres, and Type 5 is 15 to 25 micrometres for very fine-pitch parts. That flux-heavy recipe is why paste behaves so differently in storage and in use: it can dry out, separate and expire, and it is designed to be applied cold, before any heat arrives.</p>
+<h2>The Head-to-Head Comparison</h2>
+<p>The practical differences come down to how the solder reaches the joint and how the heat is applied. Wire gives you continuous control over quantity while the joint is hot. Paste fixes the quantity in advance, then relies on surface tension during reflow to pull each component into alignment, which is why factory surface-mount boards look so tidy.</p>
+<table><thead><tr><th>Feature</th><th>Solder wire</th><th>Solder paste</th></tr></thead><tbody><tr><td>Best for</td><td>Through-hole, wires, repairs</td><td>Surface-mount boards, QFN and BGA</td></tr>
+<tr><td>Heat source</td><td>Soldering iron, one joint at a time</td><td>Hot air, hot plate or reflow oven</td></tr>
+<tr><td>Flux content</td><td>About 1-3% in the core</td><td>About 12% of the paste by weight</td></tr>
+<tr><td>Shelf life</td><td>Years in a drawer</td><td>Months; refrigerate at 2-10 °C</td></tr>
+<tr><td>Typical buy</td><td>0.8 mm, 1 lb spool</td><td>10 cc syringe or 35 g dispenser</td></tr>
+<tr><td>Skill it rewards</td><td>Hand control and timing</td><td>Stencil work and heat control</td></tr>
+</tbody></table>
+<p>Neither form makes a stronger joint. Once melted and cooled, 63/37 from a spool and 63/37 from a syringe are the same alloy. The choice is purely about process: how many joints you have, whether the pads are reachable with an iron tip, and what heating tools you own.</p>
+<h2>When Solder Wire Is the Right Choice</h2>
+<p>Reach for wire whenever a soldering iron can touch the joint. That covers through-hole resistors, capacitors and pin headers, joining two wires, tinning stranded cable, fitting connectors, and almost all repair work on an existing board. Wire also wins for drag soldering fine-pitch chips: with flux on the pins and a bevel tip, you draw a small bead of wire solder across the row and surface tension leaves a fillet on each pin. It is the forgiving option because you can add a little, take some away with wick, and reheat a single joint without disturbing its neighbours.</p>
+<p>Wire is also the cheaper way to start. One 1 lb spool of 0.8 mm 63/37 lasts a hobby bench for years, needs no refrigeration, and works with the 60 W temperature-controlled station most beginners already own. If your project list is Arduino shields, power supplies, audio kits and cable repairs, wire alone is a complete answer and paste would sit in the fridge expiring.</p>
+<h2>When Solder Paste Is the Right Choice</h2>
+<p>Paste earns its place when the iron cannot reach, or when there are simply too many joints. Parts with pads underneath the body, such as QFN, BGA and many modern sensors and microcontrollers, cannot be soldered pin by pin at all; paste plus hot air or a hot plate is the only practical route. The same applies to a board with fifty 0603 or 0805 passives: printing paste through a stencil, placing the parts with tweezers, and reflowing the whole board in one pass is faster and neater than fifty individual iron joints, and the molten paste self-centres each part on its pads.</p>
+<p>Paste is also the better tool for rework of multi-pin surface-mount parts. A thin line of paste on cleaned pads, the replacement chip placed on top, and controlled hot air at roughly 300 to 350 °C will reflow every pin together, where wire and an iron would need each pin visited separately. The trade-off is equipment: paste without a hot-air station, hot plate or oven is hard to use well, so budget for the heat source, not just the syringe.</p>
+<h2>Storage, Shelf Life and the Hidden Costs</h2>
+<p>This is where beginners get caught. Paste is a perishable chemical product. Manufacturers typically rate it for about 6 to 12 months refrigerated at 2 to 10 °C, and far less at room temperature, and it should warm to room temperature before you open it so condensation does not form in the flux. Old or dried paste prints poorly, balls up instead of wetting, and leaves weak, grainy joints. Buy the smallest syringe you can, 10 cc or 35 g, write the opening date on it, and treat a large 250 g jar as a production purchase, not a beginner one.</p>
+<p>Wire has almost no hidden costs by comparison. Keep the spool dry, wash your hands after handling leaded alloys, and run a fume extractor or fan whenever flux smokes, whichever form you use. One more matching rule applies to both: keep the alloy consistent with the board. Leaded 63/37 melts at 183 °C and is easiest to learn on, while lead-free SAC305 needs roughly 35 °C more heat and a hotter iron setting, around 350 to 370 °C at the tip. Mixing alloys on the same joint is not dangerous, but it changes the melting behaviour, so pick one system and stick to it.</p>
+<h2>How to Decide in 30 Seconds</h2>
+<p>Ask three questions. First, can an iron tip touch every joint? If yes, wire is simpler and cheaper. Second, how many surface-mount joints are there? A handful of 1206 or 0805 parts can be hand-soldered with wire and tweezers, but dozens of parts, or anything 0603 and smaller, favour paste and reflow. Third, do you own hot air or a hot plate? Without one, paste will frustrate you; with one, it unlocks the parts wire cannot reach.</p>
+<p>Most growing benches end up owning both, and that is normal rather than wasteful. Keep a 0.8 mm spool of wire as the default, add a 0.5 mm spool if you hand-solder fine pins, and buy a small syringe of paste only when a specific surface-mount board needs it, so its shelf life is spent on real projects instead of expiring in the fridge door.</p>
+<div class="partsbox"><h3>&#128722; Parts you'll need for this project</h3>
+<p class="sub">Hand-picked gear that matches this guide — buying through these links supports the site at no extra cost to you.</p>
+<ul><li><a class="prod" href="https://www.amazon.com/dp/B00M1RC0YY?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">MG Chemicals 4860P-35G 63/37 No-Clean Solder Paste, 35 g Syringe</a><span class="why">The beginner-size paste this guide recommends: 35 g of Sn63/Pb37 no-clean paste in a dispenser syringe with plunger and tip, melting at 183 °C for hot-air or hot-plate reflow of surface-mount boards. Small enough to use before it expires. Check the live price on Amazon.</span><a class="cta" href="https://www.amazon.com/dp/B00M1RC0YY?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B00DE2QVIG?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Kester 44 Rosin Core Solder Wire 63/37, 0.031 in (0.8mm), 1 lb Spool</a><span class="why">The default wire for everything the iron can reach: 0.8 mm eutectic 63/37 with an activated rosin core, on a 1 lb spool that lasts a hobby bench for years with no refrigeration. Check the live price on Amazon.</span><a class="cta" href="https://www.amazon.com/dp/B00DE2QVIG?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B07SCPZJYS?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">YIHUA 8786D-I 2-in-1 Hot Air Rework and Soldering Station</a><span class="why">The heat source paste needs: a 740 W hot-air gun (100 to 480 °C) plus a soldering iron in one station, with 10 tips and 4 nozzles, for reflowing paste and reworking surface-mount parts wire cannot reach. Built for 110 to 127V US outlets. Check the live price on Amazon.</span><a class="cta" href="https://www.amazon.com/dp/B07SCPZJYS?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div><div class="faq"><h2>Frequently Asked Questions</h2>
+<h3>Can I use solder paste with a regular soldering iron?</h3>
+<p>Only for small touch-ups, and it usually disappoints. Paste is designed to be applied cold and reflowed all at once; an iron tip dries the flux out, oxidises the powder and tends to leave solder balls and bridges. For iron work, flux-core solder wire gives far better control. If you must place a surface-mount part with an iron, tin the pads with wire first instead.</p>
+<h3>Is solder paste the same as flux paste?</h3>
+<p>No, and confusing them is a common buying mistake. Solder paste contains alloy powder, about 88 percent metal by weight, so it becomes the joint itself when heated. Flux paste contains no metal at all; it only cleans surfaces and helps wire solder flow. Check the label for an alloy such as 63/37 or SAC305 before buying.</p>
+<h3>How long does solder paste last once opened?</h3>
+<p>Kept refrigerated at 2 to 10 °C and sealed, most pastes are rated for roughly 6 to 12 months, and manufacturers print an expiry date on the syringe. Let it warm to room temperature before opening to avoid condensation, and discard paste that has dried, separated or stopped wetting pads, because it will produce weak, balled joints.</p>
+<h3>What size solder paste syringe should a beginner buy?</h3>
+<p>The smallest you can find, typically a 10 cc syringe or a 35 g dispenser. A single board uses a fraction of a gram of paste, so even a small syringe covers many projects, and a large 250 g jar will expire long before a hobby bench empties it. Type 3 powder suits most beginner surface-mount work.</p>
+<h3>Do I need both solder paste and solder wire?</h3>
+<p>Eventually, most benches do, but wire comes first. Wire handles through-hole parts, cables and repairs with just an iron, while paste is worth buying when you start surface-mount boards and own hot air or a hot plate to reflow it. Buying paste before you have the heat source usually means it expires unused.</p>
+</div><div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div><div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div><div class="pn"><a href="https://electrictechsusa.com/articles/solder-wire-diameter-explained-0-5mm-vs-0-8mm-vs-1-0mm/"><small>&larr; Previous</small>Solder Wire Diameter Explained: 0.5mm vs 0.8mm vs 1.0mm</a></div>
+</div>
+<footer class="site"><div class="wrap">
+<a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/articles/">All Articles</a>
+<p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
+</div></footer>
+<script src="https://pl29415251.profitablecpmratenetwork.com/bc/c9/c1/bcc9c1f2044fb1a300b55a62c069a50e.js"></script>
+</body>
+</html>
