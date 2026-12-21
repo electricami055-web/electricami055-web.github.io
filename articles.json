@@ -5687,78 +5687,153 @@
   "title": "Solder Wire Diameter Explained: 0.5mm vs 0.8mm vs 1.0mm"
  },
  {
-  "id": "E083",
-  "title": "Solder Paste vs Solder Wire: Which Should You Use?",
-  "subtitle": "Use solder wire for through-hole parts, repairs and wires. Use solder paste for surface-mount boards you will reflow with hot air, a hot plate or an oven.",
   "category": "Electrical Tools",
   "date": "Dec 20, 2026",
-  "readTime": "8 min",
-  "image": "https://images.unsplash.com/photo-1597852074816-d933c7d2b988?w=1600&q=80",
-  "introduction": "Use solder wire for through-hole components, wire joints and one-off repairs, and use solder paste for surface-mount boards where you can heat every pad at once with hot air, a hot plate or a reflow oven. That single rule settles most benches: wire is fed by hand, joint by joint, with a soldering iron, while paste is printed or dotted onto pads first and then melted in one heating pass. A 0.8 mm spool of 63/37 wire and a small 35 g syringe of paste cover almost every beginner project, but they are not interchangeable, and buying the wrong one is a common reason a first surface-mount board comes out bridged, balled up or half-melted. Here is how the two forms differ, what each one costs to own, and how to pick for the board in front of you.",
-  "sections": [
-   {
-    "heading": "What Each One Actually Is",
-    "body": "Solder wire is a solid strand of alloy with flux hidden in its core. A typical electronics spool is 63/37 tin-lead or lead-free SAC305, 0.5 mm to 1.0 mm in diameter, with roughly 1 to 3 percent flux by weight running down the middle. You touch the wire to a hot joint, the alloy melts at 183 °C for 63/37 (217 to 220 °C for SAC305), and the core flux cleans the surfaces at exactly the moment the metal flows. Because the flux is sealed inside solid metal, a spool stored in a drawer stays usable for years.\n\nSolder paste is the same alloy ground into powder and suspended in a much larger share of flux. A standard paste is about 88 percent metal by weight, with the rest being the flux vehicle that makes it spread like toothpaste. The powder size is graded by type: Type 3 particles are 25 to 45 micrometres across, Type 4 is 20 to 38 micrometres, and Type 5 is 15 to 25 micrometres for very fine-pitch parts. That flux-heavy recipe is why paste behaves so differently in storage and in use: it can dry out, separate and expire, and it is designed to be applied cold, before any heat arrives."
-   },
-   {
-    "heading": "The Head-to-Head Comparison",
-    "body": "The practical differences come down to how the solder reaches the joint and how the heat is applied. Wire gives you continuous control over quantity while the joint is hot. Paste fixes the quantity in advance, then relies on surface tension during reflow to pull each component into alignment, which is why factory surface-mount boards look so tidy.\n\n| Feature | Solder wire | Solder paste |\n|---|---|---|\n| Best for | Through-hole, wires, repairs | Surface-mount boards, QFN and BGA |\n| Heat source | Soldering iron, one joint at a time | Hot air, hot plate or reflow oven |\n| Flux content | About 1-3% in the core | About 12% of the paste by weight |\n| Shelf life | Years in a drawer | Months; refrigerate at 2-10 °C |\n| Typical buy | 0.8 mm, 1 lb spool | 10 cc syringe or 35 g dispenser |\n| Skill it rewards | Hand control and timing | Stencil work and heat control |\n\nNeither form makes a stronger joint. Once melted and cooled, 63/37 from a spool and 63/37 from a syringe are the same alloy. The choice is purely about process: how many joints you have, whether the pads are reachable with an iron tip, and what heating tools you own."
-   },
-   {
-    "heading": "When Solder Wire Is the Right Choice",
-    "body": "Reach for wire whenever a soldering iron can touch the joint. That covers through-hole resistors, capacitors and pin headers, joining two wires, tinning stranded cable, fitting connectors, and almost all repair work on an existing board. Wire also wins for drag soldering fine-pitch chips: with flux on the pins and a bevel tip, you draw a small bead of wire solder across the row and surface tension leaves a fillet on each pin. It is the forgiving option because you can add a little, take some away with wick, and reheat a single joint without disturbing its neighbours.\n\nWire is also the cheaper way to start. One 1 lb spool of 0.8 mm 63/37 lasts a hobby bench for years, needs no refrigeration, and works with the 60 W temperature-controlled station most beginners already own. If your project list is Arduino shields, power supplies, audio kits and cable repairs, wire alone is a complete answer and paste would sit in the fridge expiring."
-   },
-   {
-    "heading": "When Solder Paste Is the Right Choice",
-    "body": "Paste earns its place when the iron cannot reach, or when there are simply too many joints. Parts with pads underneath the body, such as QFN, BGA and many modern sensors and microcontrollers, cannot be soldered pin by pin at all; paste plus hot air or a hot plate is the only practical route. The same applies to a board with fifty 0603 or 0805 passives: printing paste through a stencil, placing the parts with tweezers, and reflowing the whole board in one pass is faster and neater than fifty individual iron joints, and the molten paste self-centres each part on its pads.\n\nPaste is also the better tool for rework of multi-pin surface-mount parts. A thin line of paste on cleaned pads, the replacement chip placed on top, and controlled hot air at roughly 300 to 350 °C will reflow every pin together, where wire and an iron would need each pin visited separately. The trade-off is equipment: paste without a hot-air station, hot plate or oven is hard to use well, so budget for the heat source, not just the syringe."
-   },
-   {
-    "heading": "Storage, Shelf Life and the Hidden Costs",
-    "body": "This is where beginners get caught. Paste is a perishable chemical product. Manufacturers typically rate it for about 6 to 12 months refrigerated at 2 to 10 °C, and far less at room temperature, and it should warm to room temperature before you open it so condensation does not form in the flux. Old or dried paste prints poorly, balls up instead of wetting, and leaves weak, grainy joints. Buy the smallest syringe you can, 10 cc or 35 g, write the opening date on it, and treat a large 250 g jar as a production purchase, not a beginner one.\n\nWire has almost no hidden costs by comparison. Keep the spool dry, wash your hands after handling leaded alloys, and run a fume extractor or fan whenever flux smokes, whichever form you use. One more matching rule applies to both: keep the alloy consistent with the board. Leaded 63/37 melts at 183 °C and is easiest to learn on, while lead-free SAC305 needs roughly 35 °C more heat and a hotter iron setting, around 350 to 370 °C at the tip. Mixing alloys on the same joint is not dangerous, but it changes the melting behaviour, so pick one system and stick to it."
-   },
-   {
-    "heading": "How to Decide in 30 Seconds",
-    "body": "Ask three questions. First, can an iron tip touch every joint? If yes, wire is simpler and cheaper. Second, how many surface-mount joints are there? A handful of 1206 or 0805 parts can be hand-soldered with wire and tweezers, but dozens of parts, or anything 0603 and smaller, favour paste and reflow. Third, do you own hot air or a hot plate? Without one, paste will frustrate you; with one, it unlocks the parts wire cannot reach.\n\nMost growing benches end up owning both, and that is normal rather than wasteful. Keep a 0.8 mm spool of wire as the default, add a 0.5 mm spool if you hand-solder fine pins, and buy a small syringe of paste only when a specific surface-mount board needs it, so its shelf life is spent on real projects instead of expiring in the fridge door."
-   }
-  ],
   "faqs": [
    {
-    "q": "Can I use solder paste with a regular soldering iron?",
-    "a": "Only for small touch-ups, and it usually disappoints. Paste is designed to be applied cold and reflowed all at once; an iron tip dries the flux out, oxidises the powder and tends to leave solder balls and bridges. For iron work, flux-core solder wire gives far better control. If you must place a surface-mount part with an iron, tin the pads with wire first instead."
+    "a": "Only for small touch-ups, and it usually disappoints. Paste is designed to be applied cold and reflowed all at once; an iron tip dries the flux out, oxidises the powder and tends to leave solder balls and bridges. For iron work, flux-core solder wire gives far better control. If you must place a surface-mount part with an iron, tin the pads with wire first instead.",
+    "q": "Can I use solder paste with a regular soldering iron?"
    },
    {
-    "q": "Is solder paste the same as flux paste?",
-    "a": "No, and confusing them is a common buying mistake. Solder paste contains alloy powder, about 88 percent metal by weight, so it becomes the joint itself when heated. Flux paste contains no metal at all; it only cleans surfaces and helps wire solder flow. Check the label for an alloy such as 63/37 or SAC305 before buying."
+    "a": "No, and confusing them is a common buying mistake. Solder paste contains alloy powder, about 88 percent metal by weight, so it becomes the joint itself when heated. Flux paste contains no metal at all; it only cleans surfaces and helps wire solder flow. Check the label for an alloy such as 63/37 or SAC305 before buying.",
+    "q": "Is solder paste the same as flux paste?"
    },
    {
-    "q": "How long does solder paste last once opened?",
-    "a": "Kept refrigerated at 2 to 10 °C and sealed, most pastes are rated for roughly 6 to 12 months, and manufacturers print an expiry date on the syringe. Let it warm to room temperature before opening to avoid condensation, and discard paste that has dried, separated or stopped wetting pads, because it will produce weak, balled joints."
+    "a": "Kept refrigerated at 2 to 10 °C and sealed, most pastes are rated for roughly 6 to 12 months, and manufacturers print an expiry date on the syringe. Let it warm to room temperature before opening to avoid condensation, and discard paste that has dried, separated or stopped wetting pads, because it will produce weak, balled joints.",
+    "q": "How long does solder paste last once opened?"
    },
    {
-    "q": "What size solder paste syringe should a beginner buy?",
-    "a": "The smallest you can find, typically a 10 cc syringe or a 35 g dispenser. A single board uses a fraction of a gram of paste, so even a small syringe covers many projects, and a large 250 g jar will expire long before a hobby bench empties it. Type 3 powder suits most beginner surface-mount work."
+    "a": "The smallest you can find, typically a 10 cc syringe or a 35 g dispenser. A single board uses a fraction of a gram of paste, so even a small syringe covers many projects, and a large 250 g jar will expire long before a hobby bench empties it. Type 3 powder suits most beginner surface-mount work.",
+    "q": "What size solder paste syringe should a beginner buy?"
    },
    {
-    "q": "Do I need both solder paste and solder wire?",
-    "a": "Eventually, most benches do, but wire comes first. Wire handles through-hole parts, cables and repairs with just an iron, while paste is worth buying when you start surface-mount boards and own hot air or a hot plate to reflow it. Buying paste before you have the heat source usually means it expires unused."
+    "a": "Eventually, most benches do, but wire comes first. Wire handles through-hole parts, cables and repairs with just an iron, while paste is worth buying when you start surface-mount boards and own hot air or a hot plate to reflow it. Buying paste before you have the heat source usually means it expires unused.",
+    "q": "Do I need both solder paste and solder wire?"
    }
   ],
+  "id": "E083",
+  "image": "https://images.unsplash.com/photo-1597852074816-d933c7d2b988?w=1600&q=80",
+  "introduction": "Use solder wire for through-hole components, wire joints and one-off repairs, and use solder paste for surface-mount boards where you can heat every pad at once with hot air, a hot plate or a reflow oven. That single rule settles most benches: wire is fed by hand, joint by joint, with a soldering iron, while paste is printed or dotted onto pads first and then melted in one heating pass. A 0.8 mm spool of 63/37 wire and a small 35 g syringe of paste cover almost every beginner project, but they are not interchangeable, and buying the wrong one is a common reason a first surface-mount board comes out bridged, balled up or half-melted. Here is how the two forms differ, what each one costs to own, and how to pick for the board in front of you.",
   "parts": [
    {
-    "name": "MG Chemicals 4860P-35G 63/37 No-Clean Solder Paste, 35 g Syringe",
     "asin": "B00M1RC0YY",
+    "name": "MG Chemicals 4860P-35G 63/37 No-Clean Solder Paste, 35 g Syringe",
     "why": "The beginner-size paste this guide recommends: 35 g of Sn63/Pb37 no-clean paste in a dispenser syringe with plunger and tip, melting at 183 °C for hot-air or hot-plate reflow of surface-mount boards. Small enough to use before it expires. Check the live price on Amazon."
    },
    {
-    "name": "Kester 44 Rosin Core Solder Wire 63/37, 0.031 in (0.8mm), 1 lb Spool",
     "asin": "B00DE2QVIG",
+    "name": "Kester 44 Rosin Core Solder Wire 63/37, 0.031 in (0.8mm), 1 lb Spool",
     "why": "The default wire for everything the iron can reach: 0.8 mm eutectic 63/37 with an activated rosin core, on a 1 lb spool that lasts a hobby bench for years with no refrigeration. Check the live price on Amazon."
    },
    {
-    "name": "YIHUA 8786D-I 2-in-1 Hot Air Rework and Soldering Station",
     "asin": "B07SCPZJYS",
+    "name": "YIHUA 8786D-I 2-in-1 Hot Air Rework and Soldering Station",
     "why": "The heat source paste needs: a 740 W hot-air gun (100 to 480 °C) plus a soldering iron in one station, with 10 tips and 4 nozzles, for reflowing paste and reworking surface-mount parts wire cannot reach. Built for 110 to 127V US outlets. Check the live price on Amazon."
    }
-  ]
+  ],
+  "readTime": "8 min",
+  "sections": [
+   {
+    "body": "Solder wire is a solid strand of alloy with flux hidden in its core. A typical electronics spool is 63/37 tin-lead or lead-free SAC305, 0.5 mm to 1.0 mm in diameter, with roughly 1 to 3 percent flux by weight running down the middle. You touch the wire to a hot joint, the alloy melts at 183 °C for 63/37 (217 to 220 °C for SAC305), and the core flux cleans the surfaces at exactly the moment the metal flows. Because the flux is sealed inside solid metal, a spool stored in a drawer stays usable for years.\n\nSolder paste is the same alloy ground into powder and suspended in a much larger share of flux. A standard paste is about 88 percent metal by weight, with the rest being the flux vehicle that makes it spread like toothpaste. The powder size is graded by type: Type 3 particles are 25 to 45 micrometres across, Type 4 is 20 to 38 micrometres, and Type 5 is 15 to 25 micrometres for very fine-pitch parts. That flux-heavy recipe is why paste behaves so differently in storage and in use: it can dry out, separate and expire, and it is designed to be applied cold, before any heat arrives.",
+    "heading": "What Each One Actually Is"
+   },
+   {
+    "body": "The practical differences come down to how the solder reaches the joint and how the heat is applied. Wire gives you continuous control over quantity while the joint is hot. Paste fixes the quantity in advance, then relies on surface tension during reflow to pull each component into alignment, which is why factory surface-mount boards look so tidy.\n\n| Feature | Solder wire | Solder paste |\n|---|---|---|\n| Best for | Through-hole, wires, repairs | Surface-mount boards, QFN and BGA |\n| Heat source | Soldering iron, one joint at a time | Hot air, hot plate or reflow oven |\n| Flux content | About 1-3% in the core | About 12% of the paste by weight |\n| Shelf life | Years in a drawer | Months; refrigerate at 2-10 °C |\n| Typical buy | 0.8 mm, 1 lb spool | 10 cc syringe or 35 g dispenser |\n| Skill it rewards | Hand control and timing | Stencil work and heat control |\n\nNeither form makes a stronger joint. Once melted and cooled, 63/37 from a spool and 63/37 from a syringe are the same alloy. The choice is purely about process: how many joints you have, whether the pads are reachable with an iron tip, and what heating tools you own.",
+    "heading": "The Head-to-Head Comparison"
+   },
+   {
+    "body": "Reach for wire whenever a soldering iron can touch the joint. That covers through-hole resistors, capacitors and pin headers, joining two wires, tinning stranded cable, fitting connectors, and almost all repair work on an existing board. Wire also wins for drag soldering fine-pitch chips: with flux on the pins and a bevel tip, you draw a small bead of wire solder across the row and surface tension leaves a fillet on each pin. It is the forgiving option because you can add a little, take some away with wick, and reheat a single joint without disturbing its neighbours.\n\nWire is also the cheaper way to start. One 1 lb spool of 0.8 mm 63/37 lasts a hobby bench for years, needs no refrigeration, and works with the 60 W temperature-controlled station most beginners already own. If your project list is Arduino shields, power supplies, audio kits and cable repairs, wire alone is a complete answer and paste would sit in the fridge expiring.",
+    "heading": "When Solder Wire Is the Right Choice"
+   },
+   {
+    "body": "Paste earns its place when the iron cannot reach, or when there are simply too many joints. Parts with pads underneath the body, such as QFN, BGA and many modern sensors and microcontrollers, cannot be soldered pin by pin at all; paste plus hot air or a hot plate is the only practical route. The same applies to a board with fifty 0603 or 0805 passives: printing paste through a stencil, placing the parts with tweezers, and reflowing the whole board in one pass is faster and neater than fifty individual iron joints, and the molten paste self-centres each part on its pads.\n\nPaste is also the better tool for rework of multi-pin surface-mount parts. A thin line of paste on cleaned pads, the replacement chip placed on top, and controlled hot air at roughly 300 to 350 °C will reflow every pin together, where wire and an iron would need each pin visited separately. The trade-off is equipment: paste without a hot-air station, hot plate or oven is hard to use well, so budget for the heat source, not just the syringe.",
+    "heading": "When Solder Paste Is the Right Choice"
+   },
+   {
+    "body": "This is where beginners get caught. Paste is a perishable chemical product. Manufacturers typically rate it for about 6 to 12 months refrigerated at 2 to 10 °C, and far less at room temperature, and it should warm to room temperature before you open it so condensation does not form in the flux. Old or dried paste prints poorly, balls up instead of wetting, and leaves weak, grainy joints. Buy the smallest syringe you can, 10 cc or 35 g, write the opening date on it, and treat a large 250 g jar as a production purchase, not a beginner one.\n\nWire has almost no hidden costs by comparison. Keep the spool dry, wash your hands after handling leaded alloys, and run a fume extractor or fan whenever flux smokes, whichever form you use. One more matching rule applies to both: keep the alloy consistent with the board. Leaded 63/37 melts at 183 °C and is easiest to learn on, while lead-free SAC305 needs roughly 35 °C more heat and a hotter iron setting, around 350 to 370 °C at the tip. Mixing alloys on the same joint is not dangerous, but it changes the melting behaviour, so pick one system and stick to it.",
+    "heading": "Storage, Shelf Life and the Hidden Costs"
+   },
+   {
+    "body": "Ask three questions. First, can an iron tip touch every joint? If yes, wire is simpler and cheaper. Second, how many surface-mount joints are there? A handful of 1206 or 0805 parts can be hand-soldered with wire and tweezers, but dozens of parts, or anything 0603 and smaller, favour paste and reflow. Third, do you own hot air or a hot plate? Without one, paste will frustrate you; with one, it unlocks the parts wire cannot reach.\n\nMost growing benches end up owning both, and that is normal rather than wasteful. Keep a 0.8 mm spool of wire as the default, add a 0.5 mm spool if you hand-solder fine pins, and buy a small syringe of paste only when a specific surface-mount board needs it, so its shelf life is spent on real projects instead of expiring in the fridge door.",
+    "heading": "How to Decide in 30 Seconds"
+   }
+  ],
+  "subtitle": "Use solder wire for through-hole parts, repairs and wires. Use solder paste for surface-mount boards you will reflow with hot air, a hot plate or an oven.",
+  "title": "Solder Paste vs Solder Wire: Which Should You Use?"
+ },
+ {
+  "category": "Safety Tips",
+  "date": "Dec 21, 2026",
+  "faqs": [
+   {
+    "a": "Only partially. A standard MOV-based surge protector plugged into an ungrounded two-prong outlet (usually via an adapter) keeps its line-to-neutral clamping, which helps against small internal transients, but loses line-to-ground and neutral-to-ground protection. Common-mode surges from the utility side then have no path to ground, so for major events it behaves much like a plain power strip.",
+    "q": "Does a surge protector work on a two-prong outlet?"
+   },
+   {
+    "a": "Plug in a three-light receptacle tester and match the light pattern to the chart on its face — an 'open ground' pattern means there is no ground. With a multimeter on AC volts, hot-to-ground should read about the same as hot-to-neutral (roughly 120 V) and neutral-to-ground should read under about 2 V. Neither test reliably detects a bootleg ground, where ground is jumpered to neutral inside the box.",
+    "q": "How can I tell if my outlet is grounded?"
+   },
+   {
+    "a": "No. A GFCI protects people by tripping when outgoing and returning current differ by about 5 milliamps, and it works without a ground wire, which is why code allows one to replace a two-prong outlet with a 'No Equipment Ground' label. It creates no grounding path, so a surge protector plugged into it still cannot divert surges to ground.",
+    "q": "Does a GFCI outlet ground a surge protector?"
+   },
+   {
+    "a": "No — the adapter only changes the plug shape. Its metal tab is supposed to bond to a grounded metal box, and in an ungrounded installation it connects to nothing. The surge protector still has no ground path, its ground-referenced protection modes stay dead, and the manufacturer's connected-equipment warranty is typically void.",
+    "q": "Is a three-prong adapter safe for a surge protector?"
+   },
+   {
+    "a": "Two options work: a series-mode surge suppressor, which filters a surge instead of shunting it to ground (typically $150-$300), and a whole-house surge protective device installed at the panel, where the home's grounding system exists. The permanent fix is having an electrician run a real ground wire to the outlet, roughly $150-$400 depending on access.",
+    "q": "What surge protection works without a ground wire?"
+   }
+  ],
+  "id": "E084",
+  "image": "https://images.unsplash.com/photo-1650501386688-41f6d0251875?w=1600&q=80",
+  "introduction": "Yes — a standard plug-in surge protector needs a real ground wire to give you the full protection printed on the box. Plugged into an ungrounded outlet, it does not become completely inert: the hot-to-neutral protection inside it can still clamp some surges. But its hot-to-ground and neutral-to-ground protection have nowhere to send surge energy, so a large share of real-world surges passes straight through, and most manufacturers' connected-equipment warranties require a properly grounded receptacle. Before you trust any surge strip, spend two minutes testing whether the outlet behind it is actually grounded — a three-prong faceplate proves nothing on its own.",
+  "parts": [
+   {
+    "asin": "B01AKX8L0M",
+    "name": "Klein Tools RT210 GFCI Receptacle Tester",
+    "why": "The two-minute check this article starts with: plug it in and the light pattern flags open ground, open neutral and reversed wiring, and its button verifies a GFCI actually trips."
+   },
+   {
+    "asin": "B0B57PFFYX",
+    "name": "Klein Tools MM420 Digital Multimeter, Auto-Ranging TRMS, 600V",
+    "why": "For the numbers version of the ground test — hot-to-ground near 120 V and neutral-to-ground under 2 V — plus every other voltage, continuity and resistance job in the house. CAT III 600 V rated."
+   },
+   {
+    "asin": "B0012YFXSW",
+    "name": "APC P11VNT3 SurgeArrest 11-Outlet Surge Protector (3,020 Joules)",
+    "why": "The strip whose spec sheet this article quotes: 400 V line-to-neutral and 500 V line-to-ground/neutral-to-ground UL 1449 ratings, 11 outlets, and coax plus Ethernet protection — once your outlet tests grounded."
+   }
+  ],
+  "readTime": "8 min",
+  "sections": [
+   {
+    "body": "Inside almost every consumer surge protector are components called metal oxide varistors, or MOVs. At normal voltage — 120 volts on a North American outlet — an MOV is effectively an open switch and does nothing. When voltage spikes past its clamping threshold, typically around 330 to 500 volts depending on the model, the MOV turns conductive in nanoseconds and shunts the excess energy away from your equipment. That shunted energy has to go somewhere, and where it goes is the whole point of this article.\n\nA well-built three-prong surge protector does not have one MOV; it has MOVs wired between each pair of conductors. That gives it three protection modes, and only one of them survives the loss of a ground wire:\n\n| Protection mode | Surge path | Works without a ground? |\n|---|---|---|\n| Line-to-neutral (L-N) | Hot wire to neutral wire | Yes — this path is still complete |\n| Line-to-ground (L-G) | Hot wire to ground wire | No — the path is open |\n| Neutral-to-ground (N-G) | Neutral wire to ground wire | No — the path is open |\n\nYou can see these three modes in real spec sheets. The APC P11VNT3, for example, lists UL 1449 voltage protection ratings of 400 volts line-to-neutral and 500 volts line-to-ground and neutral-to-ground. Those last two numbers only mean something if the ground pin of its plug connects to an actual equipment grounding conductor running back to your panel. Take that conductor away and two-thirds of the protection modes — and the part of the joule rating assigned to them — simply cease to exist, no matter what the packaging claims.",
+    "heading": "How a Plug-In Surge Protector Actually Diverts a Surge"
+   },
+   {
+    "body": "It is worth being precise here, because a lot of advice online overstates this in both directions. An ungrounded surge protector is not literally the same as a plain power strip, but it is much closer to one than most people realise. The surviving line-to-neutral MOV still clamps differential-mode surges — spikes that appear between the hot and neutral wires, such as the kickback from a motor switching off on the same circuit. For small, internally generated transients, that is genuinely useful.\n\nWhat it cannot touch is a common-mode surge, where hot and neutral rise together relative to ground. That is how a large share of utility-side events arrive: a nearby lightning strike, a utility switching transient, or a fault that lifts the whole service. Clamping that kind of surge requires a path to ground, and with the ground pin connected to nothing, the excess voltage instead looks for another route — often through the equipment you were trying to protect, out through an HDMI cable, an Ethernet run, or a coax shield to some other grounded device. This is also why a surge can kill a TV that was plugged into a 'protected' strip while the strip's green light stays lit: the light usually only reports that the MOVs have not failed yet, not that the outlet is grounded. Some better strips add a separate 'grounded' or 'wiring fault' indicator, and that second light is the one to check.\n\nThere is a paperwork consequence too. Connected-equipment warranties — the $25,000 to $100,000 figures printed on surge strip boxes — almost always require the protector to be plugged directly into a properly grounded outlet, and UL 1449 listing assumes a grounding path for safe energy dissipation. Run the strip ungrounded and you have likely voided the very coverage that justified its price.",
+    "heading": "What Still Works — and What Silently Stops — Without a Ground"
+   },
+   {
+    "body": "The most common trap is assuming the outlet is grounded because it accepts a three-prong plug. In older homes, two-prong receptacles were often swapped for three-prong ones during a cosmetic renovation without anyone running a ground wire back to the panel. Worse, some of those swaps include a 'bootleg ground': a jumper from the ground terminal to the neutral wire inside the box. A bootleg ground fools a basic plug-in tester into showing 'correct wiring', yet it provides no real surge path and creates a shock hazard of its own, because neutral carries return current and can sit several volts above true ground under load.\n\nThree-to-two-prong 'cheater' adapters are the same problem in miniature. The little metal tab on the adapter is meant to be screwed to a grounded metal box; in an ungrounded installation it connects to nothing, and the adapter changes only the shape of the plug. Cutting or bending off a surge protector's ground pin to make it fit a two-prong outlet is worse still — you have permanently removed the protection path and defeated a safety feature in one move.\n\nA GFCI outlet deserves a special mention because it is often sold as the fix for ungrounded outlets. A GFCI compares the current leaving on the hot wire with the current returning on the neutral and trips if they differ by roughly 5 milliamps, and that shock protection works perfectly with no ground wire at all — which is exactly why electrical code allows a GFCI, labelled 'No Equipment Ground', to replace a two-prong receptacle. But a GFCI creates no ground. It protects people from shocks; it does not give a surge protector anywhere to dump energy. If your goal is surge protection, a GFCI alone does not get you there.",
+    "heading": "Why a Three-Prong Outlet, an Adapter, or a GFCI Proves Nothing"
+   },
+   {
+    "body": "The two-minute check is a plug-in receptacle tester. Push it into the outlet and match its light pattern against the chart printed on its face: patterns flag open ground, open neutral, open hot, and reversed hot/neutral or hot/ground. A tester with a GFCI button, such as the Klein Tools RT210, also verifies that a GFCI on the circuit actually trips. If it shows open ground, believe it — your surge protector is running with one protection mode out of three.\n\nA multimeter gives you numbers instead of lights. Set it to AC volts: hot-to-neutral should read roughly 114 to 126 volts in most homes, hot-to-ground should read nearly the same, and neutral-to-ground should read close to zero — typically under 2 volts on a healthy circuit. If hot-to-ground reads near zero, or wanders unstably, there is no ground. One honest limitation: neither a three-light tester nor these voltage checks can reliably expose a bootleg ground, because the jumper makes the ground slot electrically identical to neutral at the outlet. If your home is old enough to have had two-prong outlets and every receptacle now tests 'correct', that is a reason for an electrician to open a box and look, not a reason to relax.\n\nSafety while testing: a plug-in tester and careful meter probes in the outlet slots are fine for a beginner. Opening the outlet box is a different job — turn the breaker off first, verify the circuit is dead with a non-contact tester, and if anything inside the box looks unfamiliar, stop and call a licensed electrician. Never work inside a panel or on service equipment yourself; that is electrician territory, full stop.",
+    "heading": "How to Check Whether Your Outlet Is Actually Grounded"
+   },
+   {
+    "body": "The only fix that makes a standard surge protector work as designed is a real equipment grounding conductor. An electrician can sometimes run a ground wire from the outlet box back to the panel, or rewire the circuit entirely; depending on access — attic, basement, or finished walls — expect roughly $150 to $400 per outlet, and far less per outlet if several are done in one visit. It is also the moment to ask about a whole-house surge protective device at the panel: the panel is where your home's grounding system actually lives, so a Type 2 device there (108 kA-class units such as Eaton's CHSPT2ULTRA are typical) clamps big external surges before they spread through the house wiring, ground or no ground at individual outlets.\n\nIf rewiring is not on the table — a rental, for instance — the practical moves are these. First, relocate the gear that matters to a circuit that does test grounded; in many older homes the kitchen, bathroom, and laundry circuits were grounded even when the living-room ones were not. Second, consider a series-mode surge suppressor, which filters and slows a surge instead of shunting it to ground and therefore works on ungrounded circuits; the trade-off is price, typically $150 to $300, and far fewer models to choose from. Third, fit a GFCI for shock protection if the outlet is two-prong, understanding it adds safety for people, not surge protection for electronics. And whatever you choose, do not daisy-chain surge strips or plug one into an extension cord — manufacturers prohibit it, it adds impedance exactly where you need a short, fat path to ground, and it voids warranties just as surely as a missing ground does.",
+    "heading": "Your Real Options If There Is No Ground"
+   },
+   {
+    "body": "A surge protector is not a magic box that absorbs lightning; it is a set of fast switches that divert surge energy along paths your wiring has to provide. Give it a grounded outlet and all three protection modes work, the joule rating means what it says, and the warranty stands. Deny it a ground and you keep only the line-to-neutral mode — some protection against small internal transients, little against the utility-side surges that actually destroy equipment. So before you buy a bigger strip with a bigger joule number, test the outlet you already have. A roughly $11 tester tells you in seconds whether the protection you think you own is real.",
+    "heading": "The Bottom Line"
+   }
+  ],
+  "subtitle": "Yes, for full protection. Without a ground, a surge protector loses two of its three protection modes — here is what still works and how to test your outlet.",
+  "title": "Does a Surge Protector Need a Ground Wire to Work?"
  }
 ]
