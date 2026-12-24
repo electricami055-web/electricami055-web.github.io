@@ -9,7 +9,11 @@ from datetime import datetime
 BASE = "https://electrictechsusa.com"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_NAME = "ElectricTechs"
-SOCIAL_BAR = '<script src="https://pl29415251.profitablecpmratenetwork.com/bc/c9/c1/bcc9c1f2044fb1a300b55a62c069a50e.js"></script>'
+# Adsterra social bar PAUSED 2026-12-24 for AdSense review (user approved).
+# To restore after approval: set SOCIAL_BAR back to the script below and
+# re-add the script tag to index.html (backup: index.html.bak-20261224-socialbar-pause).
+# SOCIAL_BAR = '<script src="https://pl29415251.profitablecpmratenetwork.com/bc/c9/c1/bcc9c1f2044fb1a300b55a62c069a50e.js"></script>'
+SOCIAL_BAR = ""
 GA_MEASUREMENT_ID = "G-THL3MKP9E0"  # GA4 property "ElectricTechs Website", created 2026-09-30
 GA_SNIPPET = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"></script>\n'
               f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};'
@@ -160,7 +164,7 @@ def page_shell(title, desc, url, body_html, schema=None, og_image=None):
 {body_html}
 </div>
 <footer class="site"><div class="wrap">
-<a href="{BASE}/about/">About</a><a href="{BASE}/contact/">Contact</a><a href="{BASE}/privacy-policy/">Privacy Policy</a><a href="{BASE}/articles/">All Articles</a>
+<a href="{BASE}/about/">About</a><a href="{BASE}/contact/">Contact</a><a href="{BASE}/privacy-policy/">Privacy Policy</a><a href="{BASE}/terms/">Terms &amp; Disclaimer</a><a href="{BASE}/articles/">All Articles</a>
 <p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
 </div></footer>
 {SOCIAL_BAR}
@@ -284,7 +288,9 @@ def hub_page(arts):
     return page_shell("All Articles | ElectricTechs", "Browse all ElectricTechs guides: wiring, DIY electronics, tools, safety tips and smart home tech.", f"{BASE}/articles/", body, schema)
 
 def simple_page(title, desc, url, h1, paragraphs):
-    body = f"<h1>{esc(h1)}</h1>\n" + "\n".join(f"<p>{esc(p)}</p>" for p in paragraphs)
+    body = f"<h1>{esc(h1)}</h1>\n" + "\n".join(
+        f"<h2>{esc(p[3:])}</h2>" if p.startswith("## ") else f"<p>{esc(p)}</p>"
+        for p in paragraphs)
     return page_shell(title, desc, url, body)
 
 def main():
@@ -302,22 +308,63 @@ def main():
     open(os.path.join(ROOT, "articles", "index.html"), "w").write(hub_page(arts))
     # 3. trust pages
     trust = {
-        "about": ("About | ElectricTechs", "About ElectricTechs — hands-on electricians sharing practical DIY electrical guides.", "About ElectricTechs",
-                  ["ElectricTechs is run by hands-on electricians and DIY electronics makers.",
-                   "We publish practical guides on house wiring, electrical tools, DIY projects, safety and smart home tech — explained simply, so beginners can learn without getting overwhelmed.",
-                   "Every guide focuses on real-world practice and safety. If a project is beyond your skill level, we always recommend calling a licensed electrician.",
-                   "Follow our work on TikTok @electrictech09 and Instagram @electrictechsusa for daily short tips from the workbench."]),
-        "contact": ("Contact | ElectricTechs", "Contact the ElectricTechs team.", "Contact Us",
-                    ["Have a question about a guide, a topic suggestion, or a business inquiry?",
-                     "Reach us on Instagram @electrictechsusa or TikTok @electrictech09 — we read every message.",
-                     "We aim to reply within a few days."]),
-        "privacy-policy": ("Privacy Policy | ElectricTechs", "Privacy Policy for ElectricTechs.", "Privacy Policy",
-                    ["Last updated: September 2026.",
-                     "ElectricTechs does not collect personal information directly. We use third-party advertising partners (such as Adsterra) that may use cookies to serve ads based on your visits to this and other sites.",
-                     "We use Google Analytics to understand how visitors use the site (pages viewed, approximate location, device type). Google Analytics uses cookies; you can opt out via Google's opt-out tools or by disabling cookies in your browser.",
-                     "You can disable cookies in your browser settings. Third-party vendors use cookies to serve ads; you may opt out of personalized advertising via your browser or device settings.",
-                     "This site contains affiliate links (including Amazon). As an Amazon Associate we earn from qualifying purchases, at no extra cost to you.",
-                     "If you have questions about this policy, contact us via the Contact page."]),
+        "about": ("About | ElectricTechs", "About ElectricTechs — practical DIY electrical and electronics guides, explained simply.", "About ElectricTechs",
+                  ["ElectricTechs is an independent publisher of practical guides on house wiring, electrical tools, DIY electronics, safety and smart home tech. Our goal is simple: explain electrical work clearly enough that a beginner can understand it, respect its risks, and know when a job belongs to a licensed electrician instead.",
+                   "## What we publish",
+                   "Step-by-step how-to guides, tool and product comparisons with real specifications, safety explainers, and answers to the electrical questions homeowners and hobbyists actually ask. Every guide is structured the same way — what it is, why it matters, how to do it safely, and the mistakes to avoid — so you can find the answer fast.",
+                   "## How our content is made",
+                   "Guides are researched against manufacturer documentation, electrical codes and established trade practice, then written and edited for clarity. We use digital tools, including AI assistance, in drafting and production, and every article is reviewed before publication for accuracy and safety. Specifications, ratings and prices change, so always confirm details with the manufacturer before you buy or install anything.",
+                   "## Safety comes first",
+                   "Electricity can kill. Our guides are educational and are not a substitute for a licensed electrician, your local electrical code, or the instructions that came with your equipment. Always switch power off at the breaker, verify it is off with a tester, and if a project is beyond your skill level, hire a professional. See our Terms & Disclaimer page for the full statement.",
+                   "## Follow along",
+                   "We also publish daily short-form tips and project videos: Instagram @electrictechsusa, Facebook @electrictechsusa, TikTok @electrictechusa and YouTube @Electrictechs. Questions, corrections and topic suggestions are welcome via the Contact page — reader corrections make the guides better."]),
+        "contact": ("Contact | ElectricTechs", "Contact the ElectricTechs team by email or social media.", "Contact Us",
+                    ["Have a question about a guide, a correction, a topic suggestion, or a business inquiry? We read every message.",
+                     "## Email",
+                     "electrictechnew@gmail.com — the fastest way to reach us for corrections, privacy questions and business inquiries. Please include the article title or link if your message is about a specific guide.",
+                     "## Social media",
+                     "Instagram @electrictechsusa, Facebook @electrictechsusa, TikTok @electrictechusa, YouTube @Electrictechs.",
+                     "We aim to reply within a few days. We cannot provide personalised electrical advice for your specific installation — for anything involving your home's wiring, please consult a licensed electrician in your area."]),
+        "privacy-policy": ("Privacy Policy | ElectricTechs", "Privacy Policy for ElectricTechs — cookies, Google AdSense, analytics and affiliate links.", "Privacy Policy",
+                    ["Last updated: December 24, 2026.",
+                     "This policy explains what information electrictechsusa.com collects, how third-party services on this site use cookies, and the choices you have.",
+                     "## Information we collect",
+                     "We do not ask you to create an account and we do not collect personal information directly through this website. If you email us, we receive your email address and the contents of your message, and we use them only to reply. Like most websites, our hosting and analytics tools automatically record standard technical data such as pages viewed, approximate location, device and browser type, and referring pages.",
+                     "## Cookies and advertising",
+                     "This site displays advertising from third-party networks, including Google AdSense and Adsterra. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website and other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet.",
+                     "You may opt out of personalised advertising by visiting Google Ads Settings at https://www.google.com/settings/ads. You can also opt out of some third-party vendors' use of cookies for personalised advertising at https://www.aboutads.info/choices/. In addition, you can disable or delete cookies at any time in your browser settings; some site features may then work differently.",
+                     "## Analytics",
+                     "We use Google Analytics to understand how visitors use the site — which guides are read, approximate location, and device type — so we can improve our content. Google Analytics uses cookies. You can opt out using Google's Analytics opt-out browser add-on or by disabling cookies in your browser.",
+                     "## Affiliate links",
+                     "Some links on this site are affiliate links, including Amazon Associates links. If you buy through them we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Affiliate partners may set cookies to attribute a purchase; their own privacy policies govern that data.",
+                     "## Third-party links",
+                     "Our guides link to external websites such as manufacturers, retailers and reference sources. We are not responsible for the privacy practices or content of those sites.",
+                     "## Children's privacy",
+                     "This site is intended for a general adult audience and is not directed at children under 13. We do not knowingly collect personal information from children.",
+                     "## Your choices and rights",
+                     "Depending on where you live, you may have rights to access, correct or delete personal information we hold about you (for example, an email you sent us). To exercise those rights, contact us at electrictechnew@gmail.com.",
+                     "## Changes to this policy",
+                     "We may update this policy as the site and its advertising partners change. The date at the top shows the latest revision.",
+                     "## Contact",
+                     "Questions about this policy: electrictechnew@gmail.com or via the Contact page."]),
+        "terms": ("Terms & Disclaimer | ElectricTechs", "Terms of use and electrical safety disclaimer for ElectricTechs guides.", "Terms & Disclaimer",
+                  ["Last updated: December 24, 2026. By using electrictechsusa.com you agree to these terms.",
+                   "## Educational content only",
+                   "ElectricTechs publishes general educational information about electrical work, tools and DIY electronics. Our guides are not professional advice, are not a substitute for a licensed electrician, and do not replace your local electrical code, permit requirements, or manufacturer instructions. Electrical work is dangerous and can cause injury, death, fire and property damage if done incorrectly.",
+                   "## Your responsibility",
+                   "You are solely responsible for deciding whether a project is within your skill level, for following applicable codes and laws, and for verifying specifications, ratings and instructions with the manufacturer before buying or installing any product. Always turn power off at the breaker and verify it is off with a tester before touching wiring. When in doubt, hire a licensed electrician.",
+                   "## Accuracy",
+                   "We work to keep guides accurate and current, and we correct errors readers report. Even so, content is provided as-is without warranties of any kind, and specifications, prices and product availability change without notice.",
+                   "## Affiliate disclosure",
+                   "Some links are affiliate links, including Amazon Associates links, and we may earn a commission on qualifying purchases at no extra cost to you. Recommendations are based on specifications and suitability for the task described; a commission never changes the safety guidance in a guide.",
+                   "## Advertising",
+                   "This site displays third-party advertising. Advertisers are responsible for their own products, claims and privacy practices, as described in our Privacy Policy.",
+                   "## Intellectual property",
+                   "Unless otherwise stated, the text and original media on this site belong to ElectricTechs. You may share links to our guides; please do not republish full articles without permission. Product names and trademarks belong to their respective owners.",
+                   "## Limitation of liability",
+                   "To the fullest extent permitted by law, ElectricTechs is not liable for any loss or damage arising from the use of, or reliance on, information published on this site.",
+                   "## Contact",
+                   "Questions about these terms: electrictechnew@gmail.com."]),
     }
     for slug, (t, dsc, h1, ps) in trust.items():
         dd = os.path.join(ROOT, slug)
@@ -325,7 +372,7 @@ def main():
         open(os.path.join(dd, "index.html"), "w").write(simple_page(t, dsc, f"{BASE}/{slug}/", h1, ps))
     # 4. sitemap
     urls = [("", "2026-09-29"), ("articles/", "2026-09-29"), ("about/", "2026-09-29"),
-            ("contact/", "2026-09-29"), ("privacy-policy/", "2026-09-29")]
+            ("contact/", "2026-12-24"), ("privacy-policy/", "2026-12-24"), ("terms/", "2026-12-24")]
     for a in arts:
         urls.append((f"articles/{slug_for(a)}/", parse_date(a["date"])))
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -349,20 +396,24 @@ def main():
             f"- [All Articles]({BASE}/articles/): every guide on the site",
             f"- [About ElectricTechs]({BASE}/about/): who runs the site",
             f"- [Contact]({BASE}/contact/): how to reach the team",
+            f"- [Privacy Policy]({BASE}/privacy-policy/): cookies, advertising and affiliate disclosure",
+            f"- [Terms & Disclaimer]({BASE}/terms/): electrical safety disclaimer and terms of use",
             "", "## Articles"]
     for a in arts:
         sub = (a.get("subtitle") or "").strip()
         llms.append(f"- [{a['title']}]({BASE}/articles/{slug_for(a)}/)" + (f": {sub}" if sub else ""))
     open(os.path.join(ROOT, "llms.txt"), "w").write("\n".join(llms) + "\n")
-    # 6. remove popunder from index.html (keep social bar)
+    # 6. remove popunder + social bar from index.html
+    # (social bar paused 2026-12-24 for AdSense review; see SOCIAL_BAR above)
     idx = os.path.join(ROOT, "index.html")
     h = open(idx).read()
     h2 = re.sub(r'\s*<!-- Adsterra Popunder Script -->\s*<script src="https://pl29415249\.profitablecpmratenetwork\.com/[^"]+"></script>', '', h)
+    h2 = re.sub(r'\s*<!-- Adsterra Social Bar Script -->\s*<script src="https://pl29415251\.profitablecpmratenetwork\.com/[^"]+"></script>', '', h2)
     if h2 != h:
         open(idx, "w").write(h2)
-        print("popunder removed from index.html")
+        print("adsterra scripts removed from index.html")
     else:
-        print("popunder pattern NOT found (check manually)")
+        print("adsterra patterns NOT found in index.html (already clean)")
     print(f"built {len(arts)} articles + hub + trust pages + sitemap")
 
 if __name__ == "__main__":

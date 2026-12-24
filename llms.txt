@@ -6,6 +6,8 @@
 - [All Articles](https://electrictechsusa.com/articles/): every guide on the site
 - [About ElectricTechs](https://electrictechsusa.com/about/): who runs the site
 - [Contact](https://electrictechsusa.com/contact/): how to reach the team
+- [Privacy Policy](https://electrictechsusa.com/privacy-policy/): cookies, advertising and affiliate disclosure
+- [Terms & Disclaimer](https://electrictechsusa.com/terms/): electrical safety disclaimer and terms of use
 
 ## Articles
 - [Building a DIY RC Car: Transmitter & Receiver from Scratch](https://electrictechsusa.com/articles/building-diy-rc-car-transmitter-receiver-from-scratch/): A complete walkthrough of designing the electronics for a custom remote-controlled car — from the transmitter PCB to the receiver wiring.
