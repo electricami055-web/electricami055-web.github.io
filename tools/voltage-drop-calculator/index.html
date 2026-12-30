@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Voltage Drop Calculator (AWG Wire Gauge) | ElectricTechs</title>
+<meta name="description" content="Free voltage drop calculator: pick AWG or mm² copper wire, enter length, current and voltage — get drop in volts and percent, plus an AWG table."/>
+<link rel="canonical" href="https://electrictechsusa.com/tools/voltage-drop-calculator/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Voltage Drop Calculator (AWG Wire Gauge) | ElectricTechs"/>
+<meta property="og:description" content="Free voltage drop calculator: pick AWG or mm² copper wire, enter length, current and voltage — get drop in volts and percent, plus an AWG table."/>
+<meta property="og:url" content="https://electrictechsusa.com/tools/voltage-drop-calculator/"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Voltage Drop Calculator (AWG Wire Gauge) | ElectricTechs"/>
+<meta name="twitter:description" content="Free voltage drop calculator: pick AWG or mm² copper wire, enter length, current and voltage — get drop in volts and percent, plus an AWG table."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>:root{--bg:#0b0f14;--card:#121924;--txt:#e8edf3;--mut:#9aa7b8;--acc:#fbbf24;--line:#1f2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
+.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
+.cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;font-weight:800;margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin-bottom:20px}
+.lede{font-size:18px;color:#cdd6e2;border-left:3px solid var(--acc);padding-left:16px;margin-bottom:26px}
+h2{font-size:23px;margin:34px 0 12px;font-weight:700}
+h3{font-size:18px;margin:20px 0 6px;font-weight:700}
+p{margin-bottom:16px;color:#d5dce6}
+ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
+a{color:#ffd479}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin:26px 0}
+.calc .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.calc .grid{grid-template-columns:1fr}}
+.field label{display:block;font-size:14px;font-weight:600;color:var(--txt);margin-bottom:6px}
+.field small{display:block;color:var(--mut);font-size:12px;margin-top:4px;line-height:1.5}
+.field input,.field select{width:100%;background:#0b0f14;border:1px solid var(--line);border-radius:8px;color:var(--txt);padding:12px;font-size:16px;font-family:inherit}
+.field input:focus,.field select:focus{outline:2px solid var(--acc);border-color:var(--acc)}
+.result{margin-top:20px;background:#0f1a12;border:1px solid #2c5a34;border-radius:10px;padding:18px}
+.result .big{font-size:26px;font-weight:800;color:#7de08a;line-height:1.3}
+.result p{margin:6px 0 0;font-size:15px}
+.result.error{background:#1d1010;border-color:#6b2b2b}
+.result.error .big{color:#f39a9a;font-size:18px}
+.formula{background:#1a2433;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;color:#ffd479;margin:16px 0;overflow-x:auto;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#1a2433;color:var(--txt)}td{color:#d5dce6}
+.disclaimer{background:#171208;border:1px solid #5a4413;border-radius:10px;padding:14px 18px;font-size:14px;color:#e8cf8f;margin:30px 0}
+.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:34px 0;display:flex;gap:14px;align-items:center}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;flex:none}
+.cards{display:grid;gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--txt);display:block}
+.card:hover{border-color:var(--acc)}
+.card .b{padding:18px}.card h3{margin:0 0 6px}.card p{font-size:14px;color:var(--mut);margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--mut);font-size:14px}
+footer.site a{color:var(--mut);text-decoration:none;margin-right:16px}footer.site a:hover{color:var(--acc)}
+.faq{margin:34px 0}.faq p{margin-bottom:12px}
+.related{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:30px 0}
+.related h2{margin-top:0;font-size:19px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Voltage Drop Calculator", "url": "https://electrictechsusa.com/tools/voltage-drop-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "description": "Free voltage drop calculator: pick AWG or mm\u00b2 copper wire, enter length, current and voltage \u2014 get drop in volts and percent, plus an AWG table."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What voltage drop percentage is acceptable?", "acceptedAnswer": {"@type": "Answer", "text": "Common guidance is no more than 3% on a branch circuit and 5% total from service to outlet. For 12 V DC systems aim lower still, because 3% is only 0.36 V."}}, {"@type": "Question", "name": "Why is the length doubled in the formula?", "acceptedAnswer": {"@type": "Answer", "text": "Current flows out through one conductor and back through another, so total wire length is twice the one-way distance. Forgetting the return path is the most common voltage-drop mistake."}}, {"@type": "Question", "name": "What wire size do I need for a 12 V, 10 A load 5 metres away?", "acceptedAnswer": {"@type": "Answer", "text": "14 AWG drops about 0.84 V (7%) \u2014 too much. 10 AWG drops about 0.33 V (2.8%), and 8 AWG about 0.21 V (1.7%). Low voltage plus distance means thick cable."}}, {"@type": "Question", "name": "Does voltage drop apply to AC as well as DC?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. For resistive loads the same resistance calculation applies using RMS values. Large AC motors and long runs also involve reactance and power factor, which this simple calculator does not model."}}, {"@type": "Question", "name": "Is aluminium wire different from copper?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 aluminium has about 1.6\u00d7 the resistance of copper for the same size, so it needs a larger gauge for the same drop, plus connectors rated for aluminium. This calculator assumes copper."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THL3MKP9E0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-THL3MKP9E0');</script>
+<meta name="google-adsense-account" content="ca-pub-8264382540836311">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8264382540836311" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/tools/">Tools</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; <a href="https://electrictechsusa.com/tools/">Tools</a> &rsaquo; Voltage Drop Calculator</div>
+<div class="cat">Free Calculator</div>
+<h1>Voltage Drop Calculator</h1>
+<div class="meta">Free tool &middot; No sign-up &middot; By ElectricTechs Team</div>
+<div class="lede">Pick a copper wire size (AWG or mm²), enter the one-way length, current and system voltage to see how many volts you lose in the cable and what percentage that is. Example: 10 m of 14 AWG at 10 A on 120 V drops about 1.68 V (1.4%).</div>
+<div class="calc"><div class="grid">
+<div class="field"><label for="awg">Wire size (AWG, copper)</label><select id="awg">
+<option value="22">22 AWG</option><option value="20">20 AWG</option><option value="18">18 AWG</option><option value="16">16 AWG</option><option value="14" selected>14 AWG</option><option value="12">12 AWG</option><option value="10">10 AWG</option><option value="8">8 AWG</option><option value="6">6 AWG</option><option value="4">4 AWG</option><option value="2">2 AWG</option><option value="0">1/0 AWG</option></select>
+<small>Or enter mm² below instead — if filled, mm² is used.</small></div>
+<div class="field"><label for="mm2">Or wire cross-section (mm²)</label><input id="mm2" type="number" step="any" value=""><small>Common: 0.75, 1.5, 2.5, 4, 6, 10 mm².</small></div>
+<div class="field"><label for="len">One-way length (metres)</label><input id="len" type="number" step="any" value="10"><small>Distance from source to load. The return wire is counted automatically (round trip).</small></div>
+<div class="field"><label for="amps">Current (amps)</label><input id="amps" type="number" step="any" value="10"></div>
+<div class="field"><label for="volts">System voltage (V)</label><input id="volts" type="number" step="any" value="120"><small>12/24 V DC, or 120/230 V AC.</small></div>
+</div><div class="result" id="out"></div></div>
+<h2>How voltage drop is calculated</h2>
+<p>Every wire has resistance. Current flowing through it loses voltage along the way — and because the current must travel out <em>and back</em>, the calculation uses twice the one-way length:</p>
+<div class="formula">Voltage drop = 2 × Length × Current × ρ / Area</div>
+<p>For copper, resistivity ρ ≈ 0.0175 Ω·mm²/m at room temperature (it rises as the wire heats up). The result is also shown as a percentage of your system voltage: as a rule of thumb, keep drop under <strong>3%</strong> for branch circuits and under 5% total — and for 12 V systems even 3% is only 0.36 V, which is why low-voltage runs need surprisingly thick cable.</p>
+<h2>Worked example</h2>
+<p>10 m of 14 AWG (2.08 mm²) copper carrying 10 A on a 120 V circuit: drop = 2 × 10 × 10 × 0.0175 / 2.08 ≈ <strong>1.68 V</strong>, about 1.4% — acceptable. The same wire and current on 12 V would still drop 1.68 V, but that is 14% of the supply and the load would barely run.</p>
+<h2>AWG to mm² reference (copper)</h2>
+<table><tr><th>AWG</th><th>Area (mm²)</th><th>Resistance (Ω/km)</th><th>Typical use</th></tr>
+<tr><td>22</td><td>0.33</td><td>52.9</td><td>Signal / hookup wire</td></tr>
+<tr><td>18</td><td>0.82</td><td>21.3</td><td>Lamp cord, low-voltage</td></tr>
+<tr><td>16</td><td>1.31</td><td>13.4</td><td>Extension cords (light)</td></tr>
+<tr><td>14</td><td>2.08</td><td>8.4</td><td>15 A household circuits</td></tr>
+<tr><td>12</td><td>3.31</td><td>5.3</td><td>20 A household circuits</td></tr>
+<tr><td>10</td><td>5.26</td><td>3.3</td><td>30 A circuits, dryers</td></tr>
+<tr><td>8</td><td>8.37</td><td>2.1</td><td>Ranges, subpanels</td></tr>
+<tr><td>6</td><td>13.3</td><td>1.3</td><td>EV chargers, subpanels</td></tr></table>
+<p>This calculator estimates drop only — it does not replace ampacity tables or local electrical code, which also limit wire size by insulation type, temperature and installation method.</p>
+<div class="faq"><h2>Frequently asked questions</h2><h3>What voltage drop percentage is acceptable?</h3><p>Common guidance is no more than 3% on a branch circuit and 5% total from service to outlet. For 12 V DC systems aim lower still, because 3% is only 0.36 V.</p><h3>Why is the length doubled in the formula?</h3><p>Current flows out through one conductor and back through another, so total wire length is twice the one-way distance. Forgetting the return path is the most common voltage-drop mistake.</p><h3>What wire size do I need for a 12 V, 10 A load 5 metres away?</h3><p>14 AWG drops about 0.84 V (7%) — too much. 10 AWG drops about 0.33 V (2.8%), and 8 AWG about 0.21 V (1.7%). Low voltage plus distance means thick cable.</p><h3>Does voltage drop apply to AC as well as DC?</h3><p>Yes. For resistive loads the same resistance calculation applies using RMS values. Large AC motors and long runs also involve reactance and power factor, which this simple calculator does not model.</p><h3>Is aluminium wire different from copper?</h3><p>Yes — aluminium has about 1.6× the resistance of copper for the same size, so it needs a larger gauge for the same drop, plus connectors rated for aluminium. This calculator assumes copper.</p></div>
+<div class="related"><h2>Related guides and tools</h2><ul><li><a href="https://electrictechsusa.com/articles/how-to-choose-the-right-extension-cord-gauge-amps-and-safety/">How to Choose the Right Extension Cord: Gauge, Amps and Safety</a></li><li><a href="https://electrictechsusa.com/articles/house-wiring-101-complete-beginners-guide/">House Wiring 101: A Complete Beginner's Guide</a></li><li><a href="https://electrictechsusa.com/tools/ohms-law-calculator/">Ohm's Law Calculator</a></li><li><a href="https://electrictechsusa.com/tools/battery-life-calculator/">Battery Life Calculator</a></li></ul></div>
+<div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> These calculators give estimates for low-voltage electronics and planning. They are not a substitute for electrical codes, manufacturer datasheets, or a licensed electrician. Always turn off power at the breaker, verify with a tester, and follow local codes for household wiring.</div>
+<div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div>
+</div>
+<footer class="site"><div class="wrap">
+<a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/terms/">Terms &amp; Disclaimer</a><a href="https://electrictechsusa.com/articles/">All Articles</a><a href="https://electrictechsusa.com/tools/">Tools</a>
+<p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
+</div></footer>
+<script>function fmt(n,d){if(!isFinite(n))return'—';d=(d===undefined?2:d);if(Math.abs(n)>=1000)return n.toLocaleString('en-US',{maximumFractionDigits:d});return parseFloat(n.toFixed(d)).toString();}function show(id,big,sub,err){var el=document.getElementById(id);el.className='result'+(err?' error':'');el.innerHTML='<div class="big">'+big+'</div>'+(sub?'<p>'+sub+'</p>':'');}function num(id){return parseFloat(document.getElementById(id).value);}function on(ids,fn){ids.forEach(function(id){document.getElementById(id).addEventListener('input',fn);document.getElementById(id).addEventListener('change',fn);});fn();}
+var AWG_MM2={'22':0.326,'20':0.518,'18':0.823,'16':1.31,'14':2.08,'12':3.31,'10':5.26,'8':8.37,'6':13.3,'4':21.2,'2':33.6,'0':53.5};
+function dropCalc(area,len,amps,volts){var rho=0.0175;var drop=2*len*amps*rho/area;return{drop:drop,pct:drop/volts*100,atLoad:volts-drop};}
+function run(){var mm2=document.getElementById('mm2').value.trim();var area=mm2!==''?parseFloat(mm2):AWG_MM2[document.getElementById('awg').value];
+var len=num('len'),amps=num('amps'),volts=num('volts');
+if(!(area>0)||!(len>0)||!(amps>0)||!(volts>0)){show('out','Enter valid values','Length, current, voltage and wire size must all be above zero.',true);return;}
+var x=dropCalc(area,len,amps,volts);var verdict=x.pct<=3?'Within the usual 3% guideline.':x.pct<=5?'Above 3% — consider the next wire size up for long runs.':'Too much drop — use thicker wire or shorten the run.';
+show('out','Voltage drop: '+fmt(x.drop)+' V ('+fmt(x.pct,1)+'%)','Load receives about '+fmt(x.atLoad,1)+' V of your '+fmt(volts,0)+' V supply over '+fmt(len,0)+' m one-way ('+fmt(area,2)+' mm² copper, round trip counted). '+verdict);}
+if(typeof document!=='undefined'&&document.getElementById('awg'))on(['awg','mm2','len','amps','volts'],run);
+</script>
+</body>
+</html>
