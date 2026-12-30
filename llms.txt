@@ -9,6 +9,14 @@
 - [Privacy Policy](https://electrictechsusa.com/privacy-policy/): cookies, advertising and affiliate disclosure
 - [Terms & Disclaimer](https://electrictechsusa.com/terms/): electrical safety disclaimer and terms of use
 
+## Tools
+- [Free Electrical Calculators](https://electrictechsusa.com/tools/): LED resistor, Ohm's law, voltage divider, battery life and voltage drop calculators
+- [LED Resistor Calculator](https://electrictechsusa.com/tools/led-resistor-calculator/): series resistor value, standard E12 value and wattage for an LED
+- [Ohm's Law Calculator](https://electrictechsusa.com/tools/ohms-law-calculator/): solve any two of voltage, current, resistance and power
+- [Voltage Divider Calculator](https://electrictechsusa.com/tools/voltage-divider-calculator/): Vout from Vin/R1/R2, or solve R2 for a target output
+- [Battery Life Calculator](https://electrictechsusa.com/tools/battery-life-calculator/): runtime hours from mAh capacity and load current
+- [Voltage Drop Calculator](https://electrictechsusa.com/tools/voltage-drop-calculator/): AWG/mm² copper wire voltage drop in volts and percent
+
 ## Articles
 - [Building a DIY RC Car: Transmitter & Receiver from Scratch](https://electrictechsusa.com/articles/building-diy-rc-car-transmitter-receiver-from-scratch/): A complete walkthrough of designing the electronics for a custom remote-controlled car — from the transmitter PCB to the receiver wiring.
 - [House Wiring 101: A Complete Beginner's Guide](https://electrictechsusa.com/articles/house-wiring-101-complete-beginners-guide/): Understand circuits, gauges and safe practices before you touch a single wire.
