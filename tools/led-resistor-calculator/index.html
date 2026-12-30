@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>LED Resistor Calculator | ElectricTechs</title>
+<meta name="description" content="Free LED resistor calculator: supply voltage, LED forward voltage and current in — exact resistor, nearest standard value, actual current and wattage out."/>
+<link rel="canonical" href="https://electrictechsusa.com/tools/led-resistor-calculator/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="LED Resistor Calculator | ElectricTechs"/>
+<meta property="og:description" content="Free LED resistor calculator: supply voltage, LED forward voltage and current in — exact resistor, nearest standard value, actual current and wattage out."/>
+<meta property="og:url" content="https://electrictechsusa.com/tools/led-resistor-calculator/"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="LED Resistor Calculator | ElectricTechs"/>
+<meta name="twitter:description" content="Free LED resistor calculator: supply voltage, LED forward voltage and current in — exact resistor, nearest standard value, actual current and wattage out."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>:root{--bg:#0b0f14;--card:#121924;--txt:#e8edf3;--mut:#9aa7b8;--acc:#fbbf24;--line:#1f2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
+.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
+.cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;font-weight:800;margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin-bottom:20px}
+.lede{font-size:18px;color:#cdd6e2;border-left:3px solid var(--acc);padding-left:16px;margin-bottom:26px}
+h2{font-size:23px;margin:34px 0 12px;font-weight:700}
+h3{font-size:18px;margin:20px 0 6px;font-weight:700}
+p{margin-bottom:16px;color:#d5dce6}
+ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
+a{color:#ffd479}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin:26px 0}
+.calc .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.calc .grid{grid-template-columns:1fr}}
+.field label{display:block;font-size:14px;font-weight:600;color:var(--txt);margin-bottom:6px}
+.field small{display:block;color:var(--mut);font-size:12px;margin-top:4px;line-height:1.5}
+.field input,.field select{width:100%;background:#0b0f14;border:1px solid var(--line);border-radius:8px;color:var(--txt);padding:12px;font-size:16px;font-family:inherit}
+.field input:focus,.field select:focus{outline:2px solid var(--acc);border-color:var(--acc)}
+.result{margin-top:20px;background:#0f1a12;border:1px solid #2c5a34;border-radius:10px;padding:18px}
+.result .big{font-size:26px;font-weight:800;color:#7de08a;line-height:1.3}
+.result p{margin:6px 0 0;font-size:15px}
+.result.error{background:#1d1010;border-color:#6b2b2b}
+.result.error .big{color:#f39a9a;font-size:18px}
+.formula{background:#1a2433;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;color:#ffd479;margin:16px 0;overflow-x:auto;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#1a2433;color:var(--txt)}td{color:#d5dce6}
+.disclaimer{background:#171208;border:1px solid #5a4413;border-radius:10px;padding:14px 18px;font-size:14px;color:#e8cf8f;margin:30px 0}
+.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:34px 0;display:flex;gap:14px;align-items:center}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;flex:none}
+.cards{display:grid;gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--txt);display:block}
+.card:hover{border-color:var(--acc)}
+.card .b{padding:18px}.card h3{margin:0 0 6px}.card p{font-size:14px;color:var(--mut);margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--mut);font-size:14px}
+footer.site a{color:var(--mut);text-decoration:none;margin-right:16px}footer.site a:hover{color:var(--acc)}
+.faq{margin:34px 0}.faq p{margin-bottom:12px}
+.related{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:30px 0}
+.related h2{margin-top:0;font-size:19px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "LED Resistor Calculator", "url": "https://electrictechsusa.com/tools/led-resistor-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "description": "Free LED resistor calculator: supply voltage, LED forward voltage and current in \u2014 exact resistor, nearest standard value, actual current and wattage out."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What resistor do I need for an LED on 5 V?", "acceptedAnswer": {"@type": "Answer", "text": "For a typical red LED (2.0 V forward voltage) at 20 mA: (5 \u2212 2) / 0.02 = 150 \u03a9. A blue or white LED (about 3.2 V) needs (5 \u2212 3.2) / 0.02 = 90 \u03a9, so use the standard 100 \u03a9 value."}}, {"@type": "Question", "name": "Can I run an LED without a resistor?", "acceptedAnswer": {"@type": "Answer", "text": "Not safely from a fixed voltage supply. An LED's current rises extremely fast once voltage passes its forward voltage, so a small voltage change can destroy it. The series resistor (or a constant-current driver) is what sets a safe current."}}, {"@type": "Question", "name": "What happens if the resistor value is too high or too low?", "acceptedAnswer": {"@type": "Answer", "text": "Too high: the LED runs at lower current and looks dim, but nothing is damaged. Too low: current exceeds the LED rating, shortening its life or burning it out, and the resistor may overheat. When in doubt, round up to the next standard value."}}, {"@type": "Question", "name": "Do I need one resistor per LED?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if LEDs are wired in parallel \u2014 each LED needs its own resistor because small forward-voltage differences make one LED hog the current. LEDs in series can share one resistor, with their forward voltages added together."}}, {"@type": "Question", "name": "What wattage resistor should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Calculate P = I\u00b2 \u00d7 R and choose a resistor rated at least twice that. A standard 1/4 W resistor suits most single indicator LEDs; higher currents or larger voltage drops may need 1/2 W or more."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THL3MKP9E0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-THL3MKP9E0');</script>
+<meta name="google-adsense-account" content="ca-pub-8264382540836311">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8264382540836311" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/tools/">Tools</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; <a href="https://electrictechsusa.com/tools/">Tools</a> &rsaquo; LED Resistor Calculator</div>
+<div class="cat">Free Calculator</div>
+<h1>LED Resistor Calculator</h1>
+<div class="meta">Free tool &middot; No sign-up &middot; By ElectricTechs Team</div>
+<div class="lede">Enter your supply voltage, the LED's forward voltage and the current you want — this calculator gives the exact series resistor, the nearest standard value to actually buy, the real current that produces, and the wattage rating you need. Example: a red 2 V LED on 5 V at 20 mA needs 150 Ω.</div>
+<div class="calc"><div class="grid">
+<div class="field"><label for="vs">Supply voltage (V)</label><input id="vs" type="number" step="any" value="5"><small>Arduino/USB is 5 V; a 9 V battery is 9 V.</small></div>
+<div class="field"><label for="vf">LED forward voltage (V)</label><input id="vf" type="number" step="any" value="2"><small>Typical: red/yellow ~2.0 V, green ~2.2 V, blue/white ~3.2 V. Check your LED datasheet.</small></div>
+<div class="field"><label for="ma">LED current (mA)</label><input id="ma" type="number" step="any" value="20"><small>Most 5 mm LEDs are rated 20 mA max; 10–15 mA is safer and barely dimmer.</small></div>
+</div><div class="result" id="out"></div></div>
+<h2>How the LED resistor calculation works</h2>
+<p>An LED does not limit its own current, so a series resistor drops the leftover voltage and sets the current. Subtract the LED's forward voltage from the supply, then divide by the current you want:</p>
+<div class="formula">R = (V<sub>supply</sub> − V<sub>LED</sub>) / I</div>
+<p>The calculator then rounds <em>up</em> to the nearest standard E12 resistor value (rounding up keeps current at or below your target), works out the actual current with that resistor, and checks the power the resistor must dissipate: <strong>P = I² × R</strong>. Pick a resistor rated at least twice that power — a common 1/4 W (0.25 W) resistor covers most single-LED jobs.</p>
+<h2>Worked example</h2>
+<p>A red LED (2.0 V) on a 5 V Arduino pin at 20 mA: R = (5 − 2) / 0.020 = <strong>150 Ω</strong>, which is already a standard value. Power = 0.020² × 150 = 0.06 W, so a 1/4 W resistor runs cool with plenty of margin. If the maths had given 137 Ω, you would use the next standard value up, 150 Ω, and the LED would run at about 20 mA or slightly under.</p>
+<h2>Quick reference: common LED forward voltages</h2>
+<table><tr><th>LED colour</th><th>Typical forward voltage</th><th>Resistor for 5 V at 20 mA</th></tr>
+<tr><td>Red</td><td>1.8–2.2 V</td><td>150 Ω</td></tr>
+<tr><td>Yellow / amber</td><td>2.0–2.2 V</td><td>150 Ω</td></tr>
+<tr><td>Green</td><td>2.2–3.2 V</td><td>100–150 Ω</td></tr>
+<tr><td>Blue / white</td><td>3.0–3.4 V</td><td>100 Ω</td></tr>
+<tr><td>Infrared</td><td>1.2–1.5 V</td><td>180–220 Ω</td></tr></table>
+<p>These are typical values only — always confirm against the datasheet for your exact LED, especially high-power LEDs, which usually need a constant-current driver instead of a simple resistor.</p>
+<div class="faq"><h2>Frequently asked questions</h2><h3>What resistor do I need for an LED on 5 V?</h3><p>For a typical red LED (2.0 V forward voltage) at 20 mA: (5 − 2) / 0.02 = 150 Ω. A blue or white LED (about 3.2 V) needs (5 − 3.2) / 0.02 = 90 Ω, so use the standard 100 Ω value.</p><h3>Can I run an LED without a resistor?</h3><p>Not safely from a fixed voltage supply. An LED's current rises extremely fast once voltage passes its forward voltage, so a small voltage change can destroy it. The series resistor (or a constant-current driver) is what sets a safe current.</p><h3>What happens if the resistor value is too high or too low?</h3><p>Too high: the LED runs at lower current and looks dim, but nothing is damaged. Too low: current exceeds the LED rating, shortening its life or burning it out, and the resistor may overheat. When in doubt, round up to the next standard value.</p><h3>Do I need one resistor per LED?</h3><p>Yes, if LEDs are wired in parallel — each LED needs its own resistor because small forward-voltage differences make one LED hog the current. LEDs in series can share one resistor, with their forward voltages added together.</p><h3>What wattage resistor should I use?</h3><p>Calculate P = I² × R and choose a resistor rated at least twice that. A standard 1/4 W resistor suits most single indicator LEDs; higher currents or larger voltage drops may need 1/2 W or more.</p></div>
+<div class="related"><h2>Related guides and tools</h2><ul><li><a href="https://electrictechsusa.com/articles/series-vs-parallel-circuits-the-difference-every-beginner-must-know/">Series vs Parallel Circuits: The Difference Every Beginner Must Know</a></li><li><a href="https://electrictechsusa.com/articles/how-to-use-a-breadboard-a-beginner-s-complete-guide/">How to Use a Breadboard: A Beginner's Complete Guide</a></li><li><a href="https://electrictechsusa.com/articles/diy-led-strip-lighting-under-cabinets/">DIY LED Strip Lighting Under Cabinets</a></li><li><a href="https://electrictechsusa.com/tools/ohms-law-calculator/">Ohm's Law Calculator</a></li></ul></div>
+<div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> These calculators give estimates for low-voltage electronics and planning. They are not a substitute for electrical codes, manufacturer datasheets, or a licensed electrician. Always turn off power at the breaker, verify with a tester, and follow local codes for household wiring.</div>
+<div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div>
+</div>
+<footer class="site"><div class="wrap">
+<a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/terms/">Terms &amp; Disclaimer</a><a href="https://electrictechsusa.com/articles/">All Articles</a><a href="https://electrictechsusa.com/tools/">Tools</a>
+<p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
+</div></footer>
+<script>function fmt(n,d){if(!isFinite(n))return'—';d=(d===undefined?2:d);if(Math.abs(n)>=1000)return n.toLocaleString('en-US',{maximumFractionDigits:d});return parseFloat(n.toFixed(d)).toString();}function show(id,big,sub,err){var el=document.getElementById(id);el.className='result'+(err?' error':'');el.innerHTML='<div class="big">'+big+'</div>'+(sub?'<p>'+sub+'</p>':'');}function num(id){return parseFloat(document.getElementById(id).value);}function on(ids,fn){ids.forEach(function(id){document.getElementById(id).addEventListener('input',fn);document.getElementById(id).addEventListener('change',fn);});fn();}
+var E12=[1,1.2,1.5,1.8,2.2,2.7,3.3,3.9,4.7,5.6,6.8,8.2];
+function stdUp(r){var p=Math.pow(10,Math.floor(Math.log10(r)));for(var i=0;i<E12.length;i++){if(E12[i]*p>=r-1e-9)return E12[i]*p;}return 10*p;}
+function ledCalc(vs,vf,ma){var i=ma/1000;var r=(vs-vf)/i;var std=stdUp(r);var actual=(vs-vf)/std;var power=actual*actual*std;return{r:r,std:std,actualMa:actual*1000,power:power};}
+function run(){var vs=num('vs'),vf=num('vf'),ma=num('ma');
+if(!(vs>0)||!(vf>=0)||!(ma>0)){show('out','Enter valid values','Supply voltage and current must be above zero.',true);return;}
+if(vf>=vs){show('out','Supply voltage too low','The LED forward voltage must be lower than the supply voltage, otherwise no current can flow.',true);return;}
+var x=ledCalc(vs,vf,ma);var watt=x.power*2<=0.125?'1/8 W':x.power*2<=0.25?'1/4 W':x.power*2<=0.5?'1/2 W':x.power*2<=1?'1 W':fmt(x.power*2,1)+' W or higher';
+show('out','Use a '+fmt(x.std,0)+' Ω resistor','Exact value needed: '+fmt(x.r,1)+' Ω. With '+fmt(x.std,0)+' Ω the LED runs at '+fmt(x.actualMa,1)+' mA. Resistor dissipates '+fmt(x.power,3)+' W — use at least a '+watt+' resistor (2× safety margin).');}
+if(typeof document!=='undefined'&&document.getElementById('vs'))on(['vs','vf','ma'],run);
+</script>
+</body>
+</html>
