@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Voltage Divider Calculator | ElectricTechs</title>
+<meta name="description" content="Free voltage divider calculator: enter Vin, R1 and R2 to get Vout and divider current — or enter a target output voltage to solve for the R2 value you need."/>
+<link rel="canonical" href="https://electrictechsusa.com/tools/voltage-divider-calculator/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Voltage Divider Calculator | ElectricTechs"/>
+<meta property="og:description" content="Free voltage divider calculator: enter Vin, R1 and R2 to get Vout and divider current — or enter a target output voltage to solve for the R2 value you need."/>
+<meta property="og:url" content="https://electrictechsusa.com/tools/voltage-divider-calculator/"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Voltage Divider Calculator | ElectricTechs"/>
+<meta name="twitter:description" content="Free voltage divider calculator: enter Vin, R1 and R2 to get Vout and divider current — or enter a target output voltage to solve for the R2 value you need."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>:root{--bg:#0b0f14;--card:#121924;--txt:#e8edf3;--mut:#9aa7b8;--acc:#fbbf24;--line:#1f2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
+.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
+.cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;font-weight:800;margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin-bottom:20px}
+.lede{font-size:18px;color:#cdd6e2;border-left:3px solid var(--acc);padding-left:16px;margin-bottom:26px}
+h2{font-size:23px;margin:34px 0 12px;font-weight:700}
+h3{font-size:18px;margin:20px 0 6px;font-weight:700}
+p{margin-bottom:16px;color:#d5dce6}
+ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
+a{color:#ffd479}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin:26px 0}
+.calc .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.calc .grid{grid-template-columns:1fr}}
+.field label{display:block;font-size:14px;font-weight:600;color:var(--txt);margin-bottom:6px}
+.field small{display:block;color:var(--mut);font-size:12px;margin-top:4px;line-height:1.5}
+.field input,.field select{width:100%;background:#0b0f14;border:1px solid var(--line);border-radius:8px;color:var(--txt);padding:12px;font-size:16px;font-family:inherit}
+.field input:focus,.field select:focus{outline:2px solid var(--acc);border-color:var(--acc)}
+.result{margin-top:20px;background:#0f1a12;border:1px solid #2c5a34;border-radius:10px;padding:18px}
+.result .big{font-size:26px;font-weight:800;color:#7de08a;line-height:1.3}
+.result p{margin:6px 0 0;font-size:15px}
+.result.error{background:#1d1010;border-color:#6b2b2b}
+.result.error .big{color:#f39a9a;font-size:18px}
+.formula{background:#1a2433;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;color:#ffd479;margin:16px 0;overflow-x:auto;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#1a2433;color:var(--txt)}td{color:#d5dce6}
+.disclaimer{background:#171208;border:1px solid #5a4413;border-radius:10px;padding:14px 18px;font-size:14px;color:#e8cf8f;margin:30px 0}
+.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:34px 0;display:flex;gap:14px;align-items:center}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;flex:none}
+.cards{display:grid;gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--txt);display:block}
+.card:hover{border-color:var(--acc)}
+.card .b{padding:18px}.card h3{margin:0 0 6px}.card p{font-size:14px;color:var(--mut);margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--mut);font-size:14px}
+footer.site a{color:var(--mut);text-decoration:none;margin-right:16px}footer.site a:hover{color:var(--acc)}
+.faq{margin:34px 0}.faq p{margin-bottom:12px}
+.related{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:30px 0}
+.related h2{margin-top:0;font-size:19px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Voltage Divider Calculator", "url": "https://electrictechsusa.com/tools/voltage-divider-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "description": "Free voltage divider calculator: enter Vin, R1 and R2 to get Vout and divider current \u2014 or enter a target output voltage to solve for the R2 value you need."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I drop 12 V to 5 V with resistors?", "acceptedAnswer": {"@type": "Answer", "text": "For a signal (not power), use R1 = 10 k\u03a9 and R2 \u2248 7.1 k\u03a9 \u2014 the standard 6.8 k\u03a9 gives about 4.86 V, safe for a 5 V input. To actually power a 5 V device, use a voltage regulator or buck converter instead."}}, {"@type": "Question", "name": "Why does my divider voltage drop when I connect a load?", "acceptedAnswer": {"@type": "Answer", "text": "The load sits in parallel with R2, lowering the effective bottom resistance. Make the divider current at least 10\u00d7 the load current, or buffer the output with an op-amp / use a regulator."}}, {"@type": "Question", "name": "What resistor values should I use for an Arduino analog input?", "acceptedAnswer": {"@type": "Answer", "text": "A total of roughly 10 k\u03a9\u2013100 k\u03a9 is typical. Lower values waste more current but give a stiffer, less noisy reading; very high values can cause ADC sampling errors."}}, {"@type": "Question", "name": "Can a voltage divider increase voltage?", "acceptedAnswer": {"@type": "Answer", "text": "No. A passive divider can only produce a fraction of the input. To step voltage up you need a boost converter or transformer (AC)."}}, {"@type": "Question", "name": "How much power do the divider resistors dissipate?", "acceptedAnswer": {"@type": "Answer", "text": "P = Vin\u00b2 / (R1 + R2) in total, split in proportion to each resistor. A 12 V divider with 10 k\u03a9 + 10 k\u03a9 dissipates only about 7 mW, so standard 1/4 W resistors are plenty."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THL3MKP9E0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-THL3MKP9E0');</script>
+<meta name="google-adsense-account" content="ca-pub-8264382540836311">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8264382540836311" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/tools/">Tools</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; <a href="https://electrictechsusa.com/tools/">Tools</a> &rsaquo; Voltage Divider Calculator</div>
+<div class="cat">Free Calculator</div>
+<h1>Voltage Divider Calculator</h1>
+<div class="meta">Free tool &middot; No sign-up &middot; By ElectricTechs Team</div>
+<div class="lede">Enter the input voltage and both resistor values to get the output voltage and divider current — or enter a target output and the calculator solves for the R2 you need. Example: 12 V in with 10 kΩ + 10 kΩ gives 6 V out.</div>
+<div class="calc"><div class="grid">
+<div class="field"><label for="vin">Input voltage Vin (V)</label><input id="vin" type="number" step="any" value="12"></div>
+<div class="field"><label for="r1">R1 — top resistor (Ω)</label><input id="r1" type="number" step="any" value="10000"><small>Between Vin and the output node. 10 kΩ = 10000.</small></div>
+<div class="field"><label for="r2">R2 — bottom resistor (Ω)</label><input id="r2" type="number" step="any" value="10000"><small>Between the output node and ground.</small></div>
+<div class="field"><label for="target">Or: target Vout (V) — solve R2</label><input id="target" type="number" step="any" value=""><small>Optional. If filled, R2 needed for this output is calculated instead.</small></div>
+</div><div class="result" id="out"></div></div>
+<h2>How a voltage divider works</h2>
+<p>Two resistors in series split the input voltage in proportion to their values. The output is taken from the junction between them:</p>
+<div class="formula">Vout = Vin × R2 / (R1 + R2)</div>
+<p>Equal resistors halve the voltage. To solve for the bottom resistor that gives a target output, rearrange: <strong>R2 = R1 × Vout / (Vin − Vout)</strong>. The current through the divider is Vin / (R1 + R2) — keep it well above whatever current your load draws, or the output voltage will sag.</p>
+<h2>Worked example</h2>
+<p>Reading a 12 V signal with a 5 V Arduino analog pin: choose R1 = 10 kΩ. For Vout = 5 V, R2 = 10000 × 5 / (12 − 5) ≈ 7,143 Ω, so use the standard 6.8 kΩ or 7.5 kΩ and check the result above (7.5 kΩ gives about 5.14 V — slightly over; 6.8 kΩ gives about 4.86 V, the safer pick). Divider current is under 1 mA, fine for an ADC input.</p>
+<h2>Choosing resistor values</h2>
+<ul>
+<li><strong>ADC / sensor inputs:</strong> 10 kΩ–100 kΩ total keeps current tiny; check your ADC's recommended source impedance.</li>
+<li><strong>Reference voltages:</strong> 1 kΩ–10 kΩ for a stiffer output that resists loading.</li>
+<li><strong>Never</strong> use a divider as a power supply for motors, LEDs or anything drawing real current — use a voltage regulator instead. The output collapses under load and wastes power as heat.</li>
+</ul>
+<div class="faq"><h2>Frequently asked questions</h2><h3>How do I drop 12 V to 5 V with resistors?</h3><p>For a signal (not power), use R1 = 10 kΩ and R2 ≈ 7.1 kΩ — the standard 6.8 kΩ gives about 4.86 V, safe for a 5 V input. To actually power a 5 V device, use a voltage regulator or buck converter instead.</p><h3>Why does my divider voltage drop when I connect a load?</h3><p>The load sits in parallel with R2, lowering the effective bottom resistance. Make the divider current at least 10× the load current, or buffer the output with an op-amp / use a regulator.</p><h3>What resistor values should I use for an Arduino analog input?</h3><p>A total of roughly 10 kΩ–100 kΩ is typical. Lower values waste more current but give a stiffer, less noisy reading; very high values can cause ADC sampling errors.</p><h3>Can a voltage divider increase voltage?</h3><p>No. A passive divider can only produce a fraction of the input. To step voltage up you need a boost converter or transformer (AC).</p><h3>How much power do the divider resistors dissipate?</h3><p>P = Vin² / (R1 + R2) in total, split in proportion to each resistor. A 12 V divider with 10 kΩ + 10 kΩ dissipates only about 7 mW, so standard 1/4 W resistors are plenty.</p></div>
+<div class="related"><h2>Related guides and tools</h2><ul><li><a href="https://electrictechsusa.com/articles/series-vs-parallel-circuits-the-difference-every-beginner-must-know/">Series vs Parallel Circuits: The Difference Every Beginner Must Know</a></li><li><a href="https://electrictechsusa.com/articles/how-to-use-a-breadboard-a-beginner-s-complete-guide/">How to Use a Breadboard: A Beginner's Complete Guide</a></li><li><a href="https://electrictechsusa.com/tools/ohms-law-calculator/">Ohm's Law Calculator</a></li><li><a href="https://electrictechsusa.com/tools/led-resistor-calculator/">LED Resistor Calculator</a></li></ul></div>
+<div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> These calculators give estimates for low-voltage electronics and planning. They are not a substitute for electrical codes, manufacturer datasheets, or a licensed electrician. Always turn off power at the breaker, verify with a tester, and follow local codes for household wiring.</div>
+<div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div>
+</div>
+<footer class="site"><div class="wrap">
+<a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/terms/">Terms &amp; Disclaimer</a><a href="https://electrictechsusa.com/articles/">All Articles</a><a href="https://electrictechsusa.com/tools/">Tools</a>
+<p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
+</div></footer>
+<script>function fmt(n,d){if(!isFinite(n))return'—';d=(d===undefined?2:d);if(Math.abs(n)>=1000)return n.toLocaleString('en-US',{maximumFractionDigits:d});return parseFloat(n.toFixed(d)).toString();}function show(id,big,sub,err){var el=document.getElementById(id);el.className='result'+(err?' error':'');el.innerHTML='<div class="big">'+big+'</div>'+(sub?'<p>'+sub+'</p>':'');}function num(id){return parseFloat(document.getElementById(id).value);}function on(ids,fn){ids.forEach(function(id){document.getElementById(id).addEventListener('input',fn);document.getElementById(id).addEventListener('change',fn);});fn();}
+function dividerCalc(vin,r1,r2){var vout=vin*r2/(r1+r2);var i=vin/(r1+r2);return{vout:vout,ma:i*1000};}
+function dividerSolveR2(vin,r1,target){return r1*target/(vin-target);}
+function run(){var vin=num('vin'),r1=num('r1'),r2=num('r2');var t=document.getElementById('target').value.trim();
+if(!(vin>0)||!(r1>0)){show('out','Enter valid values','Vin and R1 must be above zero.',true);return;}
+if(t!==''){var target=parseFloat(t);if(!(target>0)||target>=vin){show('out','Target must be below Vin','A passive divider can only reduce voltage, so target Vout must be between 0 and Vin.',true);return;}
+var need=dividerSolveR2(vin,r1,target);var x=dividerCalc(vin,r1,need);
+show('out','R2 needed: '+fmt(need,0)+' Ω','With R1 = '+fmt(r1,0)+' Ω that gives Vout = '+fmt(x.vout)+' V from '+fmt(vin)+' V in. Divider current: '+fmt(x.ma,2)+' mA. Pick the nearest standard value at or below '+fmt(need,0)+' Ω to stay under your target.');return;}
+if(!(r2>0)){show('out','Enter R2 or a target','Fill in R2, or enter a target Vout to solve for R2.',true);return;}
+var y=dividerCalc(vin,r1,r2);
+show('out','Vout = '+fmt(y.vout)+' V','From '+fmt(vin)+' V in, with R1 = '+fmt(r1,0)+' Ω and R2 = '+fmt(r2,0)+' Ω. Divider current: '+fmt(y.ma,2)+' mA (keep load current well below this).');}
+if(typeof document!=='undefined'&&document.getElementById('vin'))on(['vin','r1','r2','target'],run);
+</script>
+</body>
+</html>
