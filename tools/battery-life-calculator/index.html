@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Battery Life Calculator | ElectricTechs</title>
+<meta name="description" content="Free battery life calculator: enter capacity in mAh, load current in mA and an efficiency factor to estimate runtime in hours, with typical battery capacities."/>
+<link rel="canonical" href="https://electrictechsusa.com/tools/battery-life-calculator/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Battery Life Calculator | ElectricTechs"/>
+<meta property="og:description" content="Free battery life calculator: enter capacity in mAh, load current in mA and an efficiency factor to estimate runtime in hours, with typical battery capacities."/>
+<meta property="og:url" content="https://electrictechsusa.com/tools/battery-life-calculator/"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Battery Life Calculator | ElectricTechs"/>
+<meta name="twitter:description" content="Free battery life calculator: enter capacity in mAh, load current in mA and an efficiency factor to estimate runtime in hours, with typical battery capacities."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>:root{--bg:#0b0f14;--card:#121924;--txt:#e8edf3;--mut:#9aa7b8;--acc:#fbbf24;--line:#1f2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
+.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
+.cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;font-weight:800;margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin-bottom:20px}
+.lede{font-size:18px;color:#cdd6e2;border-left:3px solid var(--acc);padding-left:16px;margin-bottom:26px}
+h2{font-size:23px;margin:34px 0 12px;font-weight:700}
+h3{font-size:18px;margin:20px 0 6px;font-weight:700}
+p{margin-bottom:16px;color:#d5dce6}
+ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
+a{color:#ffd479}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin:26px 0}
+.calc .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.calc .grid{grid-template-columns:1fr}}
+.field label{display:block;font-size:14px;font-weight:600;color:var(--txt);margin-bottom:6px}
+.field small{display:block;color:var(--mut);font-size:12px;margin-top:4px;line-height:1.5}
+.field input,.field select{width:100%;background:#0b0f14;border:1px solid var(--line);border-radius:8px;color:var(--txt);padding:12px;font-size:16px;font-family:inherit}
+.field input:focus,.field select:focus{outline:2px solid var(--acc);border-color:var(--acc)}
+.result{margin-top:20px;background:#0f1a12;border:1px solid #2c5a34;border-radius:10px;padding:18px}
+.result .big{font-size:26px;font-weight:800;color:#7de08a;line-height:1.3}
+.result p{margin:6px 0 0;font-size:15px}
+.result.error{background:#1d1010;border-color:#6b2b2b}
+.result.error .big{color:#f39a9a;font-size:18px}
+.formula{background:#1a2433;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;color:#ffd479;margin:16px 0;overflow-x:auto;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#1a2433;color:var(--txt)}td{color:#d5dce6}
+.disclaimer{background:#171208;border:1px solid #5a4413;border-radius:10px;padding:14px 18px;font-size:14px;color:#e8cf8f;margin:30px 0}
+.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:34px 0;display:flex;gap:14px;align-items:center}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;flex:none}
+.cards{display:grid;gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--txt);display:block}
+.card:hover{border-color:var(--acc)}
+.card .b{padding:18px}.card h3{margin:0 0 6px}.card p{font-size:14px;color:var(--mut);margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--mut);font-size:14px}
+footer.site a{color:var(--mut);text-decoration:none;margin-right:16px}footer.site a:hover{color:var(--acc)}
+.faq{margin:34px 0}.faq p{margin-bottom:12px}
+.related{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:30px 0}
+.related h2{margin-top:0;font-size:19px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Battery Life Calculator", "url": "https://electrictechsusa.com/tools/battery-life-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "description": "Free battery life calculator: enter capacity in mAh, load current in mA and an efficiency factor to estimate runtime in hours, with typical battery capacities."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long will a 3000 mAh battery last at 500 mA?", "acceptedAnswer": {"@type": "Answer", "text": "3000 / 500 = 6 hours ideal, about 5.1 hours at a realistic 85% usable capacity."}}, {"@type": "Question", "name": "Why does my battery die faster than the calculation?", "acceptedAnswer": {"@type": "Answer", "text": "Label capacity is measured at a gentle discharge rate and room temperature. High current, cold weather, ageing, self-discharge and voltage-converter losses all reduce usable capacity \u2014 hence the efficiency factor."}}, {"@type": "Question", "name": "How do I convert mAh to watt-hours?", "acceptedAnswer": {"@type": "Answer", "text": "Wh = (mAh / 1000) \u00d7 voltage. A 3000 mAh, 3.7 V cell stores about 11.1 Wh. Watt-hours are the fair way to compare batteries of different voltages."}}, {"@type": "Question", "name": "Does connecting batteries in parallel increase mAh?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 parallel adds capacity (mAh) at the same voltage. Series adds voltage while mAh stays the same (watt-hours increase either way). Only combine matched cells of the same type and charge state."}}, {"@type": "Question", "name": "What load current should I use if my device current varies?", "acceptedAnswer": {"@type": "Answer", "text": "Use the time-weighted average. A device drawing 100 mA for 90% of the time and 1 A for 10% averages about 190 mA."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THL3MKP9E0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-THL3MKP9E0');</script>
+<meta name="google-adsense-account" content="ca-pub-8264382540836311">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8264382540836311" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/tools/">Tools</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; <a href="https://electrictechsusa.com/tools/">Tools</a> &rsaquo; Battery Life Calculator</div>
+<div class="cat">Free Calculator</div>
+<h1>Battery Life Calculator</h1>
+<div class="meta">Free tool &middot; No sign-up &middot; By ElectricTechs Team</div>
+<div class="lede">Enter the battery capacity in mAh and your device's average current draw to estimate runtime in hours, adjusted for real-world usable capacity. Example: 3,000 mAh at 500 mA and 85% efficiency lasts about 5.1 hours.</div>
+<div class="calc"><div class="grid">
+<div class="field"><label for="cap">Battery capacity (mAh)</label><input id="cap" type="number" step="any" value="3000"><small>Printed on the battery or in its datasheet. 3 Ah = 3000 mAh.</small></div>
+<div class="field"><label for="load">Load current (mA)</label><input id="load" type="number" step="any" value="500"><small>Average current your device draws. 0.5 A = 500 mA.</small></div>
+<div class="field"><label for="eff">Usable capacity / efficiency (%)</label><input id="eff" type="number" step="any" value="85"><small>Real batteries rarely give 100%: 80–90% is realistic for lithium, less at high discharge rates or in the cold.</small></div>
+</div><div class="result" id="out"></div></div>
+<h2>How battery life is calculated</h2>
+<div class="formula">Hours = (Capacity mAh × Efficiency) / Load mA</div>
+<p>Capacity in milliamp-hours divided by load in milliamps gives hours directly. The efficiency factor accounts for converter losses, the battery's cutoff voltage, ageing and temperature — a brand-new lithium cell powering a light load might deliver 90% of its label capacity, while an old or cold battery under heavy load may deliver far less.</p>
+<h2>Worked example</h2>
+<p>A 3,000 mAh 18650 cell powering a 500 mA load at 85% usable capacity: (3000 × 0.85) / 500 = <strong>5.1 hours</strong>. At a gentler 100 mA load the same cell lasts about 25.5 hours.</p>
+<h2>Typical battery capacities</h2>
+<table><tr><th>Battery</th><th>Typical capacity</th><th>Notes</th></tr>
+<tr><td>AA alkaline</td><td>2,000–2,800 mAh</td><td>Drops sharply at high current</td></tr>
+<tr><td>AA NiMH rechargeable</td><td>1,900–2,500 mAh</td><td>1.2 V nominal</td></tr>
+<tr><td>18650 lithium-ion</td><td>2,500–3,500 mAh</td><td>3.7 V nominal; beware inflated labels</td></tr>
+<tr><td>9 V alkaline</td><td>400–600 mAh</td><td>Low capacity despite the size</td></tr>
+<tr><td>CR2032 coin cell</td><td>200–240 mAh</td><td>Only for microamp–milliamp loads</td></tr>
+<tr><td>Car battery (12 V)</td><td>40,000–70,000 mAh</td><td>Never discharge fully; usable ~50%</td></tr></table>
+<p>Note: mAh compares fairly only at the same voltage. For different voltages compare watt-hours instead: Wh = Ah × V.</p>
+<div class="faq"><h2>Frequently asked questions</h2><h3>How long will a 3000 mAh battery last at 500 mA?</h3><p>3000 / 500 = 6 hours ideal, about 5.1 hours at a realistic 85% usable capacity.</p><h3>Why does my battery die faster than the calculation?</h3><p>Label capacity is measured at a gentle discharge rate and room temperature. High current, cold weather, ageing, self-discharge and voltage-converter losses all reduce usable capacity — hence the efficiency factor.</p><h3>How do I convert mAh to watt-hours?</h3><p>Wh = (mAh / 1000) × voltage. A 3000 mAh, 3.7 V cell stores about 11.1 Wh. Watt-hours are the fair way to compare batteries of different voltages.</p><h3>Does connecting batteries in parallel increase mAh?</h3><p>Yes — parallel adds capacity (mAh) at the same voltage. Series adds voltage while mAh stays the same (watt-hours increase either way). Only combine matched cells of the same type and charge state.</p><h3>What load current should I use if my device current varies?</h3><p>Use the time-weighted average. A device drawing 100 mA for 90% of the time and 1 A for 10% averages about 190 mA.</p></div>
+<div class="related"><h2>Related guides and tools</h2><ul><li><a href="https://electrictechsusa.com/articles/how-to-test-a-battery-with-a-multimeter-a-beginner-s-step-by-step-guid/">How to Test a Battery with a Multimeter</a></li><li><a href="https://electrictechsusa.com/articles/best-multimeter-for-beginners-how-to-choose-the-right-one-in-2026/">Best Multimeter for Beginners: How to Choose the Right One in 2026</a></li><li><a href="https://electrictechsusa.com/tools/ohms-law-calculator/">Ohm's Law Calculator</a></li><li><a href="https://electrictechsusa.com/tools/voltage-drop-calculator/">Voltage Drop Calculator</a></li></ul></div>
+<div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> These calculators give estimates for low-voltage electronics and planning. They are not a substitute for electrical codes, manufacturer datasheets, or a licensed electrician. Always turn off power at the breaker, verify with a tester, and follow local codes for household wiring.</div>
+<div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div>
+</div>
+<footer class="site"><div class="wrap">
+<a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/terms/">Terms &amp; Disclaimer</a><a href="https://electrictechsusa.com/articles/">All Articles</a><a href="https://electrictechsusa.com/tools/">Tools</a>
+<p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
+</div></footer>
+<script>function fmt(n,d){if(!isFinite(n))return'—';d=(d===undefined?2:d);if(Math.abs(n)>=1000)return n.toLocaleString('en-US',{maximumFractionDigits:d});return parseFloat(n.toFixed(d)).toString();}function show(id,big,sub,err){var el=document.getElementById(id);el.className='result'+(err?' error':'');el.innerHTML='<div class="big">'+big+'</div>'+(sub?'<p>'+sub+'</p>':'');}function num(id){return parseFloat(document.getElementById(id).value);}function on(ids,fn){ids.forEach(function(id){document.getElementById(id).addEventListener('input',fn);document.getElementById(id).addEventListener('change',fn);});fn();}
+function batteryCalc(cap,load,eff){var hours=cap*(eff/100)/load;return{hours:hours};}
+function run(){var cap=num('cap'),load=num('load'),eff=num('eff');
+if(!(cap>0)||!(load>0)||!(eff>0)||eff>100){show('out','Enter valid values','Capacity and load must be above zero; efficiency between 1 and 100%.',true);return;}
+var x=batteryCalc(cap,load,eff);var h=Math.floor(x.hours);var m=Math.round((x.hours-h)*60);if(m===60){h++;m=0;}
+var days=x.hours>=48?' (about '+fmt(x.hours/24,1)+' days)':'';
+show('out',fmt(x.hours,1)+' hours'+days,'That is roughly '+h+' h '+m+' min at '+fmt(load,0)+' mA from a '+fmt(cap,0)+' mAh battery at '+fmt(eff,0)+'% usable capacity.');}
+if(typeof document!=='undefined'&&document.getElementById('cap'))on(['cap','load','eff'],run);
+</script>
+</body>
+</html>
