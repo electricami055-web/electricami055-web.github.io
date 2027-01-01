@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Single-Pole Dimmer (Concept)">
+<rect width="800" height="450" fill="#0b0f14"/><text x="400" y="42" text-anchor="middle" fill="#fbbf24" font-family="Arial" font-size="26" font-weight="bold">Single-Pole Dimmer (Concept)</text>
+
+<text x="70" y="190" font-family="Arial" font-size="18" fill="#e8edf3">Hot in</text><line x1="150" y1="185" x2="300" y2="185" stroke="#ef4444" stroke-width="5"/>
+<rect x="300" y="130" width="150" height="110" rx="12" fill="#121924" stroke="#fbbf24" stroke-width="3"/>
+<text x="375" y="180" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">DIMMER</text><text x="375" y="210" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">LED-rated</text>
+<line x1="450" y1="185" x2="600" y2="185" stroke="#f59e0b" stroke-width="5"/><text x="525" y="165" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">Switched hot</text>
+<circle cx="650" cy="185" r="34" fill="#fef3c7" stroke="#fbbf24" stroke-width="3"/><text x="650" y="250" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">LED light</text>
+<line x1="650" y1="219" x2="650" y2="320" stroke="#e8edf3" stroke-width="4"/><line x1="70" y1="320" x2="650" y2="320" stroke="#e8edf3" stroke-width="4"/>
+<text x="360" y="355" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">Neutral - some smart dimmers also need neutral</text>
+<text x="400" y="428" text-anchor="middle" fill="#9aa7b8" font-family="Arial" font-size="14">Original ElectricTechs diagram - educational only, follow local code</text></svg>
