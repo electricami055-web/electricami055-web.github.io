@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="GFCI vs AFCI">
+<rect width="800" height="450" fill="#0b0f14"/><text x="400" y="42" text-anchor="middle" fill="#fbbf24" font-family="Arial" font-size="26" font-weight="bold">GFCI vs AFCI</text>
+
+<rect x="70" y="90" width="290" height="270" rx="14" fill="#121924" stroke="#fbbf24" stroke-width="3"/>
+<rect x="440" y="90" width="290" height="270" rx="14" fill="#121924" stroke="#38bdf8" stroke-width="3"/>
+<text x="215" y="135" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3" font-weight="bold">GFCI</text>
+<text x="585" y="135" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3" font-weight="bold">AFCI</text>
+<text x="215" y="185" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">Protects PEOPLE</text>
+<text x="585" y="185" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">Protects against FIRE</text>
+<text x="215" y="230" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">Detects ground fault</text>
+<text x="585" y="230" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">Detects dangerous arcs</text>
+<text x="215" y="275" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">Bathroom / kitchen</text>
+<text x="585" y="275" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">Bedrooms / living areas</text>
+<text x="215" y="320" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">NEC 210.8</text>
+<text x="585" y="320" text-anchor="middle" font-family="Arial" font-size="18" fill="#e8edf3">NEC 210.12</text>
+<text x="400" y="428" text-anchor="middle" fill="#9aa7b8" font-family="Arial" font-size="14">Original ElectricTechs diagram - educational only, follow local code</text></svg>
