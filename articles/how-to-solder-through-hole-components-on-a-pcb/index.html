@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>How to Solder Through-Hole Components on a PCB | ElectricTechs</title>
+<meta name="description" content="Solder through-hole parts in the right order at 320-370 C: seat, bend, heat pad and lead together, feed 0.8 mm solder for 2-3 seconds, then trim flush."/>
+<link rel="canonical" href="https://electrictechsusa.com/articles/how-to-solder-through-hole-components-on-a-pcb/"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="How to Solder Through-Hole Components on a PCB | ElectricTechs"/>
+<meta property="og:description" content="Solder through-hole parts in the right order at 320-370 C: seat, bend, heat pad and lead together, feed 0.8 mm solder for 2-3 seconds, then trim flush."/>
+<meta property="og:url" content="https://electrictechsusa.com/articles/how-to-solder-through-hole-components-on-a-pcb/"/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1581090465980-58ea88b43443?w=1600&q=80"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="How to Solder Through-Hole Components on a PCB | ElectricTechs"/>
+<meta name="twitter:description" content="Solder through-hole parts in the right order at 320-370 C: seat, bend, heat pad and lead together, feed 0.8 mm solder for 2-3 seconds, then trim flush."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#0b0f14;--card:#121924;--txt:#e8edf3;--mut:#9aa7b8;--acc:#fbbf24;--line:#1f2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}
+.logo span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.diagram{width:100%;border-radius:12px;margin:10px 0 26px;border:1px solid var(--line)}
+.searchbox{width:100%;padding:14px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:16px;margin:18px 0}
+.rel{margin:34px 0}.rel a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;color:var(--txt);text-decoration:none;margin-bottom:10px}.rel a:hover{border-color:var(--acc)}
+.crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
+.crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
+.cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25;font-weight:800;margin-bottom:10px}
+.meta{color:var(--mut);font-size:14px;margin-bottom:20px}
+.hero{width:100%;border-radius:12px;margin:6px 0 26px}
+.lede{font-size:18px;color:#cdd6e2;border-left:3px solid var(--acc);padding-left:16px;margin-bottom:26px}
+h2{font-size:23px;margin:34px 0 12px;font-weight:700}
+p{margin-bottom:16px;color:#d5dce6}
+ul,ol{margin:0 0 18px 22px;color:#d5dce6}li{margin-bottom:8px}
+.disclaimer{background:#171208;border:1px solid #5a4413;border-radius:10px;padding:14px 18px;font-size:14px;color:#e8cf8f;margin:30px 0}
+.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:34px 0;display:flex;gap:14px;align-items:center}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--acc);color:#111;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.pn{display:flex;justify-content:space-between;gap:12px;margin:30px 0;flex-wrap:wrap}
+.pn a{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;color:var(--txt);text-decoration:none;font-size:14px;flex:1;min-width:200px}
+.pn a:hover{border-color:var(--acc)}.pn small{display:block;color:var(--mut);font-size:12px}
+.partsbox{background:#0f1a12;border:1px solid #2c5a34;border-radius:12px;padding:20px 22px;margin:30px 0}
+.partsbox h3{margin:0 0 6px;font-size:19px;color:#7de08a}
+.partsbox p.sub{margin:0 0 14px;font-size:14px;color:#9aa7b8}
+.partsbox ul{list-style:none;margin:0;padding:0}
+.partsbox li{margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #1d3524}
+.partsbox li:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+.partsbox a.prod{color:#ffd479;font-weight:700;text-decoration:none;font-size:16px}
+.partsbox a.prod:hover{text-decoration:underline}
+.partsbox .why{display:block;font-size:14px;color:#c6d2de;margin-top:2px}
+.partsbox a.cta{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:#0b0f14;background:var(--acc);padding:6px 14px;border-radius:8px;text-decoration:none}
+.partsbox a.cta:hover{text-decoration:underline}
+.partsbox.compact{padding:16px 20px;margin:24px 0}
+.partsbox.compact li{margin-bottom:8px;padding-bottom:8px}
+.partsbox.compact a.cta{margin:0 0 0 10px;padding:3px 10px;font-size:13px}
+.partsbox .affdisc{margin-top:14px;font-size:12px;color:#9aa7b8}
+.cards{display:grid;gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--txt);display:block}
+.card:hover{border-color:var(--acc)}.card img{width:100%;height:180px;object-fit:cover}
+.card .b{padding:16px}.card h3{font-size:18px;margin:6px 0}.card p{font-size:14px;color:var(--mut);margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;color:var(--mut);font-size:14px}
+footer.site a{color:var(--mut);text-decoration:none;margin-right:16px}footer.site a:hover{color:var(--acc)}
+.faq{margin:34px 0}
+.faq h3{font-size:18px;margin:20px 0 6px;font-weight:700}
+.faq p{margin-bottom:12px}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#1a2433;color:var(--txt)}
+td{color:#d5dce6}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Solder Through-Hole Components on a PCB", "description": "Solder through-hole parts in the right order at 320-370 C: seat, bend, heat pad and lead together, feed 0.8 mm solder for 2-3 seconds, then trim flush.", "image": "https://images.unsplash.com/photo-1581090465980-58ea88b43443?w=1600&q=80", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "author": {"@type": "Person", "name": "Noman Ahmad", "jobTitle": "Founder & Editor", "url": "https://electrictechsusa.com/author/", "image": "https://electrictechsusa.com/assets/noman-ahmad-author.jpg", "worksFor": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}}, "publisher": {"@type": "Organization", "name": "ElectricTechs", "url": "https://electrictechsusa.com"}, "mainEntityOfPage": "https://electrictechsusa.com/articles/how-to-solder-through-hole-components-on-a-pcb/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://electrictechsusa.com/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://electrictechsusa.com/articles/"}, {"@type": "ListItem", "position": 3, "name": "DIY Projects", "item": "https://electrictechsusa.com/categories/diy-projects/"}, {"@type": "ListItem", "position": 4, "name": "How to Solder Through-Hole Components on a PCB", "item": "https://electrictechsusa.com/articles/how-to-solder-through-hole-components-on-a-pcb/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What temperature should I use to solder through-hole components?", "acceptedAnswer": {"@type": "Answer", "text": "Set the iron to about 320 \u00b0C (608 \u00b0F) for leaded 63/37 solder, which melts at 183 \u00b0C, and 350-370 \u00b0C (662-698 \u00b0F) for lead-free SAC305, which melts around 217-220 \u00b0C. Each joint should then flow in 2-3 seconds of solder feeding. If it takes longer than 5 seconds, clean and re-tin the tip or use a larger chisel tip rather than turning the temperature up further."}}, {"@type": "Question", "name": "In what order should I solder components onto a PCB?", "acceptedAnswer": {"@type": "Answer", "text": "Solder from shortest to tallest: resistors and diodes first, then IC sockets and ceramic capacitors, then LEDs and transistors, then electrolytic capacitors, and finally header pins, switches and connectors. Tall parts fitted early block the iron and stop the board lying flat when flipped. For multi-pin parts, solder one corner pin, check alignment, then solder the rest."}}, {"@type": "Question", "name": "Should I trim component leads before or after soldering?", "acceptedAnswer": {"@type": "Answer", "text": "Trimming after soldering is easier for beginners because the long leads can be bent to hold the part in place while you work. Cut with flush cutters to about 0.5-1 mm above the solder fillet once the joint has cooled, and hold the offcut so it does not fly into the circuit. Trimming before soldering is also acceptable and slightly reduces heat sinking on large leads."}}, {"@type": "Question", "name": "What does a good through-hole solder joint look like?", "acceptedAnswer": {"@type": "Answer", "text": "A good joint wets the whole pad and forms a smooth, concave fillet that feathers out at the pad edge and climbs a little way up the lead, like a tiny volcano. Leaded joints look bright and shiny; lead-free joints are naturally slightly duller. A convex ball, grainy texture, bare pad area or a crack around the lead all mean the joint should be reflowed with fresh flux."}}, {"@type": "Question", "name": "Why won't solder stick to the pad or lead?", "acceptedAnswer": {"@type": "Answer", "text": "Solder will not wet a surface that is cold, dirty or oxidised. The usual causes are an oxidised iron tip, heating only the lead instead of the pad and lead together, or old tarnished component leads. Clean and tin the tip until it looks bright, touch pad and lead simultaneously for 1-2 seconds before feeding solder, and add a little fresh flux if the joint still balls up."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-THL3MKP9E0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-THL3MKP9E0');</script>
+<meta name="google-adsense-account" content="ca-pub-8264382540836311">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8264382540836311" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/tools/">Calculators</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; <a href="https://electrictechsusa.com/articles/">Articles</a> &rsaquo; DIY Projects</div>
+<div class="cat">DIY Projects</div>
+<h1>How to Solder Through-Hole Components on a PCB</h1>
+<div class="meta">Published Jan 1, 2027 &middot; 8 min read &middot; By <a href="https://electrictechsusa.com/author/" style="color:#fbbf24">Noman Ahmad</a></div>
+<img class="hero" src="https://images.unsplash.com/photo-1581090465980-58ea88b43443?w=1600&q=80" alt="How to Solder Through-Hole Components on a PCB" loading="eager"/>
+<div class="lede">To solder through-hole components on a PCB, push each lead through its hole, bend it slightly so the part sits flat, then heat the pad and lead together with the iron for 1-2 seconds before feeding in solder for another 2-3 seconds. Set the iron to about 320 °C (608 °F) for 63/37 leaded solder or 350-370 °C (662-698 °F) for lead-free SAC305, and work from the shortest components to the tallest so nothing blocks your iron. A good joint is a smooth, concave fillet that wets the whole pad and climbs a little way up the lead, not a ball sitting on top of the hole.
+
+Through-hole soldering is still the friendliest way into electronics because the leads hold the part in place, the pads are large (typically 1.6-2.2 mm across on a standard 1.6 mm thick board), and a mistake can be removed with a solder sucker in seconds. The technique below is the same one used on resistor, LED, capacitor, header-pin and DIP-chip kits, and it takes most beginners an evening of practice to make reliable.</div>
+<div class="partsbox compact"><h3>&#128722; Gear for this project</h3>
+<ul><li><a class="prod" href="https://www.amazon.com/dp/B082F1WKP9?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">YIHUA 926 III 60W Digital Soldering Iron Station Kit</a><a class="cta" href="https://www.amazon.com/dp/B082F1WKP9?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B07C577S21?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">KOTTO Third Hand Professional Soldering Stand, Five Arms Helping Hands</a><a class="cta" href="https://www.amazon.com/dp/B07C577S21?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B07Z1BK7NG?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">WayinTop Electronics Component Fun Kit with PCB Soldering Kit</a><a class="cta" href="https://www.amazon.com/dp/B07Z1BK7NG?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div><h2>What You Need Before You Start</h2>
+<p>The essential bench is short: a temperature-controlled soldering iron of 40-60 W, 0.8 mm rosin-core solder wire, flush cutters, needle-nose pliers or tweezers, and something to hold the board still, such as a PCB holder or helping-hands stand. A 2.4 mm chisel tip is the right default for through-hole work because its flat face delivers heat to pad and lead at the same time, while a fine conical tip often touches only one of them and produces cold joints. Add a brass-wool tip cleaner or a damp sponge, and keep a desoldering pump within reach for the joints you will inevitably want to redo.</p>
+<p>Set up for safety before the iron heats up. Soldering produces flux smoke, so work with a small fan pulling air away from your face or a fume extractor, and never lean directly over the joint. If you use leaded 63/37 solder, wash your hands afterwards and keep food and drink off the bench; the lead risk is mainly hand-to-mouth, not the fumes. The board itself must be unpowered and disconnected from any battery or USB lead while you solder, and electrolytic capacitors on a board you are repairing should be given a few minutes to discharge before you touch their leads.</p>
+<h2>Solder in Height Order: Shortest Parts First</h2>
+<p>The single habit that separates a tidy build from a frustrating one is order. Fit and solder the shortest components first, then work up in height, because once tall parts are in, they block the iron, hide the silkscreen, and stop the board lying flat when you flip it over. A practical order for most kits looks like this:</p>
+<table><thead><tr><th>Order</th><th>Component</th><th>Typical height</th><th>Watch out for</th></tr></thead><tbody><tr><td>1</td><td>Resistors and diodes</td><td>3-4 mm</td><td>Diode stripe direction</td></tr>
+<tr><td>2</td><td>IC sockets and small ceramic capacitors</td><td>5-8 mm</td><td>Socket notch alignment</td></tr>
+<tr><td>3</td><td>LEDs and transistors</td><td>5-9 mm</td><td>LED long leg is positive</td></tr>
+<tr><td>4</td><td>Electrolytic capacitors</td><td>8-16 mm</td><td>Stripe marks the negative leg</td></tr>
+<tr><td>5</td><td>Header pins, switches and connectors</td><td>8-15 mm</td><td>Solder one pin, check alignment</td></tr>
+</tbody></table>
+<p>Polarised parts deserve a second look before any solder flows. Diodes have a stripe that must match the stripe printed on the board, LEDs have a longer positive leg (anode) and a flat edge on the rim marking the negative side, and electrolytic capacitors print a stripe down the negative side of the can. Resistors and ceramic capacitors can go in either way round. Checking polarity now costs five seconds; desoldering a reversed electrolytic capacitor costs ten minutes and can lift a pad.</p>
+<h2>Seat the Part and Bend the Leads</h2>
+<p>Push the component leads through their holes from the top (component) side of the board until the body sits flat against the surface, or stands at the height the kit instructions specify. For resistors, a small bend in each lead about 2-3 mm from the body, made with pliers, lets the part drop in neatly and sit flush. Once the part is seated, flip the board over and bend each lead outward by roughly 30-45 degrees with a fingertip or pliers. That bend is what holds the component in place while you solder, so you do not need a third hand for every joint.</p>
+<p>Bend gently and only once. Repeated bending work-hardens the lead and can snap it flush with the board, which turns a two-minute job into a repair. For multi-pin parts such as header strips and DIP sockets, do not bend every pin: solder one corner pin first, check the part is sitting flat and square, then solder the opposite corner, check again, and only then finish the remaining pins. Reheating one joint to nudge a crooked header straight is easy; straightening a fully soldered 16-pin header is not.</p>
+<h2>Heat the Pad and Lead, Then Feed the Solder</h2>
+<p>This is the core move, and it has three beats. First, clean and tin the tip: wipe it on brass wool and melt a little fresh solder onto it so it looks bright and wet, because a dry, oxidised tip transfers heat badly. Second, place the flat of the chisel tip so it touches both the copper pad and the component lead at once, and hold it there for 1-2 seconds. Third, feed solder wire into the junction from the opposite side of the lead, not onto the iron tip, and let it melt and flow around the joint for 2-3 seconds until it forms a concave fillet covering the pad. Remove the solder wire first, then the iron, and hold everything still for a further 2 seconds while the joint freezes.</p>
+<p>Temperature matters more than most beginners expect. Leaded 63/37 solder melts at 183 °C (361 °F), so an iron set to 320 °C gives fast wetting without cooking the board. Lead-free SAC305 melts at about 217-220 °C and needs the iron at 350-370 °C to flow properly. A typical joint should take 3-5 seconds of iron contact in total. If solder has not flowed after 5 seconds, stop, let the board cool for 30 seconds, and check the real cause: a dirty tip, too small a tip, or a large ground plane pulling heat away. Simply holding the iron on longer is how pads lift off the fibreglass.</p>
+<h2>Trim the Leads and Inspect Every Joint</h2>
+<p>Once the joint has cooled, trim the excess lead with flush cutters, holding the offcut so it does not ping across the room or into the circuit. Cut to about 0.5-1 mm above the solder fillet: flush enough not to short against a metal case or the next board, but not so aggressively that the cutter jaws crack the joint. Some builders trim before soldering to reduce the heat sink effect of a long lead, which is fine on simple parts, but trimming after soldering is safer for beginners because the long lead gives you something to bend and hold.</p>
+<p>Then inspect under good light, ideally with a magnifier or phone camera zoom. A good through-hole joint wets the entire pad, feathers out at the edges, and rises in a smooth concave cone up the lead; with leaded solder it is bright and shiny, while lead-free joints are naturally a little duller. Reject and rework any joint that is a convex ball, looks grainy or frosty, has a visible ring or crack around the lead, or leaves part of the pad bare. Rework is simple: add a touch of fresh flux or fresh solder, reheat for 2-3 seconds until the whole joint liquefies, and let it freeze undisturbed.</p>
+<h2>Common Through-Hole Mistakes and How to Avoid Them</h2>
+<p>Most failed kit builds trace back to a short list of causes. Cold joints come from moving the part while the solder freezes or from heating only the lead and not the pad, and they cause the classic intermittent fault that works until the board is tapped. Solder bridges between adjacent pins happen when too much solder is fed or the tip is too large for the pitch; remove them by reheating with a clean, tinned tip and a little flux, or wick the excess away with desoldering braid. Insufficient solder, where the hole is only partly filled, weakens the joint mechanically even if it conducts today.</p>
+<p>Heat damage is the other beginner trap. Holding the iron on a pad for more than about 10 seconds can lift the copper pad from the board, and overheating is also what kills LEDs, transistors and electrolytic capacitors, which is another reason to keep each joint to a few seconds and to solder heat-sensitive parts last. If a pad does lift, do not panic: scrape a little solder mask off the track it connected to, tin the exposed copper, and bridge to the component lead with a short piece of wire. Finally, test before you close the case. Power the board from a current-limited supply or fresh batteries, check for hot components within the first 10 seconds, and only then call the build finished.</p>
+<div class="partsbox"><h3>&#128722; Parts you'll need for this project</h3>
+<p class="sub">Hand-picked gear that matches this guide — buying through these links supports the site at no extra cost to you.</p>
+<ul><li><a class="prod" href="https://www.amazon.com/dp/B082F1WKP9?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">YIHUA 926 III 60W Digital Soldering Iron Station Kit</a><span class="why">The temperature-controlled station this guide assumes: 60 W with PID control across 90-480 °C, so you can dial in 320 °C for leaded or 360 °C for lead-free work and hold it there. Includes helping hands, six tips, a solder sucker and tweezers. Typically around $40-45; check the live price on Amazon.</span><a class="cta" href="https://www.amazon.com/dp/B082F1WKP9?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B07C577S21?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">KOTTO Third Hand Professional Soldering Stand, Five Arms Helping Hands</a><span class="why">A weighted five-arm stand that holds the PCB rock-steady at whatever angle you need while both hands work the iron and solder. A board that does not move is the difference between a clean fillet and a disturbed, grainy joint. Check the live price on Amazon.</span><a class="cta" href="https://www.amazon.com/dp/B07C577S21?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+<li><a class="prod" href="https://www.amazon.com/dp/B07Z1BK7NG?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">WayinTop Electronics Component Fun Kit with PCB Soldering Kit</a><span class="why">Practice material with real through-hole parts: breadboard, jumper wires, LEDs, resistors, capacitors and a PCB soldering kit with tutorials. Make your first hundred joints on parts you do not care about before building a kit you do. Check the live price on Amazon.</span><a class="cta" href="https://www.amazon.com/dp/B07Z1BK7NG?tag=nomanahmad0e-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon &rarr;</a></li>
+</ul>
+<p class="affdisc">As an Amazon Associate we earn from qualifying purchases.</p></div><div class="faq"><h2>Frequently Asked Questions</h2>
+<h3>What temperature should I use to solder through-hole components?</h3>
+<p>Set the iron to about 320 °C (608 °F) for leaded 63/37 solder, which melts at 183 °C, and 350-370 °C (662-698 °F) for lead-free SAC305, which melts around 217-220 °C. Each joint should then flow in 2-3 seconds of solder feeding. If it takes longer than 5 seconds, clean and re-tin the tip or use a larger chisel tip rather than turning the temperature up further.</p>
+<h3>In what order should I solder components onto a PCB?</h3>
+<p>Solder from shortest to tallest: resistors and diodes first, then IC sockets and ceramic capacitors, then LEDs and transistors, then electrolytic capacitors, and finally header pins, switches and connectors. Tall parts fitted early block the iron and stop the board lying flat when flipped. For multi-pin parts, solder one corner pin, check alignment, then solder the rest.</p>
+<h3>Should I trim component leads before or after soldering?</h3>
+<p>Trimming after soldering is easier for beginners because the long leads can be bent to hold the part in place while you work. Cut with flush cutters to about 0.5-1 mm above the solder fillet once the joint has cooled, and hold the offcut so it does not fly into the circuit. Trimming before soldering is also acceptable and slightly reduces heat sinking on large leads.</p>
+<h3>What does a good through-hole solder joint look like?</h3>
+<p>A good joint wets the whole pad and forms a smooth, concave fillet that feathers out at the pad edge and climbs a little way up the lead, like a tiny volcano. Leaded joints look bright and shiny; lead-free joints are naturally slightly duller. A convex ball, grainy texture, bare pad area or a crack around the lead all mean the joint should be reflowed with fresh flux.</p>
+<h3>Why won&#x27;t solder stick to the pad or lead?</h3>
+<p>Solder will not wet a surface that is cold, dirty or oxidised. The usual causes are an oxidised iron tip, heating only the lead instead of the pad and lead together, or old tarnished component leads. Clean and tin the tip until it looks bright, touch pad and lead simultaneously for 1-2 seconds before feeding solder, and add a little fresh flux if the joint still balls up.</p>
+</div><div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div><div class="author"><img src="https://electrictechsusa.com/assets/noman-ahmad-author.jpg" alt="Noman Ahmad, Founder and Editor of Electric Techs" width="64" height="64" loading="lazy" style="width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none"/><div><strong><a href="https://electrictechsusa.com/author/" style="color:#e8edf3;text-decoration:none">Noman Ahmad</a></strong> <span style="color:#9aa7b8;font-size:14px">Founder &amp; Editor, Electric Techs</span><br/><span style="color:#9aa7b8;font-size:14px">DIY electronics educator. Guides are researched and verified against manufacturer documentation and NEC code references, and reviewed for safety before publication. <a href="https://electrictechsusa.com/author/" style="color:#fbbf24">About the author</a></span></div></div><div class="rel"><h2>Related guides</h2><a href="https://electrictechsusa.com/articles/building-diy-rc-car-transmitter-receiver-from-scratch/">Building a DIY RC Car: Transmitter &amp; Receiver from Scratch</a><a href="https://electrictechsusa.com/articles/diy-led-strip-lighting-under-cabinets/">DIY LED Strip Lighting Under Cabinets</a><a href="https://electrictechsusa.com/articles/how-to-replace-a-light-fixture-safely-a-beginner-s-step-by-step-guide/">How to Replace a Light Fixture Safely: A Beginner&#x27;s Step-by-Step Guide</a></div><div class="pn"><a href="https://electrictechsusa.com/articles/what-is-a-cold-solder-joint-how-to-spot-test-and-fix-it/"><small>&larr; Previous</small>What Is a Cold Solder Joint? How to Spot, Test and Fix It</a></div>
+</div>
+<footer class="site"><div class="wrap">
+<a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/terms/">Terms &amp; Disclaimer</a><a href="https://electrictechsusa.com/articles/">All Articles</a>
+<p style="margin-top:12px">&copy; 2026 ElectricTechs. As an Amazon Associate we earn from qualifying purchases.</p>
+</div></footer>
+
+</body>
+</html>
