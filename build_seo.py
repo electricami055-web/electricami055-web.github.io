@@ -53,6 +53,9 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between}
 .logo span{color:var(--acc)}
 nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
 nav a:hover{color:var(--acc)}
+.diagram{width:100%;border-radius:12px;margin:10px 0 26px;border:1px solid var(--line)}
+.searchbox{width:100%;padding:14px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:16px;margin:18px 0}
+.rel{margin:34px 0}.rel a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;color:var(--txt);text-decoration:none;margin-bottom:10px}.rel a:hover{border-color:var(--acc)}
 .crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
 .crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
 .cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
@@ -158,7 +161,7 @@ def page_shell(title, desc, url, body_html, schema=None, og_image=None):
 <body>
 <header class="site"><div class="wrap">
 <a class="logo" href="{BASE}/">&#9889; <span>Electric</span>Techs</a>
-<nav><a href="{BASE}/">Home</a><a href="{BASE}/articles/">Articles</a><a href="{BASE}/about/">About</a></nav>
+<nav><a href="{BASE}/">Home</a><a href="{BASE}/articles/">Articles</a><a href="{BASE}/tools/">Calculators</a><a href="{BASE}/about/">About</a></nav>
 </div></header>
 <div class="wrap">
 {body_html}
@@ -228,7 +231,7 @@ def faq_block(a):
         items += f"<h3>{esc(f['q'])}</h3>\n{paras(f['a'])}\n"
     return f'<div class="faq"><h2>Frequently Asked Questions</h2>\n{items}</div>'
 
-def article_page(a, prev_a, next_a):
+def article_page(a, prev_a, next_a, all_arts=None):
     slug = slug_for(a)
     url = f"{BASE}/articles/{slug}/"
     img = a["image"] if a["image"].startswith("http") else f"{BASE}/assets/{a['image']}"
@@ -237,10 +240,12 @@ def article_page(a, prev_a, next_a):
     body = f"""<div class="crumb"><a href="{BASE}/">Home</a> &rsaquo; <a href="{BASE}/articles/">Articles</a> &rsaquo; {esc(a['category'])}</div>
 <div class="cat">{esc(a['category'])}</div>
 <h1>{esc(a['title'])}</h1>
-<div class="meta">{esc(a['date'])} &middot; {esc(a['readTime'])} read &middot; By ElectricTechs Team</div>
+<div class="meta">Published {esc(a['date'])}{(' &middot; Last updated ' + esc(a['dateModified'])) if a.get('dateModified') else ''} &middot; {esc(a['readTime'])} read &middot; By <a href="{BASE}/author/" style="color:#fbbf24">ElectricTechs Editorial Team</a></div>
 <img class="hero" src="{img}" alt="{esc(a['title'])}" loading="eager"/>
 <div class="lede">{esc(a['introduction'])}</div>
 """
+    if a.get("diagram"):
+        body += f'<img class="diagram" src="{BASE}/assets/diagrams/{a["diagram"]}" alt="{esc(a["title"])} diagram" loading="lazy"/>\n'
     body += parts_box(a, compact=True)
     for s in a["sections"]:
         if s["heading"]:
@@ -250,8 +255,14 @@ def article_page(a, prev_a, next_a):
     body += faq_block(a)
     body += books_box(a)
     body += """<div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div>"""
-    body += """<div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Hands-on electricians sharing practical, real-world tips.</span></div></div>"""
-    body += '<div class="pn">'
+    body += """<div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Practical electrical and electronics guides, researched against manufacturer documentation and electrical codes and reviewed for safety before publication. <a href="{BASE}/author/" style="color:#fbbf24">About our editorial process</a></span></div></div>"""
+    if a.get("sources"):
+        body += '<div class="faq"><h2>Sources &amp; code references</h2><ul>' + "".join(f"<li>{esc(x)}</li>" for x in a["sources"]) + "</ul></div>"
+    if all_arts:
+        rel=[x for x in all_arts if x["category"]==a["category"] and x["id"]!=a["id"]][:3]
+        if rel:
+            body += '<div class="rel"><h2>Related guides</h2>' + "".join(f'<a href="{BASE}/articles/{slug_for(x)}/">{esc(x["title"])}</a>' for x in rel) + "</div>"
+    body += '<div class="pn">' 
     body += f'<a href="{BASE}/articles/{slug_for(prev_a)}/"><small>&larr; Previous</small>{esc(prev_a["title"])}</a>' if prev_a else '<span></span>'
     body += f'<a href="{BASE}/articles/{slug_for(next_a)}/" style="text-align:right"><small>Next &rarr;</small>{esc(next_a["title"])}</a>' if next_a else ''
     body += '</div>'
@@ -259,11 +270,15 @@ def article_page(a, prev_a, next_a):
         "@type": "Article",
         "headline": a["title"], "description": desc, "image": img,
         "datePublished": d_iso, "dateModified": parse_date(a.get("dateModified") or a["date"]),
-        "author": {"@type": "Organization", "name": "ElectricTechs", "url": BASE},
+        "author": {"@type": "Organization", "name": "ElectricTechs Editorial Team", "url": BASE+"/author/"},
         "publisher": {"@type": "Organization", "name": "ElectricTechs", "url": BASE},
         "mainEntityOfPage": url,
     }
-    graph = [article_schema]
+    graph = [article_schema, {"@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},
+        {"@type":"ListItem","position":2,"name":"Articles","item":BASE+"/articles/"},
+        {"@type":"ListItem","position":3,"name":a["category"],"item":BASE+"/categories/"+re.sub(r"[^a-z0-9]+","-",a["category"].lower()).strip("-")+"/"},
+        {"@type":"ListItem","position":4,"name":a["title"],"item":url}]}]
     faqs = a.get("faqs") or []
     if faqs:
         graph.append({
@@ -272,7 +287,7 @@ def article_page(a, prev_a, next_a):
                             "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faqs],
         })
     schema = {"@context": "https://schema.org", "@graph": graph}
-    return page_shell(f"{a['title']} | ElectricTechs", desc, url, body, schema, img)
+    return page_shell(f"{a.get('seoTitle') or a['title']} | ElectricTechs", desc, url, body, schema, img)
 
 def hub_page(arts):
     cards = ""
@@ -283,7 +298,9 @@ def hub_page(arts):
     body = f"""<div class="crumb"><a href="{BASE}/">Home</a> &rsaquo; Articles</div>
 <h1>All Articles</h1>
 <p style="color:#9aa7b8">Wiring guides, DIY electronics, tool reviews and safety tips &mdash; explained simply.</p>
-<div class="cards">{cards}</div>"""
+<input class="searchbox" id="q" type="search" placeholder="Search guides - try GFCI, dimmer, multimeter..." aria-label="Search articles"/>
+<div class="cards" id="cards">{cards}</div>
+<script>var q=document.getElementById('q');function filt(){{var v=q.value.toLowerCase();document.querySelectorAll('#cards .card').forEach(function(c){{c.style.display=c.textContent.toLowerCase().includes(v)?'':'none'}})}}q.addEventListener('input',filt);var p=new URLSearchParams(location.search).get('q');if(p){{q.value=p;filt()}}</script>"""
     schema = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "ElectricTechs Articles", "url": f"{BASE}/articles/"}
     return page_shell("All Articles | ElectricTechs", "Browse all ElectricTechs guides: wiring, DIY electronics, tools, safety tips and smart home tech.", f"{BASE}/articles/", body, schema)
 
@@ -302,10 +319,30 @@ def main():
         os.makedirs(d, exist_ok=True)
         prev_a = arts[idx - 1] if idx > 0 else None
         next_a = arts[idx + 1] if idx < len(arts) - 1 else None
-        open(os.path.join(d, "index.html"), "w").write(article_page(a, prev_a, next_a))
+        open(os.path.join(d, "index.html"), "w").write(article_page(a, prev_a, next_a, arts))
     # 2. hub
     os.makedirs(os.path.join(ROOT, "articles"), exist_ok=True)
     open(os.path.join(ROOT, "articles", "index.html"), "w").write(hub_page(arts))
+    # 2b. category hubs + author page
+    cats={}
+    for a in arts: cats.setdefault(a["category"],[]).append(a)
+    for cat,items in cats.items():
+        cslug=re.sub(r"[^a-z0-9]+","-",cat.lower()).strip("-")
+        dd=os.path.join(ROOT,"categories",cslug); os.makedirs(dd,exist_ok=True)
+        cards="".join(f'<a class="card" href="{BASE}/articles/{slug_for(x)}/"><div class="b"><h3>{esc(x["title"])}</h3><p>{esc((x["subtitle"] or "")[:120])}</p></div></a>' for x in items)
+        body=f'<div class="crumb"><a href="{BASE}/">Home</a> &rsaquo; <a href="{BASE}/articles/">Articles</a> &rsaquo; {esc(cat)}</div><h1>{esc(cat)}</h1><p>{len(items)} guides in this category.</p><div class="cards">{cards}</div>'
+        sch={"@context":"https://schema.org","@type":"CollectionPage","name":cat,"url":f"{BASE}/categories/{cslug}/"}
+        open(os.path.join(dd,"index.html"),"w").write(page_shell(f"{cat} Guides | ElectricTechs",f"ElectricTechs {cat} guides, explained simply with safety first.",f"{BASE}/categories/{cslug}/",body,sch))
+    dd=os.path.join(ROOT,"author"); os.makedirs(dd,exist_ok=True)
+    abody="""<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; Author</div>
+<h1>ElectricTechs Editorial Team</h1>
+<p>ElectricTechs is an independent publisher of practical house-wiring, electrical-tool, DIY-electronics and smart-home guides. We also publish daily short-form project videos: Facebook @electrictechsusa (about 119K followers, Dec 2026), Instagram @electrictechsusa (about 22K followers, Dec 2026), TikTok @electrictechusa and YouTube @Electrictechs.</p>
+<h2>How we work</h2>
+<p>Guides are researched against manufacturer documentation, electrical codes and established trade practice, then written and edited for clarity. We use digital tools, including AI assistance, in drafting and production, and every article is reviewed before publication for accuracy and safety. We do not claim licences or credentials we do not hold: mains-wiring work that needs a permit or exceeds your skill level belongs to a licensed electrician.</p>
+<h2>Corrections</h2>
+<p>Found an error? Email electrictechnew@gmail.com with the article link. Reader corrections are checked and, when right, applied with a Last updated date on the article.</p>"""
+    asch={"@context":"https://schema.org","@type":"ProfilePage","name":"ElectricTechs Editorial Team","url":BASE+"/author/"}
+    open(os.path.join(dd,"index.html"),"w").write(page_shell("Author | ElectricTechs","About the ElectricTechs Editorial Team and how our guides are researched and reviewed.",BASE+"/author/",abody,asch))
     # 3. trust pages
     trust = {
         "about": ("About | ElectricTechs", "About ElectricTechs — practical DIY electrical and electronics guides, explained simply.", "About ElectricTechs",
@@ -371,8 +408,9 @@ def main():
         os.makedirs(dd, exist_ok=True)
         open(os.path.join(dd, "index.html"), "w").write(simple_page(t, dsc, f"{BASE}/{slug}/", h1, ps))
     # 4. sitemap
-    urls = [("", "2026-09-29"), ("articles/", "2026-09-29"), ("about/", "2026-09-29"),
-            ("contact/", "2026-12-24"), ("privacy-policy/", "2026-12-24"), ("terms/", "2026-12-24")]
+    urls = [("", "2027-01-01"), ("articles/", "2027-01-01"), ("about/", "2026-09-29"), ("author/", "2027-01-01"),
+            ("contact/", "2026-12-24"), ("privacy-policy/", "2026-12-24"), ("terms/", "2026-12-24"),
+            ("tools/", "2026-12-29")] + [(f"categories/{re.sub(r'[^a-z0-9]+','-',c.lower()).strip('-')}/", "2027-01-01") for c in cats]
     for a in arts:
         urls.append((f"articles/{slug_for(a)}/", parse_date(a["date"])))
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
