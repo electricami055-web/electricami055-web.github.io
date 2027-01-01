@@ -26,6 +26,9 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between}
 .logo span{color:var(--acc)}
 nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}
 nav a:hover{color:var(--acc)}
+.diagram{width:100%;border-radius:12px;margin:10px 0 26px;border:1px solid var(--line)}
+.searchbox{width:100%;padding:14px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:16px;margin:18px 0}
+.rel{margin:34px 0}.rel a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;color:var(--txt);text-decoration:none;margin-bottom:10px}.rel a:hover{border-color:var(--acc)}
 .crumb{font-size:13px;color:var(--mut);margin-bottom:14px}
 .crumb a{color:var(--mut);text-decoration:none}.crumb a:hover{color:var(--acc)}
 .cat{display:inline-block;background:#1a2433;color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:12px}
@@ -80,13 +83,14 @@ td{color:#d5dce6}
 <body>
 <header class="site"><div class="wrap">
 <a class="logo" href="https://electrictechsusa.com/">&#9889; <span>Electric</span>Techs</a>
-<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/tools/">Tools</a><a href="https://electrictechsusa.com/about/">About</a></nav>
+<nav><a href="https://electrictechsusa.com/">Home</a><a href="https://electrictechsusa.com/articles/">Articles</a><a href="https://electrictechsusa.com/tools/">Calculators</a><a href="https://electrictechsusa.com/about/">About</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; Articles</div>
 <h1>All Articles</h1>
 <p style="color:#9aa7b8">Wiring guides, DIY electronics, tool reviews and safety tips &mdash; explained simply.</p>
-<div class="cards"><a class="card" href="https://electrictechsusa.com/articles/building-diy-rc-car-transmitter-receiver-from-scratch/"><img src="https://electrictechsusa.com/assets/rc-build-hero-BnxU8OZB.jpg" alt="Building a DIY RC Car: Transmitter &amp; Receiver from Scratch" loading="lazy"/><div class="b"><div class="cat">DIY Projects</div><h3>Building a DIY RC Car: Transmitter &amp; Receiver from Scratch</h3><p>A complete walkthrough of designing the electronics for a custom remote-controlled car — from the transmitter PCB to the</p></div></a>
+<input class="searchbox" id="q" type="search" placeholder="Search guides - try GFCI, dimmer, multimeter..." aria-label="Search articles"/>
+<div class="cards" id="cards"><a class="card" href="https://electrictechsusa.com/articles/building-diy-rc-car-transmitter-receiver-from-scratch/"><img src="https://electrictechsusa.com/assets/rc-build-hero-BnxU8OZB.jpg" alt="Building a DIY RC Car: Transmitter &amp; Receiver from Scratch" loading="lazy"/><div class="b"><div class="cat">DIY Projects</div><h3>Building a DIY RC Car: Transmitter &amp; Receiver from Scratch</h3><p>A complete walkthrough of designing the electronics for a custom remote-controlled car — from the transmitter PCB to the</p></div></a>
 <a class="card" href="https://electrictechsusa.com/articles/house-wiring-101-complete-beginners-guide/"><img src="https://electrictechsusa.com/assets/article-house-wiring-BplzSdwC.jpg" alt="House Wiring 101: A Complete Beginner&#x27;s Guide" loading="lazy"/><div class="b"><div class="cat">Wiring Basics</div><h3>House Wiring 101: A Complete Beginner&#x27;s Guide</h3><p>Understand circuits, gauges and safe practices before you touch a single wire.</p></div></a>
 <a class="card" href="https://electrictechsusa.com/articles/top-electrical-mistakes-to-avoid-at-home/"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1600&q=80" alt="Top 7 Electrical Mistakes to Avoid at Home" loading="lazy"/><div class="b"><div class="cat">Safety Tips</div><h3>Top 7 Electrical Mistakes to Avoid at Home</h3><p>These small errors cause most household fires — fix them this weekend.</p></div></a>
 <a class="card" href="https://electrictechsusa.com/articles/must-have-electrical-tools-for-diyer/"><img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=1600&q=80" alt="Must-Have Electrical Tools for Every DIYer" loading="lazy"/><div class="b"><div class="cat">Electrical Tools</div><h3>Must-Have Electrical Tools for Every DIYer</h3><p>Build a starter kit that handles 95% of jobs without breaking the bank.</p></div></a>
@@ -174,6 +178,7 @@ td{color:#d5dce6}
 <a class="card" href="https://electrictechsusa.com/articles/how-to-install-a-surge-protector-outlet-beginner-s-guide/"><img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1600&q=80" alt="How to Install a Surge Protector Outlet: Beginner&#x27;s Guide" loading="lazy"/><div class="b"><div class="cat">Safety Tips</div><h3>How to Install a Surge Protector Outlet: Beginner&#x27;s Guide</h3><p>Install a surge protector outlet in about 30 minutes: choose 15A or 20A, wire it safely with the breaker off, and check </p></div></a>
 <a class="card" href="https://electrictechsusa.com/articles/what-is-a-cold-solder-joint-how-to-spot-test-and-fix-it/"><img src="https://images.unsplash.com/photo-1581090465980-58ea88b43443?w=1600&q=80" alt="What Is a Cold Solder Joint? How to Spot, Test and Fix It" loading="lazy"/><div class="b"><div class="cat">DIY Projects</div><h3>What Is a Cold Solder Joint? How to Spot, Test and Fix It</h3><p>A cold solder joint looks dull, grainy or balled-up and causes intermittent faults. Learn how to spot one, test it with </p></div></a>
 </div>
+<script>var q=document.getElementById('q');function filt(){var v=q.value.toLowerCase();document.querySelectorAll('#cards .card').forEach(function(c){c.style.display=c.textContent.toLowerCase().includes(v)?'':'none'})}q.addEventListener('input',filt);var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;filt()}</script>
 </div>
 <footer class="site"><div class="wrap">
 <a href="https://electrictechsusa.com/about/">About</a><a href="https://electrictechsusa.com/contact/">Contact</a><a href="https://electrictechsusa.com/privacy-policy/">Privacy Policy</a><a href="https://electrictechsusa.com/terms/">Terms &amp; Disclaimer</a><a href="https://electrictechsusa.com/articles/">All Articles</a>
