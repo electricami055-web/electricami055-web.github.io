@@ -6028,5 +6028,80 @@
         "why": "For proving the fault before and after the repair: continuity and low-resistance ranges show whether a joint reads a fraction of an ohm or jumps around when the board flexes. CAT III 600 V rated, so it covers household work too. Check the live price on Amazon."
       }
     ]
+  },
+  {
+    "id": "E087",
+    "title": "How to Solder Through-Hole Components on a PCB",
+    "subtitle": "Solder through-hole parts in the right order at 320-370 C: seat, bend, heat pad and lead together, feed 0.8 mm solder for 2-3 seconds, then trim flush.",
+    "category": "DIY Projects",
+    "date": "Jan 1, 2027",
+    "readTime": "8 min",
+    "image": "https://images.unsplash.com/photo-1581090465980-58ea88b43443?w=1600&q=80",
+    "introduction": "To solder through-hole components on a PCB, push each lead through its hole, bend it slightly so the part sits flat, then heat the pad and lead together with the iron for 1-2 seconds before feeding in solder for another 2-3 seconds. Set the iron to about 320 °C (608 °F) for 63/37 leaded solder or 350-370 °C (662-698 °F) for lead-free SAC305, and work from the shortest components to the tallest so nothing blocks your iron. A good joint is a smooth, concave fillet that wets the whole pad and climbs a little way up the lead, not a ball sitting on top of the hole.\n\nThrough-hole soldering is still the friendliest way into electronics because the leads hold the part in place, the pads are large (typically 1.6-2.2 mm across on a standard 1.6 mm thick board), and a mistake can be removed with a solder sucker in seconds. The technique below is the same one used on resistor, LED, capacitor, header-pin and DIP-chip kits, and it takes most beginners an evening of practice to make reliable.",
+    "sections": [
+      {
+        "heading": "What You Need Before You Start",
+        "body": "The essential bench is short: a temperature-controlled soldering iron of 40-60 W, 0.8 mm rosin-core solder wire, flush cutters, needle-nose pliers or tweezers, and something to hold the board still, such as a PCB holder or helping-hands stand. A 2.4 mm chisel tip is the right default for through-hole work because its flat face delivers heat to pad and lead at the same time, while a fine conical tip often touches only one of them and produces cold joints. Add a brass-wool tip cleaner or a damp sponge, and keep a desoldering pump within reach for the joints you will inevitably want to redo.\n\nSet up for safety before the iron heats up. Soldering produces flux smoke, so work with a small fan pulling air away from your face or a fume extractor, and never lean directly over the joint. If you use leaded 63/37 solder, wash your hands afterwards and keep food and drink off the bench; the lead risk is mainly hand-to-mouth, not the fumes. The board itself must be unpowered and disconnected from any battery or USB lead while you solder, and electrolytic capacitors on a board you are repairing should be given a few minutes to discharge before you touch their leads."
+      },
+      {
+        "heading": "Solder in Height Order: Shortest Parts First",
+        "body": "The single habit that separates a tidy build from a frustrating one is order. Fit and solder the shortest components first, then work up in height, because once tall parts are in, they block the iron, hide the silkscreen, and stop the board lying flat when you flip it over. A practical order for most kits looks like this:\n\n| Order | Component | Typical height | Watch out for |\n|---|---|---|---|\n| 1 | Resistors and diodes | 3-4 mm | Diode stripe direction |\n| 2 | IC sockets and small ceramic capacitors | 5-8 mm | Socket notch alignment |\n| 3 | LEDs and transistors | 5-9 mm | LED long leg is positive |\n| 4 | Electrolytic capacitors | 8-16 mm | Stripe marks the negative leg |\n| 5 | Header pins, switches and connectors | 8-15 mm | Solder one pin, check alignment |\n\nPolarised parts deserve a second look before any solder flows. Diodes have a stripe that must match the stripe printed on the board, LEDs have a longer positive leg (anode) and a flat edge on the rim marking the negative side, and electrolytic capacitors print a stripe down the negative side of the can. Resistors and ceramic capacitors can go in either way round. Checking polarity now costs five seconds; desoldering a reversed electrolytic capacitor costs ten minutes and can lift a pad."
+      },
+      {
+        "heading": "Seat the Part and Bend the Leads",
+        "body": "Push the component leads through their holes from the top (component) side of the board until the body sits flat against the surface, or stands at the height the kit instructions specify. For resistors, a small bend in each lead about 2-3 mm from the body, made with pliers, lets the part drop in neatly and sit flush. Once the part is seated, flip the board over and bend each lead outward by roughly 30-45 degrees with a fingertip or pliers. That bend is what holds the component in place while you solder, so you do not need a third hand for every joint.\n\nBend gently and only once. Repeated bending work-hardens the lead and can snap it flush with the board, which turns a two-minute job into a repair. For multi-pin parts such as header strips and DIP sockets, do not bend every pin: solder one corner pin first, check the part is sitting flat and square, then solder the opposite corner, check again, and only then finish the remaining pins. Reheating one joint to nudge a crooked header straight is easy; straightening a fully soldered 16-pin header is not."
+      },
+      {
+        "heading": "Heat the Pad and Lead, Then Feed the Solder",
+        "body": "This is the core move, and it has three beats. First, clean and tin the tip: wipe it on brass wool and melt a little fresh solder onto it so it looks bright and wet, because a dry, oxidised tip transfers heat badly. Second, place the flat of the chisel tip so it touches both the copper pad and the component lead at once, and hold it there for 1-2 seconds. Third, feed solder wire into the junction from the opposite side of the lead, not onto the iron tip, and let it melt and flow around the joint for 2-3 seconds until it forms a concave fillet covering the pad. Remove the solder wire first, then the iron, and hold everything still for a further 2 seconds while the joint freezes.\n\nTemperature matters more than most beginners expect. Leaded 63/37 solder melts at 183 °C (361 °F), so an iron set to 320 °C gives fast wetting without cooking the board. Lead-free SAC305 melts at about 217-220 °C and needs the iron at 350-370 °C to flow properly. A typical joint should take 3-5 seconds of iron contact in total. If solder has not flowed after 5 seconds, stop, let the board cool for 30 seconds, and check the real cause: a dirty tip, too small a tip, or a large ground plane pulling heat away. Simply holding the iron on longer is how pads lift off the fibreglass."
+      },
+      {
+        "heading": "Trim the Leads and Inspect Every Joint",
+        "body": "Once the joint has cooled, trim the excess lead with flush cutters, holding the offcut so it does not ping across the room or into the circuit. Cut to about 0.5-1 mm above the solder fillet: flush enough not to short against a metal case or the next board, but not so aggressively that the cutter jaws crack the joint. Some builders trim before soldering to reduce the heat sink effect of a long lead, which is fine on simple parts, but trimming after soldering is safer for beginners because the long lead gives you something to bend and hold.\n\nThen inspect under good light, ideally with a magnifier or phone camera zoom. A good through-hole joint wets the entire pad, feathers out at the edges, and rises in a smooth concave cone up the lead; with leaded solder it is bright and shiny, while lead-free joints are naturally a little duller. Reject and rework any joint that is a convex ball, looks grainy or frosty, has a visible ring or crack around the lead, or leaves part of the pad bare. Rework is simple: add a touch of fresh flux or fresh solder, reheat for 2-3 seconds until the whole joint liquefies, and let it freeze undisturbed."
+      },
+      {
+        "heading": "Common Through-Hole Mistakes and How to Avoid Them",
+        "body": "Most failed kit builds trace back to a short list of causes. Cold joints come from moving the part while the solder freezes or from heating only the lead and not the pad, and they cause the classic intermittent fault that works until the board is tapped. Solder bridges between adjacent pins happen when too much solder is fed or the tip is too large for the pitch; remove them by reheating with a clean, tinned tip and a little flux, or wick the excess away with desoldering braid. Insufficient solder, where the hole is only partly filled, weakens the joint mechanically even if it conducts today.\n\nHeat damage is the other beginner trap. Holding the iron on a pad for more than about 10 seconds can lift the copper pad from the board, and overheating is also what kills LEDs, transistors and electrolytic capacitors, which is another reason to keep each joint to a few seconds and to solder heat-sensitive parts last. If a pad does lift, do not panic: scrape a little solder mask off the track it connected to, tin the exposed copper, and bridge to the component lead with a short piece of wire. Finally, test before you close the case. Power the board from a current-limited supply or fresh batteries, check for hot components within the first 10 seconds, and only then call the build finished."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What temperature should I use to solder through-hole components?",
+        "a": "Set the iron to about 320 °C (608 °F) for leaded 63/37 solder, which melts at 183 °C, and 350-370 °C (662-698 °F) for lead-free SAC305, which melts around 217-220 °C. Each joint should then flow in 2-3 seconds of solder feeding. If it takes longer than 5 seconds, clean and re-tin the tip or use a larger chisel tip rather than turning the temperature up further."
+      },
+      {
+        "q": "In what order should I solder components onto a PCB?",
+        "a": "Solder from shortest to tallest: resistors and diodes first, then IC sockets and ceramic capacitors, then LEDs and transistors, then electrolytic capacitors, and finally header pins, switches and connectors. Tall parts fitted early block the iron and stop the board lying flat when flipped. For multi-pin parts, solder one corner pin, check alignment, then solder the rest."
+      },
+      {
+        "q": "Should I trim component leads before or after soldering?",
+        "a": "Trimming after soldering is easier for beginners because the long leads can be bent to hold the part in place while you work. Cut with flush cutters to about 0.5-1 mm above the solder fillet once the joint has cooled, and hold the offcut so it does not fly into the circuit. Trimming before soldering is also acceptable and slightly reduces heat sinking on large leads."
+      },
+      {
+        "q": "What does a good through-hole solder joint look like?",
+        "a": "A good joint wets the whole pad and forms a smooth, concave fillet that feathers out at the pad edge and climbs a little way up the lead, like a tiny volcano. Leaded joints look bright and shiny; lead-free joints are naturally slightly duller. A convex ball, grainy texture, bare pad area or a crack around the lead all mean the joint should be reflowed with fresh flux."
+      },
+      {
+        "q": "Why won't solder stick to the pad or lead?",
+        "a": "Solder will not wet a surface that is cold, dirty or oxidised. The usual causes are an oxidised iron tip, heating only the lead instead of the pad and lead together, or old tarnished component leads. Clean and tin the tip until it looks bright, touch pad and lead simultaneously for 1-2 seconds before feeding solder, and add a little fresh flux if the joint still balls up."
+      }
+    ],
+    "parts": [
+      {
+        "name": "YIHUA 926 III 60W Digital Soldering Iron Station Kit",
+        "asin": "B082F1WKP9",
+        "why": "The temperature-controlled station this guide assumes: 60 W with PID control across 90-480 °C, so you can dial in 320 °C for leaded or 360 °C for lead-free work and hold it there. Includes helping hands, six tips, a solder sucker and tweezers. Typically around $40-45; check the live price on Amazon."
+      },
+      {
+        "name": "KOTTO Third Hand Professional Soldering Stand, Five Arms Helping Hands",
+        "asin": "B07C577S21",
+        "why": "A weighted five-arm stand that holds the PCB rock-steady at whatever angle you need while both hands work the iron and solder. A board that does not move is the difference between a clean fillet and a disturbed, grainy joint. Check the live price on Amazon."
+      },
+      {
+        "name": "WayinTop Electronics Component Fun Kit with PCB Soldering Kit",
+        "asin": "B07Z1BK7NG",
+        "why": "Practice material with real through-hole parts: breadboard, jumper wires, LEDs, resistors, capacitors and a PCB soldering kit with tutorials. Make your first hundred joints on parts you do not care about before building a kit you do. Check the live price on Amazon."
+      }
+    ]
   }
 ]
