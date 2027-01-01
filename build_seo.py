@@ -240,7 +240,7 @@ def article_page(a, prev_a, next_a, all_arts=None):
     body = f"""<div class="crumb"><a href="{BASE}/">Home</a> &rsaquo; <a href="{BASE}/articles/">Articles</a> &rsaquo; {esc(a['category'])}</div>
 <div class="cat">{esc(a['category'])}</div>
 <h1>{esc(a['title'])}</h1>
-<div class="meta">Published {esc(a['date'])}{(' &middot; Last updated ' + esc(a['dateModified'])) if a.get('dateModified') else ''} &middot; {esc(a['readTime'])} read &middot; By <a href="{BASE}/author/" style="color:#fbbf24">ElectricTechs Editorial Team</a></div>
+<div class="meta">Published {esc(a['date'])}{(' &middot; Last updated ' + esc(a['dateModified'])) if a.get('dateModified') else ''} &middot; {esc(a['readTime'])} read &middot; By <a href="{BASE}/author/" style="color:#fbbf24">Noman Ahmad</a></div>
 <img class="hero" src="{img}" alt="{esc(a['title'])}" loading="eager"/>
 <div class="lede">{esc(a['introduction'])}</div>
 """
@@ -255,7 +255,7 @@ def article_page(a, prev_a, next_a, all_arts=None):
     body += faq_block(a)
     body += books_box(a)
     body += """<div class="disclaimer">&#9888;&#65039; <strong>Safety first:</strong> Electrical work can be dangerous. Always turn off power at the breaker, verify with a tester, and follow local codes. When in doubt, call a licensed electrician.</div>"""
-    body += """<div class="author"><div class="av">E</div><div><strong>ElectricTechs Team</strong><br/><span style="color:#9aa7b8;font-size:14px">Practical electrical and electronics guides, researched against manufacturer documentation and electrical codes and reviewed for safety before publication. <a href="{BASE}/author/" style="color:#fbbf24">About our editorial process</a></span></div></div>"""
+    body += f"""<div class="author"><img src="{BASE}/assets/noman-ahmad-author.jpg" alt="Noman Ahmad, Founder and Editor of Electric Techs" width="64" height="64" loading="lazy" style="width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none"/><div><strong><a href="{BASE}/author/" style="color:#e8edf3;text-decoration:none">Noman Ahmad</a></strong> <span style="color:#9aa7b8;font-size:14px">Founder &amp; Editor, Electric Techs</span><br/><span style="color:#9aa7b8;font-size:14px">DIY electronics educator. Guides are researched and verified against manufacturer documentation and NEC code references, and reviewed for safety before publication. <a href="{BASE}/author/" style="color:#fbbf24">About the author</a></span></div></div>"""
     if a.get("sources"):
         body += '<div class="faq"><h2>Sources &amp; code references</h2><ul>' + "".join(f"<li>{esc(x)}</li>" for x in a["sources"]) + "</ul></div>"
     if all_arts:
@@ -270,7 +270,7 @@ def article_page(a, prev_a, next_a, all_arts=None):
         "@type": "Article",
         "headline": a["title"], "description": desc, "image": img,
         "datePublished": d_iso, "dateModified": parse_date(a.get("dateModified") or a["date"]),
-        "author": {"@type": "Organization", "name": "ElectricTechs Editorial Team", "url": BASE+"/author/"},
+        "author": {"@type": "Person", "name": "Noman Ahmad", "jobTitle": "Founder & Editor", "url": BASE+"/author/", "image": BASE+"/assets/noman-ahmad-author.jpg", "worksFor": {"@type": "Organization", "name": "ElectricTechs", "url": BASE}},
         "publisher": {"@type": "Organization", "name": "ElectricTechs", "url": BASE},
         "mainEntityOfPage": url,
     }
@@ -334,15 +334,16 @@ def main():
         sch={"@context":"https://schema.org","@type":"CollectionPage","name":cat,"url":f"{BASE}/categories/{cslug}/"}
         open(os.path.join(dd,"index.html"),"w").write(page_shell(f"{cat} Guides | ElectricTechs",f"ElectricTechs {cat} guides, explained simply with safety first.",f"{BASE}/categories/{cslug}/",body,sch))
     dd=os.path.join(ROOT,"author"); os.makedirs(dd,exist_ok=True)
-    abody="""<div class="crumb"><a href="https://electrictechsusa.com/">Home</a> &rsaquo; Author</div>
-<h1>ElectricTechs Editorial Team</h1>
-<p>ElectricTechs is an independent publisher of practical house-wiring, electrical-tool, DIY-electronics and smart-home guides. We also publish daily short-form project videos: Facebook @electrictechsusa (about 119K followers, Dec 2026), Instagram @electrictechsusa (about 22K followers, Dec 2026), TikTok @electrictechusa and YouTube @Electrictechs.</p>
-<h2>How we work</h2>
-<p>Guides are researched against manufacturer documentation, electrical codes and established trade practice, then written and edited for clarity. We use digital tools, including AI assistance, in drafting and production, and every article is reviewed before publication for accuracy and safety. We do not claim licences or credentials we do not hold: mains-wiring work that needs a permit or exceeds your skill level belongs to a licensed electrician.</p>
+    abody=f"""<div class="crumb"><a href="{BASE}/">Home</a> &rsaquo; Author</div>
+<div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-bottom:18px"><img src="{BASE}/assets/noman-ahmad-author.jpg" alt="Noman Ahmad, Founder and Editor of Electric Techs" width="160" height="160" style="width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid #fbbf24"/><div><h1 style="margin-bottom:4px">Noman Ahmad</h1><p style="color:#fbbf24;font-weight:700;margin:0">Founder &amp; Editor, Electric Techs</p></div></div>
+<p>I am Noman Ahmad, founder and editor of Electric Techs and a DIY electronics educator. I publish practical house-wiring, electrical-tool, DIY-electronics and smart-home guides, plus daily short-form project videos: Facebook @electrictechsusa (about 119K followers, Dec 2026), Instagram @electrictechsusa (about 22K followers, Dec 2026), TikTok @electrictechusa and YouTube @Electrictechs.</p>
+<h2>How I work</h2>
+<p>Every guide is researched against manufacturer documentation, the National Electrical Code (NEC) and established trade practice, then written and edited for clarity. I use digital tools, including AI assistance, in drafting and production, and every article is reviewed before publication for accuracy and safety, with code references cited where they matter.</p>
+<p>To be clear about my role: I am an educator and editor, not a licensed electrician, and I do not claim licences or credentials I do not hold. Mains-wiring work that needs a permit or exceeds your skill level belongs to a licensed electrician in your area.</p>
 <h2>Corrections</h2>
 <p>Found an error? Email electrictechnew@gmail.com with the article link. Reader corrections are checked and, when right, applied with a Last updated date on the article.</p>"""
-    asch={"@context":"https://schema.org","@type":"ProfilePage","name":"ElectricTechs Editorial Team","url":BASE+"/author/"}
-    open(os.path.join(dd,"index.html"),"w").write(page_shell("Author | ElectricTechs","About the ElectricTechs Editorial Team and how our guides are researched and reviewed.",BASE+"/author/",abody,asch))
+    asch={"@context":"https://schema.org","@type":"ProfilePage","name":"Noman Ahmad","url":BASE+"/author/","mainEntity":{"@type":"Person","name":"Noman Ahmad","jobTitle":"Founder & Editor","description":"DIY electronics educator and founder/editor of Electric Techs. Guides are researched and verified against manufacturer documentation and NEC code references.","image":BASE+"/assets/noman-ahmad-author.jpg","url":BASE+"/author/","worksFor":{"@type":"Organization","name":"ElectricTechs","url":BASE},"sameAs":["https://www.instagram.com/electrictechsusa/","https://www.facebook.com/electrictechsusa","https://www.tiktok.com/@electrictechusa","https://www.youtube.com/@Electrictechs"]}}
+    open(os.path.join(dd,"index.html"),"w").write(page_shell("Noman Ahmad, Founder & Editor | ElectricTechs","Noman Ahmad is the founder and editor of Electric Techs and a DIY electronics educator. Guides are verified against manufacturer documentation and NEC references.",BASE+"/author/",abody,asch,BASE+"/assets/noman-ahmad-author.jpg"))
     # 3. trust pages
     trust = {
         "about": ("About | ElectricTechs", "About ElectricTechs — practical DIY electrical and electronics guides, explained simply.", "About ElectricTechs",
